@@ -745,6 +745,7 @@ artifacts:
     license: repository-license-review-required
     validation:
       kind: checksum_only
+      normalize_newlines: lf
 
   - id: hydro_availability_2022
     description: Stage 03 hourly hydro availability for all baseline hydro plants.
@@ -764,6 +765,7 @@ artifacts:
     license: repository-license-review-required
     validation:
       kind: checksum_only
+      normalize_newlines: lf
 
   - id: renewable_availability_2022
     description: Stage 03 hourly solar and onshore-wind availability for the baseline fleet.
@@ -783,6 +785,7 @@ artifacts:
     license: repository-license-review-required
     validation:
       kind: checksum_only
+      normalize_newlines: lf
 
   - id: generator_dispatch_cost_assumptions
     description: Carrier-level marginal and capital cost assumptions used for dispatch preparation.
