@@ -1,0 +1,56 @@
+{
+  "status": "failure",
+  "repository": "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\repository",
+  "python_executable": "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\envs\\pypsa-earth-ec\\python.exe",
+  "checks": [
+    {
+      "name": "pip-check",
+      "command": [
+        "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\envs\\pypsa-earth-ec\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "status": "success",
+      "started_utc": "2026-12-04T13:53:05.629769+00:00",
+      "finished_utc": "2026-12-04T13:53:06.631281+00:00",
+      "duration_seconds": 1.002,
+      "log": "pip-check.log"
+    },
+    {
+      "name": "preflight-00",
+      "command": [
+        "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\envs\\pypsa-earth-ec\\python.exe",
+        "-m",
+        "src.preflight",
+        "--stage",
+        "00_preflight"
+      ],
+      "returncode": 0,
+      "status": "success",
+      "started_utc": "2026-12-04T13:53:06.632787+00:00",
+      "finished_utc": "2026-12-04T13:53:09.133986+00:00",
+      "duration_seconds": 2.501,
+      "log": "preflight-00.log"
+    },
+    {
+      "name": "unit-tests",
+      "command": [
+        "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\envs\\pypsa-earth-ec\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "returncode": 1,
+      "status": "failure",
+      "started_utc": "2026-12-04T13:53:09.134978+00:00",
+      "finished_utc": "2026-12-04T13:53:15.407391+00:00",
+      "duration_seconds": 6.272,
+      "log": "unit-tests.log"
+    }
+  ]
+}

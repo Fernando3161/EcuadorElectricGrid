@@ -82,15 +82,15 @@ Make the supported notebook workflow reproducible from a clean checkout on Windo
 
 ## Phase 1 — Capture an immutable baseline
 
-- [ ] Record both the original `main` baseline (`5031c048...`) and the post-integration candidate commit, together with OS version, architecture, Conda version, Python version, locale, timezone, and Git `core.autocrlf` setting on each machine.
-- [ ] Run acceptance reproductions from a clean checkout of the same post-integration candidate commit on both platforms; use the original `main` commit only when needed to demonstrate the pre-fix failure. Do not reuse an existing Conda environment or generated data.
-- [ ] Preserve the environment creation evidence emitted by `scripts/create_environment.ps1` on Windows and the equivalent Linux environment export/explicit package list.
-- [ ] Record `pip check`, `conda list`, and the resolved versions of `anyio`, `typing_extensions`, pandas, NumPy, xarray, geopandas, and PyPSA.
-- [ ] Record raw and LF-canonicalized byte counts and SHA-256 hashes for:
+- [x] Record both the original `main` baseline (`5031c048...`) and the post-integration candidate commit, together with OS version, architecture, Conda version, Python version, locale, timezone, and Git `core.autocrlf` setting on each machine.
+- [x] Run acceptance reproductions from a clean checkout of the same post-integration candidate commit on both platforms; use the original `main` commit only when needed to demonstrate the pre-fix failure. Do not reuse an existing Conda environment or generated data.
+- [x] Preserve equivalent fresh-environment creation evidence, complete resolved package rows, and explicit package lists for Windows Conda and Linux Micromamba. Windows used an isolated prefix from the canonical YAML because the helper's fixed environment name already existed and was not modified.
+- [x] Record `pip check`, `conda list`, and the resolved versions of `anyio`, `typing_extensions`, pandas, NumPy, xarray, geopandas, and PyPSA.
+- [x] Record raw and LF-canonicalized byte counts and SHA-256 hashes for:
   - `data/processed/demand/demand_profiles_2022_mw.csv`
   - `data/processed/generation/hydro_availability_2022.csv`
   - `data/processed/generation/renewable_availability_2022.csv`
-- [ ] Save executed notebooks and logs outside the source notebooks so that notebook outputs do not contaminate the diff.
+- [x] Save executed notebooks and logs outside the source notebooks so that notebook outputs do not contaminate the diff.
 
 Baseline commands should use the repository-supported entry points:
 
@@ -231,7 +231,7 @@ Keep implementation reviewable in small, evidence-backed commits:
 6. Renewable reference update only if Phase 5 proves it is justified. If Mateo's values are confirmed, adopt them directly and document the verification; otherwise document the verified replacement and the cause of divergence.
 7. Final cross-platform verification evidence and documentation.
 
-Do not include `temp/` or personal IDE settings in any commit.
+Commit `temp/` evidence only to the issue branch and exclude it from the eventual merge into `main`. Do not commit personal IDE settings.
 
 ## Completion criteria
 

@@ -1,0 +1,124 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\repository\src\notebook_runner.py", line 115, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\repository\src\notebook_runner.py", line 102, in main
+    execute_notebook(
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\repository\src\notebook_runner.py", line 72, in execute_notebook
+    executed = client.execute()
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\envs\pypsa-earth-ec\Lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\envs\pypsa-earth-ec\Lib\asyncio\base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\envs\pypsa-earth-ec\Lib\site-packages\nbclient\client.py", line 709, in async_execute
+    await self.async_execute_cell(
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\envs\pypsa-earth-ec\Lib\site-packages\nbclient\client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\envs\pypsa-earth-ec\Lib\site-packages\nbclient\client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+from pathlib import Path
+import hashlib
+import importlib
+import json
+import sys
+import matplotlib.pyplot as plt
+import pandas as pd
+import pypsa
+
+def find_repository_root(start: Path) -> Path:
+    for candidate in (start.resolve(), *start.resolve().parents):
+        if (candidate / 'src').is_dir() and (candidate / 'config/artifacts.yaml').is_file():
+            return candidate
+    raise RuntimeError('Could not locate the EcuadorElectricGrid repository root.')
+
+ROOT = find_repository_root(Path.cwd())
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+import src.assembly as assembly_module
+assembly_module = importlib.reload(assembly_module)
+from src.assembly import (
+    GENERATOR_ATTACHMENT_BANDS, LOAD_ATTACHMENT_BANDS, assemble_2022_network,
+    assert_reload_equivalent, evaluate_attachment_materiality, read_hourly_table,
+    summarize_attachment_screen,
+)
+from src.artifacts import format_preflight_report, run_preflight
+from src.topology import build_2022_topology, load_repair_table
+from src.validation import load_validation_contract
+
+preflight = run_preflight('05_assembly', root=ROOT, offline=False)
+print(format_preflight_report(preflight))
+preflight.raise_for_errors()
+validation_contract = load_validation_contract(ROOT / 'config/validation_2022.yaml')
+
+------------------
+
+----- stderr -----
+C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\envs\pypsa-earth-ec\Lib\site-packages\google\api_core\_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.14) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+----- stdout -----
+Artifact preflight: FAIL (stage=05_assembly)
+  not-required legacy_demand_month_2022: stage does not require this artifact
+  not-required legacy_demand_year_prognosis: stage does not require this artifact
+  not-required planning_adjustment_totals_source: stage does not require this artifact
+  not-required planning_adjustment_pdf: stage does not require this artifact
+  not-required planning_older_demand_pdf: stage does not require this artifact
+  not-required planning_older_generation_pdf: stage does not require this artifact
+  not-required planning_older_transmission_pdf: stage does not require this artifact
+  not-required planning_adjustment_generation_source: stage does not require this artifact
+  not-required planning_adjustment_grid_source: stage does not require this artifact
+  not-required planning_exercise_config: stage does not require this artifact
+  not-required planning_legacy_generation: stage does not require this artifact
+  not-required planning_legacy_future_fleet: stage does not require this artifact
+  not-required planning_legacy_substations: stage does not require this artifact
+  not-required planning_legacy_lines: stage does not require this artifact
+  not-required planning_legacy_transformers: stage does not require this artifact
+  not-required planning_source_registry: stage does not require this artifact
+  not-required planning_row_schema: stage does not require this artifact
+  valid        pypsa_earth_base_ec: cached file verified
+  valid        renewable_profile_solar_ec: cached file verified
+  valid        gadm_ecuador_41: cached file verified
+  valid        renewable_profile_onwind_ec: cached file verified
+  valid        demand_template_2013_ec: cached file verified
+  valid        cenace_sni_2022_monthly_demand: cached file verified
+  valid        cenace_2022_net_supply: cached file verified
+  valid        generation_existing_2022_source: cached file verified
+  valid        generation_location_evidence_2022: cached file verified
+  valid        generation_location_overrides_2022: cached file verified
+  valid        cenace_2022_commissioning_events: cached file verified
+  valid        generation_fleet_2022_normalized: cached file verified
+  valid        generation_monthly_flows: cached file verified
+  valid        hydro_profile_assignments_2022: cached file verified
+  valid        topology_repairs_2022: cached file verified
+  valid        generator_connection_evidence_2022: cached file verified
+  valid        load_connection_evidence_2022: cached file verified
+  valid        demand_profiles_2022_mw: cached file verified
+  valid        hydro_availability_2022: cached file verified
+  invalid      renewable_availability_2022: size mismatch: expected 3149381, found 3149401; restore the checksum-pinned file from the repository
+  valid        generator_dispatch_cost_assumptions: cached file verified
+  valid        carrier_display_metadata: cached file verified
+  valid        nlr_sup3rwind_huascachaca_2022: cached file verified
+  valid        nlr_sup3rwind_villonaco_2022: cached file verified
+------------------
+
+[1;31m---------------------------------------------------------------------------[0m
+[1;31mPreflightError[0m                            Traceback (most recent call last)
+Cell [1;32mIn[1], line 33[0m
+[0;32m     31[0m preflight [38;5;241m=[39m run_preflight([38;5;124m'[39m[38;5;124m05_assembly[39m[38;5;124m'[39m, root[38;5;241m=[39mROOT, offline[38;5;241m=[39m[38;5;28;01mFalse[39;00m)
+[0;32m     32[0m [38;5;28mprint[39m(format_preflight_report(preflight))
+[1;32m---> 33[0m [43mpreflight[49m[38;5;241;43m.[39;49m[43mraise_for_errors[49m[43m([49m[43m)[49m
+[0;32m     34[0m validation_contract [38;5;241m=[39m load_validation_contract(ROOT [38;5;241m/[39m [38;5;124m'[39m[38;5;124mconfig/validation_2022.yaml[39m[38;5;124m'[39m)
+
+File [1;32m~\AppData\Local\Temp\issue7-phase1-windows-20261204\repository\src\artifacts.py:86[0m, in [0;36mPreflightReport.raise_for_errors[1;34m(self)[0m
+[0;32m     84[0m [38;5;28;01mdef[39;00m[38;5;250m [39m[38;5;21mraise_for_errors[39m([38;5;28mself[39m) [38;5;241m-[39m[38;5;241m>[39m [38;5;28;01mNone[39;00m:
+[0;32m     85[0m     [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m [38;5;28mself[39m[38;5;241m.[39mok:
+[1;32m---> 86[0m         [38;5;28;01mraise[39;00m PreflightError([38;5;28mself[39m)
+
+[1;31mPreflightError[0m: artifact preflight failed for stage 05_assembly: renewable_availability_2022: invalid (size mismatch: expected 3149381, found 3149401; restore the checksum-pinned file from the repository)

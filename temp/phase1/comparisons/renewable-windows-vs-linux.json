@@ -1,0 +1,1962 @@
+{
+  "left_label": "windows",
+  "right_label": "linux",
+  "left_path": "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\repository\\data\\processed\\generation\\renewable_availability_2022.csv",
+  "right_path": "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-linux-20261204\\repository-native\\data\\processed\\generation\\renewable_availability_2022.csv",
+  "raw": {
+    "left": {
+      "bytes": 3158162,
+      "sha256": "2f8a200a774eee3a51454d93057675073bf49d4f1edfae69c3e91326233f3b52",
+      "crlf_count": 8761,
+      "bare_lf_count": 0,
+      "bare_cr_count": 0,
+      "terminal_lf": true,
+      "utf8_bom": false
+    },
+    "right": {
+      "bytes": 3149381,
+      "sha256": "c7b8e9f768f4846f7e13e05a3122663ca6336b1eb32aa183246c55820904b14a",
+      "crlf_count": 0,
+      "bare_lf_count": 8761,
+      "bare_cr_count": 0,
+      "terminal_lf": true,
+      "utf8_bom": false
+    },
+    "first_differing_byte": 637
+  },
+  "lf_canonical": {
+    "left": {
+      "bytes": 3149401,
+      "sha256": "41624a7f748f39fadd9c107cd54c865832943a3deebf479888f6b69af7cb9000",
+      "crlf_count": 0,
+      "bare_lf_count": 8761,
+      "bare_cr_count": 0,
+      "terminal_lf": true,
+      "utf8_bom": false
+    },
+    "right": {
+      "bytes": 3149381,
+      "sha256": "c7b8e9f768f4846f7e13e05a3122663ca6336b1eb32aa183246c55820904b14a",
+      "crlf_count": 0,
+      "bare_lf_count": 8761,
+      "bare_cr_count": 0,
+      "terminal_lf": true,
+      "utf8_bom": false
+    },
+    "first_differing_byte": 1254,
+    "left_line_count": 8761,
+    "right_line_count": 8761,
+    "differing_line_count": 890,
+    "first_differing_line": 5,
+    "differing_lines": [
+      5,
+      6,
+      20,
+      25,
+      32,
+      33,
+      43,
+      69,
+      71,
+      91,
+      114,
+      140,
+      164,
+      168,
+      188,
+      214,
+      215,
+      236,
+      238,
+      239,
+      240,
+      242,
+      262,
+      282,
+      284,
+      305,
+      330,
+      331,
+      337,
+      348,
+      354,
+      355,
+      362,
+      365,
+      367,
+      370,
+      384,
+      385,
+      405,
+      408,
+      414,
+      428,
+      455,
+      457,
+      460,
+      461,
+      462,
+      465,
+      479,
+      502,
+      546,
+      550,
+      551,
+      562,
+      571,
+      574,
+      578,
+      619,
+      622,
+      623,
+      624,
+      643,
+      669,
+      715,
+      719,
+      754,
+      764,
+      769,
+      777,
+      800,
+      801,
+      814,
+      816,
+      817,
+      860,
+      861,
+      882,
+      884,
+      885,
+      887,
+      910,
+      913,
+      917,
+      919,
+      956,
+      981,
+      1004,
+      1008,
+      1017,
+      1029,
+      1031,
+      1051,
+      1054,
+      1074,
+      1075,
+      1077,
+      1080,
+      1105,
+      1107,
+      1113
+    ]
+  },
+  "parsed": {
+    "left_shape": [
+      8760,
+      29
+    ],
+    "right_shape": [
+      8760,
+      29
+    ],
+    "index_equal": true,
+    "columns_equal": true,
+    "left_dtypes": {
+      "ec2022_030_Huascachaca": "float64",
+      "ec2022_074_Villonaco": "float64",
+      "ec2022_184_Salinas": "float64",
+      "ec2022_231_Tren_Salinas": "float64",
+      "ec2022_232_Brineforcorp": "float64",
+      "ec2022_233_Solsantros": "float64",
+      "ec2022_234_Saracaysol": "float64",
+      "ec2022_235_Sanersol": "float64",
+      "ec2022_236_San_Pedro": "float64",
+      "ec2022_237_Gonzanergy": "float64",
+      "ec2022_238_Surenergy": "float64",
+      "ec2022_239_Solsantonio": "float64",
+      "ec2022_240_Solhuaqui": "float64",
+      "ec2022_241_Solchacras": "float64",
+      "ec2022_242_Electrisol": "float64",
+      "ec2022_243_Mulalo": "float64",
+      "ec2022_244_Pastocalle": "float64",
+      "ec2022_246_Paragachi": "float64",
+      "ec2022_247_Wildtecsa": "float64",
+      "ec2022_248_Sansau": "float64",
+      "ec2022_249_Genrenotec": "float64",
+      "ec2022_250_Altgenotec": "float64",
+      "ec2022_272_Sabiango_Solar": "float64",
+      "ec2022_273_Renova_Loja": "float64",
+      "ec2022_274_Lojaenergy": "float64",
+      "ec2022_285_Enersol": "float64",
+      "ec2022_022_San_Carlos": "float64",
+      "ec2022_045_Ecoelectric": "float64",
+      "ec2022_055_Ecudos_A_G": "float64"
+    },
+    "right_dtypes": {
+      "ec2022_030_Huascachaca": "float64",
+      "ec2022_074_Villonaco": "float64",
+      "ec2022_184_Salinas": "float64",
+      "ec2022_231_Tren_Salinas": "float64",
+      "ec2022_232_Brineforcorp": "float64",
+      "ec2022_233_Solsantros": "float64",
+      "ec2022_234_Saracaysol": "float64",
+      "ec2022_235_Sanersol": "float64",
+      "ec2022_236_San_Pedro": "float64",
+      "ec2022_237_Gonzanergy": "float64",
+      "ec2022_238_Surenergy": "float64",
+      "ec2022_239_Solsantonio": "float64",
+      "ec2022_240_Solhuaqui": "float64",
+      "ec2022_241_Solchacras": "float64",
+      "ec2022_242_Electrisol": "float64",
+      "ec2022_243_Mulalo": "float64",
+      "ec2022_244_Pastocalle": "float64",
+      "ec2022_246_Paragachi": "float64",
+      "ec2022_247_Wildtecsa": "float64",
+      "ec2022_248_Sansau": "float64",
+      "ec2022_249_Genrenotec": "float64",
+      "ec2022_250_Altgenotec": "float64",
+      "ec2022_272_Sabiango_Solar": "float64",
+      "ec2022_273_Renova_Loja": "float64",
+      "ec2022_274_Lojaenergy": "float64",
+      "ec2022_285_Enersol": "float64",
+      "ec2022_022_San_Carlos": "float64",
+      "ec2022_045_Ecoelectric": "float64",
+      "ec2022_055_Ecudos_A_G": "float64"
+    },
+    "exactly_equal": false,
+    "differing_cells": 125,
+    "max_absolute_difference": 2.220446049250313e-16,
+    "max_relative_difference": 6.548789942794109e-14,
+    "per_column": {
+      "ec2022_030_Huascachaca": {
+        "differing_cells": 11,
+        "max_absolute_difference": 1.1102230246251565e-16,
+        "max_relative_difference": 3.522365312642892e-14
+      },
+      "ec2022_074_Villonaco": {
+        "differing_cells": 114,
+        "max_absolute_difference": 2.220446049250313e-16,
+        "max_relative_difference": 6.548789942794109e-14
+      }
+    },
+    "samples": [
+      {
+        "row": "2022-01-01 03:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "5.4258412236469e-05",
+        "right": "5.425841223646691e-05",
+        "left_hex": "0x1.c7270d944f033p-15",
+        "right_hex": "0x1.c7270d944eefep-15",
+        "absolute_difference": 2.0938654456126304e-18,
+        "relative_difference": 3.859061405053923e-14
+      },
+      {
+        "row": "2022-01-10 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0657985384501512",
+        "right": "0.0657985384501511",
+        "left_hex": "0x1.0d82c4ac49b83p-4",
+        "right_hex": "0x1.0d82c4ac49b7cp-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.4763931987379572e-15
+      },
+      {
+        "row": "2022-01-11 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0433025299312778",
+        "right": "0.0433025299312777",
+        "left_hex": "0x1.62bbfcbc71dcep-5",
+        "right_hex": "0x1.62bbfcbc71dc0p-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 2.243391201596581e-15
+      },
+      {
+        "row": "2022-01-19 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.170926347150884",
+        "right": "0.1709263471508839",
+        "left_hex": "0x1.5e0ea1f84d64ap-3",
+        "right_hex": "0x1.5e0ea1f84d646p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 6.495329965983039e-16
+      },
+      {
+        "row": "2022-01-19 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0561523307608424",
+        "right": "0.0561523307608423",
+        "left_hex": "0x1.cbfff906c8a56p-5",
+        "right_hex": "0x1.cbfff906c8a47p-5",
+        "absolute_difference": 1.0408340855860843e-16,
+        "relative_difference": 1.8535901742335256e-15
+      },
+      {
+        "row": "2022-01-20 03:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1725407163505224",
+        "right": "0.1725407163505223",
+        "left_hex": "0x1.615d06efa1999p-3",
+        "right_hex": "0x1.615d06efa1995p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 6.434556712803372e-16
+      },
+      {
+        "row": "2022-01-20 07:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0628217079812458",
+        "right": "0.0628217079812457",
+        "left_hex": "0x1.015155d4220cbp-4",
+        "right_hex": "0x1.015155d4220c4p-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.5463526506427016e-15
+      },
+      {
+        "row": "2022-01-20 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0378176592674233",
+        "right": "0.0378176592674234",
+        "left_hex": "0x1.35cd613879affp-5",
+        "right_hex": "0x1.35cd613879b0dp-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 2.5687606408359254e-15
+      },
+      {
+        "row": "2022-01-26 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1541159675644559",
+        "right": "0.154115967564456",
+        "left_hex": "0x1.3ba12703d88b8p-3",
+        "right_hex": "0x1.3ba12703d88bcp-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 7.203815686137956e-16
+      },
+      {
+        "row": "2022-02-03 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.2996477044321279",
+        "right": "0.2996477044321278",
+        "left_hex": "0x1.32d6d90b6e0afp-2",
+        "right_hex": "0x1.32d6d90b6e0adp-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 3.705094376508494e-16
+      },
+      {
+        "row": "2022-02-05 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0861442165147514",
+        "right": "0.0861442165147513",
+        "left_hex": "0x1.60d8c20ab9f5cp-4",
+        "right_hex": "0x1.60d8c20ab9f55p-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.1276963049291428e-15
+      },
+      {
+        "row": "2022-02-05 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.2668722420005461",
+        "right": "0.266872242000546",
+        "left_hex": "0x1.1146f4fe69011p-2",
+        "right_hex": "0x1.1146f4fe6900fp-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 4.160129267482546e-16
+      },
+      {
+        "row": "2022-02-06 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1039235442076257",
+        "right": "0.1039235442076256",
+        "left_hex": "0x1.a9abbbfa7fa46p-4",
+        "right_hex": "0x1.a9abbbfa7fa3fp-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 9.347690688899054e-16
+      },
+      {
+        "row": "2022-02-06 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1573883465151941",
+        "right": "0.157388346515194",
+        "left_hex": "0x1.4254d2486f275p-3",
+        "right_hex": "0x1.4254d2486f272p-3",
+        "absolute_difference": 8.326672684688674e-17,
+        "relative_difference": 5.290526820475127e-16
+      },
+      {
+        "row": "2022-02-13 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0066967570978343",
+        "right": "0.0066967570978342",
+        "left_hex": "0x1.b6e0f0b975d47p-8",
+        "right_hex": "0x1.b6e0f0b975cd4p-8",
+        "absolute_difference": 9.974659986866641e-17,
+        "relative_difference": 1.4894761510899654e-14
+      },
+      {
+        "row": "2022-02-18 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0160615774588355",
+        "right": "0.0160615774588354",
+        "left_hex": "0x1.0727237a1a87bp-6",
+        "right_hex": "0x1.0727237a1a85ep-6",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 6.264264009218279e-15
+      },
+      {
+        "row": "2022-02-19 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.059090622975732",
+        "right": "0.0590906229757321",
+        "left_hex": "0x1.e41204a5cb0a3p-5",
+        "right_hex": "0x1.e41204a5cb0b2p-5",
+        "absolute_difference": 1.0408340855860843e-16,
+        "relative_difference": 1.761420058159725e-15
+      },
+      {
+        "row": "2022-02-22 06:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0761308184356791",
+        "right": "0.076130818435679",
+        "left_hex": "0x1.37d4f2f6621f5p-4",
+        "right_hex": "0x1.37d4f2f6621edp-4",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.4583095879405977e-15
+      },
+      {
+        "row": "2022-02-22 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.4331545237479445",
+        "right": "0.4331545237479446",
+        "left_hex": "0x1.bb8cdc06728fep-2",
+        "right_hex": "0x1.bb8cdc0672900p-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 2.56311076938262e-16
+      },
+      {
+        "row": "2022-02-24 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1594893430262187",
+        "right": "0.1594893430262186",
+        "left_hex": "0x1.46a25942dd75ep-3",
+        "right_hex": "0x1.46a25942dd75ap-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 6.961111028231179e-16
+      },
+      {
+        "row": "2022-02-28 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.125296382984731",
+        "right": "0.1252963829847309",
+        "left_hex": "0x1.009b63d9cfe4cp-3",
+        "right_hex": "0x1.009b63d9cfe48p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 8.860774734099481e-16
+      },
+      {
+        "row": "2022-03-02 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1817839796373627",
+        "right": "0.1817839796373626",
+        "left_hex": "0x1.744b28bbd5684p-3",
+        "right_hex": "0x1.744b28bbd5680p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 6.107375506025991e-16
+      },
+      {
+        "row": "2022-03-14 09:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.044284311173176",
+        "right": "0.0442843111731759",
+        "left_hex": "0x1.6ac6ee86dea51p-5",
+        "right_hex": "0x1.6ac6ee86dea42p-5",
+        "absolute_difference": 1.0408340855860843e-16,
+        "relative_difference": 2.350344982257601e-15
+      },
+      {
+        "row": "2022-03-15 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0822823877013919",
+        "right": "0.0822823877013918",
+        "left_hex": "0x1.510756436da74p-4",
+        "right_hex": "0x1.510756436da6dp-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.180623428275379e-15
+      },
+      {
+        "row": "2022-03-23 02:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0052431028772117",
+        "right": "0.0052431028772118",
+        "left_hex": "0x1.579cab631ebcap-8",
+        "right_hex": "0x1.579cab631ec3dp-8",
+        "absolute_difference": 9.974659986866641e-17,
+        "relative_difference": 1.902434535515162e-14
+      },
+      {
+        "row": "2022-03-26 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1988358890965607",
+        "right": "0.1988358890965608",
+        "left_hex": "0x1.9737454786c80p-3",
+        "right_hex": "0x1.9737454786c84p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 5.583614857808684e-16
+      },
+      {
+        "row": "2022-03-28 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1314688922003474",
+        "right": "0.1314688922003475",
+        "left_hex": "0x1.0d3f900388e44p-3",
+        "right_hex": "0x1.0d3f900388e47p-3",
+        "absolute_difference": 8.326672684688674e-17,
+        "relative_difference": 6.333568759368207e-16
+      },
+      {
+        "row": "2022-04-06 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1584642767453149",
+        "right": "0.1584642767453148",
+        "left_hex": "0x1.4488eb31a4b3bp-3",
+        "right_hex": "0x1.4488eb31a4b37p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 7.006140736751136e-16
+      },
+      {
+        "row": "2022-04-11 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.4229148674865984",
+        "right": "0.4229148674865985",
+        "left_hex": "0x1.b11098536371dp-2",
+        "right_hex": "0x1.b11098536371fp-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 2.6251690587830604e-16
+      },
+      {
+        "row": "2022-04-12 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.042575903259956",
+        "right": "0.0425759032599559",
+        "left_hex": "0x1.5cc824032c684p-5",
+        "right_hex": "0x1.5cc824032c676p-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 2.2816783019626204e-15
+      },
+      {
+        "row": "2022-04-12 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1670256229160248",
+        "right": "0.1670256229160247",
+        "left_hex": "0x1.561187a025972p-3",
+        "right_hex": "0x1.561187a02596fp-3",
+        "absolute_difference": 8.326672684688674e-17,
+        "relative_difference": 4.985266655089838e-16
+      },
+      {
+        "row": "2022-04-14 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0044119237999195",
+        "right": "0.0044119237999194",
+        "left_hex": "0x1.2123cc6edf87cp-8",
+        "right_hex": "0x1.2123cc6edf808p-8",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 2.2805008918896244e-14
+      },
+      {
+        "row": "2022-04-20 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0389842581511729",
+        "right": "0.038984258151173",
+        "left_hex": "0x1.3f5bea3a2df30p-5",
+        "right_hex": "0x1.3f5bea3a2df3ep-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 2.4918908108497178e-15
+      },
+      {
+        "row": "2022-04-21 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0248680474245798",
+        "right": "0.0248680474245797",
+        "left_hex": "0x1.97702699da45ap-6",
+        "right_hex": "0x1.97702699da43dp-6",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 4.045913210990867e-15
+      },
+      {
+        "row": "2022-04-26 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1582057963960648",
+        "right": "0.1582057963960647",
+        "left_hex": "0x1.4401668c78490p-3",
+        "right_hex": "0x1.4401668c7848cp-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 7.017587534187035e-16
+      },
+      {
+        "row": "2022-04-26 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.2485862628536106",
+        "right": "0.2485862628536105",
+        "left_hex": "0x1.fd1acb6987687p-3",
+        "right_hex": "0x1.fd1acb6987683p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 4.466147935451096e-16
+      },
+      {
+        "row": "2022-04-28 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0899766500006727",
+        "right": "0.0899766500006726",
+        "left_hex": "0x1.708b5b1281232p-4",
+        "right_hex": "0x1.708b5b128122bp-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.0796636088804695e-15
+      },
+      {
+        "row": "2022-05-07 00:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.2007352843136636",
+        "right": "0.2007352843136637",
+        "left_hex": "0x1.9b1b19ca3e5b0p-3",
+        "right_hex": "0x1.9b1b19ca3e5b3p-3",
+        "absolute_difference": 8.326672684688674e-17,
+        "relative_difference": 4.1480862286660243e-16
+      },
+      {
+        "row": "2022-05-09 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0486478043457674",
+        "right": "0.0486478043457673",
+        "left_hex": "0x1.8e85d715fe2dbp-5",
+        "right_hex": "0x1.8e85d715fe2cdp-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.9968941242289232e-15
+      },
+      {
+        "row": "2022-05-10 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0292758296623838",
+        "right": "0.0292758296623837",
+        "left_hex": "0x1.dfa7babda5273p-6",
+        "right_hex": "0x1.dfa7babda5256p-6",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 3.4367586765929513e-15
+      },
+      {
+        "row": "2022-05-15 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.3183030725367309",
+        "right": "0.318303072536731",
+        "left_hex": "0x1.45f13d9b0bda5p-2",
+        "right_hex": "0x1.45f13d9b0bda7p-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 3.4879431598859004e-16
+      },
+      {
+        "row": "2022-05-15 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.311680015508026",
+        "right": "0.3116800155080259",
+        "left_hex": "0x1.3f290bc5b1ea1p-2",
+        "right_hex": "0x1.3f290bc5b1e9fp-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 3.562060348384985e-16
+      },
+      {
+        "row": "2022-05-16 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.4052911260396682",
+        "right": "0.4052911260396681",
+        "left_hex": "0x1.9f04a30ecc2cap-2",
+        "right_hex": "0x1.9f04a30ecc2c8p-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 2.739322312515899e-16
+      },
+      {
+        "row": "2022-05-22 02:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0379082389511245",
+        "right": "0.0379082389511246",
+        "left_hex": "0x1.368b56d168b81p-5",
+        "right_hex": "0x1.368b56d168b8fp-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 2.5626227264197214e-15
+      },
+      {
+        "row": "2022-05-22 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0500195205068163",
+        "right": "0.0500195205068162",
+        "left_hex": "0x1.99c28997a0c99p-5",
+        "right_hex": "0x1.99c28997a0c8ap-5",
+        "absolute_difference": 1.0408340855860843e-16,
+        "relative_difference": 2.0808557839818693e-15
+      },
+      {
+        "row": "2022-05-23 02:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0269288141337105",
+        "right": "0.0269288141337106",
+        "left_hex": "0x1.b933a2018eefdp-6",
+        "right_hex": "0x1.b933a2018ef1ap-6",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 3.73629381179107e-15
+      },
+      {
+        "row": "2022-05-30 03:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0942842661367241",
+        "right": "0.0942842661367242",
+        "left_hex": "0x1.823037f95a7b5p-4",
+        "right_hex": "0x1.823037f95a7bdp-4",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.17752735436811e-15
+      },
+      {
+        "row": "2022-05-31 11:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0370809798743708",
+        "right": "0.0370809798743707",
+        "left_hex": "0x1.2fc4737ba65a6p-5",
+        "right_hex": "0x1.2fc4737ba6598p-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 2.61979362421985e-15
+      },
+      {
+        "row": "2022-06-01 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0801165188880453",
+        "right": "0.0801165188880452",
+        "left_hex": "0x1.48284247e5762p-4",
+        "right_hex": "0x1.48284247e575bp-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.2125403849666857e-15
+      },
+      {
+        "row": "2022-06-04 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1161142075893074",
+        "right": "0.1161142075893073",
+        "left_hex": "0x1.db9a924327094p-4",
+        "right_hex": "0x1.db9a92432708cp-4",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 9.561474411055564e-16
+      },
+      {
+        "row": "2022-06-04 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0985381912015349",
+        "right": "0.098538191201535",
+        "left_hex": "0x1.939cc849e1a34p-4",
+        "right_hex": "0x1.939cc849e1a3bp-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 9.85856483361021e-16
+      },
+      {
+        "row": "2022-06-05 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.2381548987114566",
+        "right": "0.2381548987114565",
+        "left_hex": "0x1.e7bdc16ac87f1p-3",
+        "right_hex": "0x1.e7bdc16ac87eep-3",
+        "absolute_difference": 8.326672684688674e-17,
+        "relative_difference": 3.4963264370123636e-16
+      },
+      {
+        "row": "2022-06-10 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1946550124699002",
+        "right": "0.1946550124699001",
+        "left_hex": "0x1.8ea749847c4cep-3",
+        "right_hex": "0x1.8ea749847c4cbp-3",
+        "absolute_difference": 8.326672684688674e-17,
+        "relative_difference": 4.277656444103252e-16
+      },
+      {
+        "row": "2022-06-10 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.2204826267713514",
+        "right": "0.2204826267713513",
+        "left_hex": "0x1.c38c653a8d932p-3",
+        "right_hex": "0x1.c38c653a8d92fp-3",
+        "absolute_difference": 8.326672684688674e-17,
+        "relative_difference": 3.776566347480856e-16
+      },
+      {
+        "row": "2022-06-11 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.2462238386944242",
+        "right": "0.2462238386944241",
+        "left_hex": "0x1.f8443435814b0p-3",
+        "right_hex": "0x1.f8443435814acp-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 4.50899892760992e-16
+      },
+      {
+        "row": "2022-06-12 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.4055415175490279",
+        "right": "0.4055415175490278",
+        "left_hex": "0x1.9f46468c2c52ep-2",
+        "right_hex": "0x1.9f46468c2c52cp-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 2.7376309861811776e-16
+      },
+      {
+        "row": "2022-06-12 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.071543930220747",
+        "right": "0.0715439302207469",
+        "left_hex": "0x1.250b3f886818fp-4",
+        "right_hex": "0x1.250b3f8868188p-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.3578302779140626e-15
+      },
+      {
+        "row": "2022-06-15 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0205684412309739",
+        "right": "0.020568441230974",
+        "left_hex": "0x1.50fe4b9aabb80p-6",
+        "right_hex": "0x1.50fe4b9aabb9dp-6",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 4.891666824763577e-15
+      },
+      {
+        "row": "2022-06-22 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1291999218202082",
+        "right": "0.1291999218202083",
+        "left_hex": "0x1.0899f7f6e88d7p-3",
+        "right_hex": "0x1.0899f7f6e88dbp-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 8.593062665859177e-16
+      },
+      {
+        "row": "2022-06-25 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.164442106004696",
+        "right": "0.1644421060046959",
+        "left_hex": "0x1.50c705db01184p-3",
+        "right_hex": "0x1.50c705db01180p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 6.751452238111398e-16
+      },
+      {
+        "row": "2022-07-02 02:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1322475821772396",
+        "right": "0.1322475821772397",
+        "left_hex": "0x1.0ed7d2036918ap-3",
+        "right_hex": "0x1.0ed7d2036918ep-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 8.395034573389956e-16
+      },
+      {
+        "row": "2022-07-04 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0807516184529109",
+        "right": "0.0807516184529108",
+        "left_hex": "0x1.4ac23585ab4e0p-4",
+        "right_hex": "0x1.4ac23585ab4d9p-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.2030039337397252e-15
+      },
+      {
+        "row": "2022-07-04 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0241613022913694",
+        "right": "0.0241613022913693",
+        "left_hex": "0x1.8bdbd8cae4949p-6",
+        "right_hex": "0x1.8bdbd8cae492cp-6",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 4.16426070057469e-15
+      },
+      {
+        "row": "2022-07-13 00:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0384035243899676",
+        "right": "0.0384035243899677",
+        "left_hex": "0x1.3a9a0729cb27bp-5",
+        "right_hex": "0x1.3a9a0729cb289p-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 2.5295729024307633e-15
+      },
+      {
+        "row": "2022-07-13 01:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0499671989356096",
+        "right": "0.0499671989356095",
+        "left_hex": "0x1.9954cfa9a32dbp-5",
+        "right_hex": "0x1.9954cfa9a32ccp-5",
+        "absolute_difference": 1.0408340855860843e-16,
+        "relative_difference": 2.083034686269604e-15
+      },
+      {
+        "row": "2022-07-20 06:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0168811836924845",
+        "right": "0.0168811836924844",
+        "left_hex": "0x1.1494d0f820986p-6",
+        "right_hex": "0x1.1494d0f820969p-6",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 5.960124801642205e-15
+      },
+      {
+        "row": "2022-07-20 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.3353131532472341",
+        "right": "0.335313153247234",
+        "left_hex": "0x1.575c54cc76476p-2",
+        "right_hex": "0x1.575c54cc76474p-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 3.311003501871469e-16
+      },
+      {
+        "row": "2022-08-04 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0734749823061797",
+        "right": "0.0734749823061796",
+        "left_hex": "0x1.2cf41a61447cbp-4",
+        "right_hex": "0x1.2cf41a61447c4p-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.3221441040963782e-15
+      },
+      {
+        "row": "2022-08-11 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.33998467278965",
+        "right": "0.3399846727896499",
+        "left_hex": "0x1.5c24f12b175afp-2",
+        "right_hex": "0x1.5c24f12b175adp-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 3.26550904638003e-16
+      },
+      {
+        "row": "2022-08-17 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0434686852279809",
+        "right": "0.0434686852279808",
+        "left_hex": "0x1.641870ae89985p-5",
+        "right_hex": "0x1.641870ae89977p-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 2.2348160323967892e-15
+      },
+      {
+        "row": "2022-08-21 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.9446313677145044",
+        "right": "0.9446313677145042",
+        "left_hex": "0x1.e3a6b8fe38168p-1",
+        "right_hex": "0x1.e3a6b8fe38166p-1",
+        "absolute_difference": 2.220446049250313e-16,
+        "relative_difference": 2.3505952958375587e-16
+      },
+      {
+        "row": "2022-08-22 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.8379637628487624",
+        "right": "0.8379637628487625",
+        "left_hex": "0x1.ad099619564a2p-1",
+        "right_hex": "0x1.ad099619564a3p-1",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.3249057702099368e-16
+      },
+      {
+        "row": "2022-08-22 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.8466898767880754",
+        "right": "0.8466898767880755",
+        "left_hex": "0x1.b18155e5516f7p-1",
+        "right_hex": "0x1.b18155e5516f8p-1",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.3112510909387462e-16
+      },
+      {
+        "row": "2022-08-22 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.5732278023560199",
+        "right": "0.57322780235602",
+        "left_hex": "0x1.257e1d508dda7p-1",
+        "right_hex": "0x1.257e1d508dda8p-1",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.9367920049621387e-16
+      },
+      {
+        "row": "2022-08-24 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.6294448308780345",
+        "right": "0.6294448308780343",
+        "left_hex": "0x1.424697c683cb2p-1",
+        "right_hex": "0x1.424697c683cb0p-1",
+        "absolute_difference": 2.220446049250313e-16,
+        "relative_difference": 3.5276261561365683e-16
+      },
+      {
+        "row": "2022-08-28 03:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.025052096858082",
+        "right": "0.0250520968580819",
+        "left_hex": "0x1.9a741c2ce86ebp-6",
+        "right_hex": "0x1.9a741c2ce86cep-6",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 4.016189230651005e-15
+      },
+      {
+        "row": "2022-08-29 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.2596928606322815",
+        "right": "0.2596928606322814",
+        "left_hex": "0x1.09ececddae6c4p-2",
+        "right_hex": "0x1.09ececddae6c3p-2",
+        "absolute_difference": 5.551115123125783e-17,
+        "relative_difference": 2.1375694001022312e-16
+      },
+      {
+        "row": "2022-08-31 04:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0941681242485657",
+        "right": "0.0941681242485658",
+        "left_hex": "0x1.81b66f5f92731p-4",
+        "right_hex": "0x1.81b66f5f92738p-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.0316071964891106e-15
+      },
+      {
+        "row": "2022-09-03 15:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.6721234382757335",
+        "right": "0.6721234382757333",
+        "left_hex": "0x1.5820903489e84p-1",
+        "right_hex": "0x1.5820903489e82p-1",
+        "absolute_difference": 2.220446049250313e-16,
+        "relative_difference": 3.303628355747642e-16
+      },
+      {
+        "row": "2022-09-05 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.6305372192905511",
+        "right": "0.630537219290551",
+        "left_hex": "0x1.42d5c63f87035p-1",
+        "right_hex": "0x1.42d5c63f87034p-1",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.76075732035981e-16
+      },
+      {
+        "row": "2022-09-05 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1919728025520743",
+        "right": "0.1919728025520742",
+        "left_hex": "0x1.892909657603dp-3",
+        "right_hex": "0x1.8929096576039p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 5.783230800748449e-16
+      },
+      {
+        "row": "2022-09-06 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.399215814246491",
+        "right": "0.3992158142464909",
+        "left_hex": "0x1.98cc07c8f0528p-2",
+        "right_hex": "0x1.98cc07c8f0526p-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 2.781009631897154e-16
+      },
+      {
+        "row": "2022-09-10 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0249230110488537",
+        "right": "0.0249230110488536",
+        "left_hex": "0x1.9856af57d9e12p-6",
+        "right_hex": "0x1.9856af57d9df5p-6",
+        "absolute_difference": 1.0061396160665481e-16,
+        "relative_difference": 4.0369906111838925e-15
+      },
+      {
+        "row": "2022-09-21 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.2424425053368063",
+        "right": "0.2424425053368062",
+        "left_hex": "0x1.f085b23ca7b53p-3",
+        "right_hex": "0x1.f085b23ca7b4fp-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 4.579324995354305e-16
+      },
+      {
+        "row": "2022-09-24 03:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1115332231173005",
+        "right": "0.1115332231173004",
+        "left_hex": "0x1.c8d70f9b4ce8fp-4",
+        "right_hex": "0x1.c8d70f9b4ce88p-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 8.709917273038316e-16
+      },
+      {
+        "row": "2022-10-02 15:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.3971807730429979",
+        "right": "0.3971807730429978",
+        "left_hex": "0x1.96b68e7b4758cp-2",
+        "right_hex": "0x1.96b68e7b4758ap-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 2.7952587334960604e-16
+      },
+      {
+        "row": "2022-10-02 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.7433407561342299",
+        "right": "0.7433407561342298",
+        "left_hex": "0x1.7c9728dac2c79p-1",
+        "right_hex": "0x1.7c9728dac2c78p-1",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.4935586613048247e-16
+      },
+      {
+        "row": "2022-10-02 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.8985362107796919",
+        "right": "0.898536210779692",
+        "left_hex": "0x1.cc0cf02f241dcp-1",
+        "right_hex": "0x1.cc0cf02f241ddp-1",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.2355907433733542e-16
+      },
+      {
+        "row": "2022-10-15 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.3678607094076174",
+        "right": "0.3678607094076173",
+        "left_hex": "0x1.78b07a518e6a0p-2",
+        "right_hex": "0x1.78b07a518e69ep-2",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 3.0180527472286955e-16
+      },
+      {
+        "row": "2022-10-15 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1582782497626037",
+        "right": "0.1582782497626036",
+        "left_hex": "0x1.4427631330223p-3",
+        "right_hex": "0x1.442763133021fp-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 7.014375167089244e-16
+      },
+      {
+        "row": "2022-10-16 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1825473076599001",
+        "right": "0.1825473076599",
+        "left_hex": "0x1.75db5ce2fa1abp-3",
+        "right_hex": "0x1.75db5ce2fa1a7p-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 6.081837299367837e-16
+      },
+      {
+        "row": "2022-10-17 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0379759671100947",
+        "right": "0.0379759671100948",
+        "left_hex": "0x1.37196018b2d16p-5",
+        "right_hex": "0x1.37196018b2d25p-5",
+        "absolute_difference": 1.0408340855860843e-16,
+        "relative_difference": 2.740770452451253e-15
+      },
+      {
+        "row": "2022-10-17 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0571872376512858",
+        "right": "0.0571872376512859",
+        "left_hex": "0x1.d47a546ebf4d7p-5",
+        "right_hex": "0x1.d47a546ebf4e6p-5",
+        "absolute_difference": 1.0408340855860843e-16,
+        "relative_difference": 1.820046094782269e-15
+      },
+      {
+        "row": "2022-10-19 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.1480649681094266",
+        "right": "0.1480649681094265",
+        "left_hex": "0x1.2f3caf9db4c70p-3",
+        "right_hex": "0x1.2f3caf9db4c6cp-3",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 7.498215403691252e-16
+      },
+      {
+        "row": "2022-10-27 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0801227244170643",
+        "right": "0.0801227244170642",
+        "left_hex": "0x1.482ec4109a77cp-4",
+        "right_hex": "0x1.482ec4109a774p-4",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.385653112400537e-15
+      },
+      {
+        "row": "2022-10-30 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0275959996184364",
+        "right": "0.0275959996184363",
+        "left_hex": "0x1.c42202f724aa1p-6",
+        "right_hex": "0x1.c42202f724a85p-6",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 3.5202390200716147e-15
+      },
+      {
+        "row": "2022-10-31 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0651841124441734",
+        "right": "0.0651841124441733",
+        "left_hex": "0x1.0afe7ef2aa07dp-4",
+        "right_hex": "0x1.0afe7ef2aa076p-4",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.4903096937601187e-15
+      },
+      {
+        "row": "2022-10-31 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0117755001101021",
+        "right": "0.0117755001101022",
+        "left_hex": "0x1.81dc0deef7a87p-7",
+        "right_hex": "0x1.81dc0deef7ac0p-7",
+        "absolute_difference": 9.8879238130678e-17,
+        "relative_difference": 8.397030886683915e-15
+      },
+      {
+        "row": "2022-11-02 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.8533209212080746",
+        "right": "0.8533209212080747",
+        "left_hex": "0x1.b4e67ad3299cap-1",
+        "right_hex": "0x1.b4e67ad3299cbp-1",
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 1.3010615315201426e-16
+      },
+      {
+        "row": "2022-11-11 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left": "0.0540256134148814",
+        "right": "0.0540256134148813",
+        "left_hex": "0x1.ba93ec586c94bp-5",
+        "right_hex": "0x1.ba93ec586c93dp-5",
+        "absolute_difference": 9.71445146547012e-17,
+        "relative_difference": 1.7981196050231734e-15
+      }
+    ],
+    "textually_differing_cells": 903,
+    "textually_differing_but_parsed_equal_cells": 778,
+    "text_per_column": {
+      "ec2022_030_Huascachaca": {
+        "textually_differing_cells": 76,
+        "parsed_equal_cells": 65,
+        "parsed_differing_cells": 11
+      },
+      "ec2022_074_Villonaco": {
+        "textually_differing_cells": 827,
+        "parsed_equal_cells": 713,
+        "parsed_differing_cells": 114
+      }
+    },
+    "text_samples": [
+      {
+        "row": "2022-01-01 03:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "5.4258412236469e-05",
+        "right_text": "5.425841223646691e-05",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-01-01 04:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0064727452299436754",
+        "right_text": "0.006472745229943671",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-01 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.03776838493420284",
+        "right_text": "0.037768384934202856",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-01 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.02526769691419276",
+        "right_text": "0.025267696914192766",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-02 06:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.02706954506709119",
+        "right_text": "0.027069545067091184",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-02 07:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.018303792279536893",
+        "right_text": "0.01830379227953689",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-02 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.016928437560472444",
+        "right_text": "0.01692843756047244",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-03 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.09958867630051416",
+        "right_text": "0.09958867630051417",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-03 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.03883121475419011",
+        "right_text": "0.038831214754190116",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-04 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.044220417441100605",
+        "right_text": "0.0442204174411006",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-05 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.05853605222373816",
+        "right_text": "0.058536052223738165",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-06 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.033675294967469585",
+        "right_text": "0.03367529496746958",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-07 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.00437574391900643",
+        "right_text": "0.004375743919006425",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-07 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0015998589518663373",
+        "right_text": "0.0015998589518663353",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-08 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.01641557367997586",
+        "right_text": "0.016415573679975856",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-09 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.04467239421009042",
+        "right_text": "0.044672394210090415",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-09 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.044586089724286605",
+        "right_text": "0.0445860897242866",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-10 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.09216597333633901",
+        "right_text": "0.09216597333633902",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-10 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.042563288272409266",
+        "right_text": "0.04256328827240926",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-10 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.12039428291401912",
+        "right_text": "0.1203942829140191",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-10 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0657985384501512",
+        "right_text": "0.06579853845015118",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-01-11 00:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.010839091298365142",
+        "right_text": "0.010839091298365145",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-11 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0433025299312778",
+        "right_text": "0.04330252993127779",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-01-12 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.037416756397375725",
+        "right_text": "0.03741675639737573",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-12 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.10284923286268056",
+        "right_text": "0.10284923286268055",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-13 15:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.008145430669670977",
+        "right_text": "0.008145430669670972",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-14 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.001471341796272127",
+        "right_text": "0.0014713417962721248",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-14 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.00035666363077912317",
+        "right_text": "0.0003566636307791211",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-14 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.10085891275535648",
+        "right_text": "0.10085891275535645",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-15 10:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.011379458241463266",
+        "right_text": "0.011379458241463272",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-15 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.018368266894085866",
+        "right_text": "0.018368266894085862",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-15 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.015795267454483095",
+        "right_text": "0.015795267454483092",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-16 00:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.009286949744679215",
+        "right_text": "0.009286949744679212",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-16 03:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.03805748698724277",
+        "right_text": "0.038057486987242775",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-16 05:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.07099973842873723",
+        "right_text": "0.07099973842873722",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-16 08:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.023513113586887614",
+        "right_text": "0.023513113586887603",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-16 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.07106658316053309",
+        "right_text": "0.07106658316053308",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-16 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.010908091953807672",
+        "right_text": "0.010908091953807675",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-17 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.013960336554817408",
+        "right_text": "0.013960336554817402",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-17 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0022608035640413085",
+        "right_text": "0.0022608035640413107",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-18 04:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.009978658024137046",
+        "right_text": "0.009978658024137041",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-18 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.029200445939689984",
+        "right_text": "0.029200445939689974",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-19 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.170926347150884",
+        "right_text": "0.17092634715088398",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-01-19 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0561523307608424",
+        "right_text": "0.056152330760842396",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-01-20 02:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.03079713719305814",
+        "right_text": "0.030797137193058134",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-20 03:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.1725407163505224",
+        "right_text": "0.17254071635052237",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-01-20 04:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.2004941076876169",
+        "right_text": "0.20049410768761697",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-20 07:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0628217079812458",
+        "right_text": "0.06282170798124578",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-01-20 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.03781765926742339",
+        "right_text": "0.0378176592674234",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-01-21 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.060877178611113275",
+        "right_text": "0.060877178611113254",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-23 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.044200489801671274",
+        "right_text": "0.04420048980167126",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-23 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.12448267876825037",
+        "right_text": "0.12448267876825035",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-23 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.18870699353004622",
+        "right_text": "0.1887069935300462",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-24 08:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.18153794943300908",
+        "right_text": "0.18153794943300905",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-24 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.038949541715871935",
+        "right_text": "0.03894954171587194",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-24 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.11725853331418848",
+        "right_text": "0.11725853331418847",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-25 00:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.01638012310263682",
+        "right_text": "0.016380123102636816",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-26 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.021101697365608612",
+        "right_text": "0.021101697365608615",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-26 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.19879489915036402",
+        "right_text": "0.19879489915036405",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-26 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.11871758758371868",
+        "right_text": "0.11871758758371867",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-26 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.15411596756445597",
+        "right_text": "0.154115967564456",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-01-27 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.009762805987891893",
+        "right_text": "0.009762805987891887",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-28 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.07618815044159534",
+        "right_text": "0.07618815044159533",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-30 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.11392920995262244",
+        "right_text": "0.11392920995262243",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-01-30 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.06380453852442476",
+        "right_text": "0.06380453852442475",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-01 08:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0037804263462721797",
+        "right_text": "0.003780426346272176",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-01 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.11093508065685762",
+        "right_text": "0.1109350806568576",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-01 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0057274978106246184",
+        "right_text": "0.005727497810624614",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-02 07:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.014021616826044298",
+        "right_text": "0.014021616826044293",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-03 06:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.008402197797941139",
+        "right_text": "0.008402197797941135",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-03 07:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.008252236222942579",
+        "right_text": "0.008252236222942575",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-03 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.07082816358942301",
+        "right_text": "0.070828163589423",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-03 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.2996477044321279",
+        "right_text": "0.2996477044321278",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-02-03 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.10343833125432478",
+        "right_text": "0.10343833125432476",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-05 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0861442165147514",
+        "right_text": "0.08614421651475139",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-02-05 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.2668722420005461",
+        "right_text": "0.26687224200054604",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-02-06 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.005962888701110313",
+        "right_text": "0.005962888701110309",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-06 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.1039235442076257",
+        "right_text": "0.10392354420762567",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-02-06 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.15738834651519412",
+        "right_text": "0.15738834651519407",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-02-06 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.01391531660412925",
+        "right_text": "0.013915316604129245",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-07 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.004125224820153491",
+        "right_text": "0.004125224820153488",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-07 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.03666198580467139",
+        "right_text": "0.036661985804671386",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-08 03:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.008715593485064671",
+        "right_text": "0.008715593485064666",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-08 05:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.006026968943075918",
+        "right_text": "0.006026968943075914",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-09 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.08055996879240616",
+        "right_text": "0.08055996879240615",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-10 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.10802558984887856",
+        "right_text": "0.10802558984887854",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-11 18:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.09978544858022154",
+        "right_text": "0.09978544858022155",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-11 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.02148558670311891",
+        "right_text": "0.021485586703118915",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-12 07:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.002851351903256267",
+        "right_text": "0.002851351903256269",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-12 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.21734034224409357",
+        "right_text": "0.21734034224409352",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-12 21:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.038077640260838305",
+        "right_text": "0.03807764026083832",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-13 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0066967570978343025",
+        "right_text": "0.006696757097834299",
+        "parsed_equal": false
+      },
+      {
+        "row": "2022-02-13 20:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0069644757005857824",
+        "right_text": "0.006964475700585778",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-14 16:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.014878419770754405",
+        "right_text": "0.0148784197707544",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-14 17:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.08865196068310285",
+        "right_text": "0.08865196068310284",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-14 19:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.10233754081219608",
+        "right_text": "0.10233754081219607",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-14 22:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.0016415980279307345",
+        "right_text": "0.0016415980279307324",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-15 23:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.004418591686938032",
+        "right_text": "0.004418591686938028",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-16 01:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.005261326887155755",
+        "right_text": "0.00526132688715576",
+        "parsed_equal": true
+      },
+      {
+        "row": "2022-02-16 07:00:00",
+        "column": "ec2022_074_Villonaco",
+        "left_text": "0.011944047309763535",
+        "right_text": "0.011944047309763539",
+        "parsed_equal": true
+      }
+    ]
+  }
+}

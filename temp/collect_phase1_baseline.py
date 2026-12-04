@@ -9,6 +9,7 @@ import json
 import locale
 import os
 import platform
+import shutil
 import subprocess
 import sys
 import time
@@ -18,7 +19,8 @@ from pathlib import Path
 import pandas as pd
 
 
-ROOT = Path(__file__).resolve().parents[1]
+SCRIPT_PATH = Path(__file__).resolve()
+ROOT = SCRIPT_PATH.parents[1] if len(SCRIPT_PATH.parents) > 1 else Path.cwd()
 ARTIFACTS = (
     "data/processed/demand/demand_profiles_2022_mw.csv",
     "data/processed/generation/hydro_availability_2022.csv",
@@ -109,15 +111,47 @@ def package_versions() -> dict[str, str | None]:
     return versions
 
 
+def environment_manager_record() -> dict[str, object]:
+    """Capture the active Conda-compatible manager and its resolved package set."""
+
+    for manager in ("micromamba", "conda"):
+        executable = shutil.which(manager)
+        if executable is None:
+            continue
+        prefix_args = ("--prefix", sys.prefix)
+        explicit_args = ("list", *prefix_args, "--explicit")
+        if manager == "conda":
+            explicit_args += ("--sha256",)
+        package_list = command(executable, "list", *prefix_args, "--json")
+        parsed_packages: object = package_list["output"]
+        if package_list["returncode"] == 0:
+            try:
+                parsed_packages = json.loads(str(package_list["output"]))
+            except json.JSONDecodeError:
+                pass
+        return {
+            "name": manager,
+            "executable": executable,
+            "version": command(executable, "--version"),
+            "resolved_packages_returncode": package_list["returncode"],
+            "resolved_packages": parsed_packages,
+            "explicit_package_list": command(executable, *explicit_args),
+        }
+    return {"name": None, "error": "no Conda-compatible manager found on PATH"}
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser()
     parser.add_argument("--label", required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--repository", type=Path, default=ROOT)
     return parser
 
 
 def main() -> int:
+    global ROOT
     args = build_parser().parse_args()
+    ROOT = args.repository.resolve()
     specification = ROOT / "config/environment_ec.yaml"
     record = {
         "label": args.label,
@@ -144,6 +178,7 @@ def main() -> int:
             "prefix": sys.prefix,
             "conda_default_env": os.environ.get("CONDA_DEFAULT_ENV"),
         },
+        "environment_manager": environment_manager_record(),
         "packages": package_versions(),
         "pip_check": command(sys.executable, "-m", "pip", "check"),
         "artifacts": [artifact_record(relative) for relative in ARTIFACTS],

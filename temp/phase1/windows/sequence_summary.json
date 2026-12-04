@@ -1,0 +1,69 @@
+{
+  "status": "failure",
+  "repository_root": "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\repository",
+  "python_executable": "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\envs\\pypsa-earth-ec\\python.exe",
+  "started_utc": "2026-12-04T13:15:22.853615+00:00",
+  "finished_utc": "2026-12-04T13:19:41.437935+00:00",
+  "notebooks": [
+    {
+      "notebook": "notebooks/00_preflight_and_data_inventory.ipynb",
+      "status": "success",
+      "returncode": 0,
+      "started_utc": "2026-12-04T13:15:22.853615+00:00",
+      "finished_utc": "2026-12-04T13:15:42.450652+00:00",
+      "duration_seconds": 19.593,
+      "log": "00_preflight_and_data_inventory.log",
+      "executed_copy": "00_preflight_and_data_inventory.executed.ipynb"
+    },
+    {
+      "notebook": "notebooks/01_prepare_2022_demand.ipynb",
+      "status": "success",
+      "returncode": 0,
+      "started_utc": "2026-12-04T13:15:42.450652+00:00",
+      "finished_utc": "2026-12-04T13:15:55.676287+00:00",
+      "duration_seconds": 13.219,
+      "log": "01_prepare_2022_demand.log",
+      "executed_copy": "01_prepare_2022_demand.executed.ipynb"
+    },
+    {
+      "notebook": "notebooks/02_prepare_2022_generation.ipynb",
+      "status": "success",
+      "returncode": 0,
+      "started_utc": "2026-12-04T13:15:55.677286+00:00",
+      "finished_utc": "2026-12-04T13:16:03.908177+00:00",
+      "duration_seconds": 8.235,
+      "log": "02_prepare_2022_generation.log",
+      "executed_copy": "02_prepare_2022_generation.executed.ipynb"
+    },
+    {
+      "notebook": "notebooks/03_prepare_renewable_and_hydro_profiles.ipynb",
+      "status": "success",
+      "returncode": 0,
+      "started_utc": "2026-12-04T13:16:03.909176+00:00",
+      "finished_utc": "2026-12-04T13:16:14.842963+00:00",
+      "duration_seconds": 10.937,
+      "log": "03_prepare_renewable_and_hydro_profiles.log",
+      "executed_copy": "03_prepare_renewable_and_hydro_profiles.executed.ipynb"
+    },
+    {
+      "notebook": "notebooks/04_build_and_validate_2022_topology.ipynb",
+      "status": "success",
+      "returncode": 0,
+      "started_utc": "2026-12-04T13:16:14.843965+00:00",
+      "finished_utc": "2026-12-04T13:19:30.643053+00:00",
+      "duration_seconds": 195.797,
+      "log": "04_build_and_validate_2022_topology.log",
+      "executed_copy": "04_build_and_validate_2022_topology.executed.ipynb"
+    },
+    {
+      "notebook": "notebooks/05_assemble_and_smoke_test_2022_network.ipynb",
+      "status": "failure",
+      "returncode": 1,
+      "started_utc": "2026-12-04T13:19:30.643580+00:00",
+      "finished_utc": "2026-12-04T13:19:41.436929+00:00",
+      "duration_seconds": 10.797,
+      "log": "05_assemble_and_smoke_test_2022_network.log",
+      "executed_copy": null
+    }
+  ]
+}

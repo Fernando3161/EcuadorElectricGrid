@@ -1,0 +1,56 @@
+{
+  "status": "failure",
+  "repository": "/workspace",
+  "python_executable": "/opt/conda/envs/pypsa-earth-ec/bin/python",
+  "checks": [
+    {
+      "name": "pip-check",
+      "command": [
+        "/opt/conda/envs/pypsa-earth-ec/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "status": "success",
+      "started_utc": "2026-12-04T13:54:33.459273+00:00",
+      "finished_utc": "2026-12-04T13:54:33.933519+00:00",
+      "duration_seconds": 0.474,
+      "log": "pip-check.log"
+    },
+    {
+      "name": "preflight-00",
+      "command": [
+        "/opt/conda/envs/pypsa-earth-ec/bin/python",
+        "-m",
+        "src.preflight",
+        "--stage",
+        "00_preflight"
+      ],
+      "returncode": 0,
+      "status": "success",
+      "started_utc": "2026-12-04T13:54:33.936602+00:00",
+      "finished_utc": "2026-12-04T13:54:35.698019+00:00",
+      "duration_seconds": 1.761,
+      "log": "preflight-00.log"
+    },
+    {
+      "name": "unit-tests",
+      "command": [
+        "/opt/conda/envs/pypsa-earth-ec/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "returncode": 1,
+      "status": "failure",
+      "started_utc": "2026-12-04T13:54:35.700460+00:00",
+      "finished_utc": "2026-12-04T13:54:38.990456+00:00",
+      "duration_seconds": 3.29,
+      "log": "unit-tests.log"
+    }
+  ]
+}

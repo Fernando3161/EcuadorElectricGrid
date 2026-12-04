@@ -1,0 +1,64 @@
+/opt/conda/envs/pypsa-earth-ec/lib/python3.11/site-packages/nbformat/__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+Running HiGHS 1.11.0 (git hash: n/a): Copyright (c) 2025 HiGHS under MIT licence terms
+LP   linopy-problem-daodbmhe has 7875242 rows; 3337560 cols; 12570600 nonzeros
+Coefficient ranges:
+  Matrix [1e+00, 1e+02]
+  Cost   [4e+01, 1e+06]
+  Bound  [0e+00, 0e+00]
+  RHS    [1e-09, 5e+05]
+Presolving model
+1033622 rows, 2895238 cols, 5181538 nonzeros  5s
+878692 rows, 2113396 cols, 4306087 nonzeros  18s
+Dependent equations search running on 867809 equations with time limit of 1000.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.40s (limit = 1000.00s)
+867810 rows, 2091596 cols, 4273405 nonzeros  23s
+Presolve : Reductions: rows 867810(-7007432); columns 2091596(-1245964); elements 4273405(-8297195)
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 26s
+      75022     2.7881703991e+07 Pr: 795946(1.26833e+09); Du: 0(3.21681e-05) 31s
+     148519     2.7887567901e+07 Pr: 757887(1.0964e+09); Du: 0(3.73906e-05) 36s
+     204796     2.7889723555e+07 Pr: 691451(7.30231e+08); Du: 0(3.23402e-05) 41s
+     252802     2.7891254319e+07 Pr: 648549(5.66264e+08); Du: 0(3.06449e-05) 47s
+     297172     2.7892348242e+07 Pr: 606713(5.19755e+08); Du: 0(3.00432e-05) 52s
+     331930     2.7893198706e+07 Pr: 581141(4.78187e+08); Du: 0(3.11597e-05) 57s
+     357770     2.7893757156e+07 Pr: 561374(4.29292e+08); Du: 0(2.53391e-05) 63s
+     376988     2.7894186643e+07 Pr: 542578(4.05786e+08); Du: 0(2.08144e-05) 68s
+     396652     2.7894848834e+07 Pr: 522876(4.01249e+08); Du: 0(2.16338e-05) 74s
+     412465     2.7895337869e+07 Pr: 506277(3.85171e+08); Du: 0(2.03513e-05) 79s
+     428584     2.7895798165e+07 Pr: 488378(3.64768e+08); Du: 0(1.81424e-05) 85s
+     443973     2.7896200852e+07 Pr: 470873(3.37418e+08); Du: 0(1.85112e-05) 91s
+     460166     2.7896588779e+07 Pr: 454304(3.15319e+08); Du: 0(1.78166e-05) 97s
+     472427     2.7896880523e+07 Pr: 441984(2.95199e+08); Du: 0(1.60934e-05) 102s
+     488486     2.7897250170e+07 Pr: 425028(2.6599e+08); Du: 0(1.48183e-05) 108s
+     505619     2.7897588242e+07 Pr: 408672(2.41933e+08); Du: 0(1.54257e-05) 114s
+     523750     2.7897910240e+07 Pr: 393516(2.26783e+08); Du: 0(1.48624e-05) 119s
+     543699     2.7898317786e+07 Pr: 376265(2.14327e+08); Du: 0(1.45604e-05) 125s
+     558390     2.7921044354e+07 Pr: 363725(2.08704e+08); Du: 0(1.36446e-05) 130s
+     573378     2.8016624618e+07 Pr: 351173(1.97022e+08); Du: 0(1.32489e-05) 136s
+     588358     2.8082613424e+07 Pr: 337227(1.81893e+08); Du: 0(1.18344e-05) 141s
+     603303     3.0124054478e+07 Pr: 325151(1.76881e+08); Du: 0(1.07531e-05) 146s
+     623178     4.0468801101e+07 Pr: 305211(1.60189e+08); Du: 0(8.84762e-06) 153s
+     637997     6.8323565975e+07 Pr: 287784(1.46711e+08); Du: 0(7.08125e-06) 159s
+     657997     1.1645163464e+08 Pr: 264422(1.28706e+08); Du: 0(4.89355e-06) 165s
+     677997     1.9440376637e+08 Pr: 241157(1.07575e+08); Du: 0(4.18192e-06) 171s
+     697640     3.1191026843e+08 Pr: 216224(7.61168e+07); Du: 0(2.47307e-06) 177s
+     722552     5.6995679737e+08 Pr: 188112(4.6993e+07); Du: 0(2.08636e-06) 183s
+     752552     8.0083930573e+08 Pr: 156403(2.94104e+07); Du: 0(2.33868e-06) 188s
+     787552     8.5861930569e+08 Pr: 127402(2.17496e+07); Du: 0(5.5272e-06) 193s
+     817552     1.0142055874e+09 Pr: 101716(1.69999e+07); Du: 0(5.5931e-06) 199s
+     847552     1.1695402975e+09 Pr: 67224(1.1162e+07); Du: 0(2.17009e-06) 204s
+     872552     1.4247899282e+09 Pr: 46725(7.74685e+06); Du: 0(1.66271e-06) 210s
+     902552     1.6513727122e+09 Pr: 16733(1.60229e+06); Du: 0(1.64048e-06) 216s
+     917957     1.6893613384e+09 Pr: 0(0); Du: 0(1.58694e-08) 220s
+Solving the original LP from the solution after postsolve
+Model name          : linopy-problem-daodbmhe
+Model status        : Optimal
+Simplex   iterations: 917957
+Objective value     :  1.6893613384e+09
+P-D objective error :  1.7902266414e-13
+HiGHS run time      :        249.84
+Notebook executed successfully: /workspace/notebooks/06_run_and_validate_2022_full_year.ipynb
+Executed copy: /evidence/executed_notebooks/06_run_and_validate_2022_full_year.executed.ipynb

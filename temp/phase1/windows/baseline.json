@@ -1,0 +1,3171 @@
+{
+  "label": "windows-clean",
+  "collected_utc": "2026-12-04T13:47:18.591332+00:00",
+  "repository": {
+    "commit": "88ec62b39efa2419e930686aa7ec563a31a54956",
+    "branch": "",
+    "status_porcelain": "",
+    "core_autocrlf": "false",
+    "environment_spec_sha256": "43b5da7af0169e25dde0659a065f1c6e4f1bbb664528d80850d0f9f450937be7"
+  },
+  "platform": {
+    "system": "Windows",
+    "release": "10",
+    "version": "10.0.26100",
+    "machine": "AMD64",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "timezone": "Mitteleurop\u00e4ische Zeit",
+    "locale": "LC_COLLATE=C;LC_CTYPE=German_Germany.1252;LC_MONETARY=C;LC_NUMERIC=C;LC_TIME=C"
+  },
+  "python": {
+    "version": "3.11.14",
+    "executable": "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\envs\\pypsa-earth-ec\\python.exe",
+    "prefix": "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\envs\\pypsa-earth-ec",
+    "conda_default_env": "pypsa-earth-ec"
+  },
+  "environment_manager": {
+    "name": "conda",
+    "executable": "C:\\Software\\Anaconda3\\Scripts\\conda.EXE",
+    "version": {
+      "args": [
+        "C:\\Software\\Anaconda3\\Scripts\\conda.EXE",
+        "--version"
+      ],
+      "returncode": 0,
+      "output": "conda 25.5.1"
+    },
+    "resolved_packages_returncode": 0,
+    "resolved_packages": [
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "hd8ed1ab_3",
+        "channel": "conda-forge",
+        "dist_name": "_python_abi3_support-1.0-hd8ed1ab_3",
+        "name": "_python_abi3_support",
+        "platform": "noarch",
+        "version": "1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "aiohappyeyeballs-2.7.1-pyhd8ed1ab_0",
+        "name": "aiohappyeyeballs",
+        "platform": "noarch",
+        "version": "2.7.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h5b24874_1",
+        "channel": "conda-forge",
+        "dist_name": "aiohttp-3.14.5-py311h5b24874_1",
+        "name": "aiohttp",
+        "platform": "win-64",
+        "version": "3.14.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "aiosignal-1.4.0-pyhd8ed1ab_0",
+        "name": "aiosignal",
+        "platform": "noarch",
+        "version": "1.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyh5ded981_1",
+        "channel": "conda-forge",
+        "dist_name": "anyio-4.16.0-pyh5ded981_1",
+        "name": "anyio",
+        "platform": "noarch",
+        "version": "4.16.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "argon2-cffi-25.1.0-pyhd8ed1ab_0",
+        "name": "argon2-cffi",
+        "platform": "noarch",
+        "version": "25.1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311h8beca3f_0",
+        "channel": "conda-forge",
+        "dist_name": "argon2-cffi-bindings-26.2.0-py311h8beca3f_0",
+        "name": "argon2-cffi-bindings",
+        "platform": "win-64",
+        "version": "26.2.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "arrow-1.4.0-pyhcf101f3_0",
+        "name": "arrow",
+        "platform": "noarch",
+        "version": "1.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "asttokens-3.0.2-pyhd8ed1ab_0",
+        "name": "asttokens",
+        "platform": "noarch",
+        "version": "3.0.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "async-lru-2.4.0-pyh5ded981_0",
+        "name": "async-lru",
+        "platform": "noarch",
+        "version": "2.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "attrs-26.1.0-pyhcf101f3_0",
+        "name": "attrs",
+        "platform": "noarch",
+        "version": "26.1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "babel-2.19.0-pyh5ded981_0",
+        "name": "babel",
+        "platform": "noarch",
+        "version": "2.19.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyha770c72_0",
+        "channel": "conda-forge",
+        "dist_name": "beautifulsoup4-4.15.0-pyha770c72_0",
+        "name": "beautifulsoup4",
+        "platform": "noarch",
+        "version": "4.15.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "bleach-6.4.0-pyhcf101f3_0",
+        "name": "bleach",
+        "platform": "noarch",
+        "version": "6.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hac0b51c_0",
+        "channel": "conda-forge",
+        "dist_name": "bleach-with-css-6.4.0-hac0b51c_0",
+        "name": "bleach-with-css",
+        "platform": "noarch",
+        "version": "6.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h12952c6_1",
+        "channel": "conda-forge",
+        "dist_name": "blosc-1.21.7-h12952c6_1",
+        "name": "blosc",
+        "platform": "win-64",
+        "version": "1.21.7"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "np2py311h96af300_4",
+        "channel": "conda-forge",
+        "dist_name": "bottleneck-1.6.0-np2py311h96af300_4",
+        "name": "bottleneck",
+        "platform": "win-64",
+        "version": "1.6.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "branca-0.8.2-pyhd8ed1ab_0",
+        "name": "branca",
+        "platform": "noarch",
+        "version": "0.8.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "hc8c2fe1_1",
+        "channel": "conda-forge",
+        "dist_name": "brotli-1.2.1-hc8c2fe1_1",
+        "name": "brotli",
+        "platform": "win-64",
+        "version": "1.2.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "hd477307_1",
+        "channel": "conda-forge",
+        "dist_name": "brotli-bin-1.2.1-hd477307_1",
+        "name": "brotli-bin",
+        "platform": "win-64",
+        "version": "1.2.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 10,
+        "build_string": "h0ad9c76_10",
+        "channel": "conda-forge",
+        "dist_name": "bzip2-1.0.8-h0ad9c76_10",
+        "name": "bzip2",
+        "platform": "win-64",
+        "version": "1.0.8"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h6a83c73_0",
+        "channel": "conda-forge",
+        "dist_name": "c-ares-1.34.9-h6a83c73_0",
+        "name": "c-ares",
+        "platform": "win-64",
+        "version": "1.34.9"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h2af8807_0",
+        "channel": "conda-forge",
+        "dist_name": "c-blosc2-3.6.1-h2af8807_0",
+        "name": "c-blosc2",
+        "platform": "win-64",
+        "version": "3.6.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h4c7d964_0",
+        "channel": "conda-forge",
+        "dist_name": "ca-certificates-2026.11.20-h4c7d964_0",
+        "name": "ca-certificates",
+        "platform": "noarch",
+        "version": "2026.11.20"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "cached-property-2.0.1-pyhcf101f3_0",
+        "name": "cached-property",
+        "platform": "noarch",
+        "version": "2.0.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "cached_property-2.0.1-pyhcf101f3_0",
+        "name": "cached_property",
+        "platform": "noarch",
+        "version": "2.0.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "h477c42c_3",
+        "channel": "conda-forge",
+        "dist_name": "cairo-1.18.4-h477c42c_3",
+        "name": "cairo",
+        "platform": "win-64",
+        "version": "1.18.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "certifi-2026.11.20-pyhd8ed1ab_0",
+        "name": "certifi",
+        "platform": "noarch",
+        "version": "2026.11.20"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "py311h3485c13_4",
+        "channel": "conda-forge",
+        "dist_name": "cffi-2.1.1-py311h3485c13_4",
+        "name": "cffi",
+        "platform": "win-64",
+        "version": "2.1.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "py311h17033d2_2",
+        "channel": "conda-forge",
+        "dist_name": "cftime-1.6.5-py311h17033d2_2",
+        "name": "cftime",
+        "platform": "win-64",
+        "version": "1.6.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hdf863ae_0",
+        "channel": "conda-forge",
+        "dist_name": "charset-normalizer-3.5.3-hdf863ae_0",
+        "name": "charset-normalizer",
+        "platform": "win-64",
+        "version": "3.5.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "click-8.5.1-pyh5ded981_0",
+        "name": "click",
+        "platform": "noarch",
+        "version": "8.5.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "cloudpickle-3.1.3-pyh5ded981_0",
+        "name": "cloudpickle",
+        "platform": "noarch",
+        "version": "3.1.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "colorama-0.4.6-pyhd8ed1ab_1",
+        "name": "colorama",
+        "platform": "noarch",
+        "version": "0.4.6"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhe01879c_0",
+        "channel": "conda-forge",
+        "dist_name": "comm-0.2.3-pyhe01879c_0",
+        "name": "comm",
+        "platform": "noarch",
+        "version": "0.2.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "py311h275cad7_4",
+        "channel": "conda-forge",
+        "dist_name": "contourpy-1.3.3-py311h275cad7_4",
+        "name": "contourpy",
+        "platform": "win-64",
+        "version": "1.3.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311hd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "cpython-3.11.18-py311hd8ed1ab_0",
+        "name": "cpython",
+        "platform": "noarch",
+        "version": "3.11.18"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311h22a2859_0",
+        "channel": "conda-forge",
+        "dist_name": "cryptography-51.0.0-py311h22a2859_0",
+        "name": "cryptography",
+        "platform": "win-64",
+        "version": "51.0.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "pyhcf101f3_2",
+        "channel": "conda-forge",
+        "dist_name": "cycler-0.12.1-pyhcf101f3_2",
+        "name": "cycler",
+        "platform": "noarch",
+        "version": "0.12.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhc364b38_0",
+        "channel": "conda-forge",
+        "dist_name": "dask-core-2026.11.0-pyhc364b38_0",
+        "name": "dask-core",
+        "platform": "noarch",
+        "version": "2026.11.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h5dfdfe8_1",
+        "channel": "conda-forge",
+        "dist_name": "debugpy-1.8.22-py311h5dfdfe8_1",
+        "name": "debugpy",
+        "platform": "win-64",
+        "version": "1.8.22"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "decorator-5.3.2-pyhd8ed1ab_0",
+        "name": "decorator",
+        "platform": "noarch",
+        "version": "5.3.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "defusedxml-0.7.1-pyhd8ed1ab_0",
+        "name": "defusedxml",
+        "platform": "noarch",
+        "version": "0.7.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh9f0ad1d_0",
+        "channel": "conda-forge",
+        "dist_name": "deprecation-2.1.0-pyh9f0ad1d_0",
+        "name": "deprecation",
+        "platform": "noarch",
+        "version": "2.1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hac47afa_0",
+        "channel": "conda-forge",
+        "dist_name": "double-conversion-3.4.0-hac47afa_0",
+        "name": "double-conversion",
+        "platform": "win-64",
+        "version": "3.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "exceptiongroup-1.3.2-pyh5ded981_0",
+        "name": "exceptiongroup",
+        "platform": "noarch",
+        "version": "1.3.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "executing-2.3.0-pyhd8ed1ab_0",
+        "name": "executing",
+        "platform": "noarch",
+        "version": "2.3.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "folium-1.0.0-pyh5ded981_0",
+        "name": "folium",
+        "platform": "noarch",
+        "version": "1.0.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hab24e00_0",
+        "channel": "conda-forge",
+        "dist_name": "font-ttf-dejavu-sans-mono-2.37-hab24e00_0",
+        "name": "font-ttf-dejavu-sans-mono",
+        "platform": "noarch",
+        "version": "2.37"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h77eed37_0",
+        "channel": "conda-forge",
+        "dist_name": "font-ttf-inconsolata-3.000-h77eed37_0",
+        "name": "font-ttf-inconsolata",
+        "platform": "noarch",
+        "version": "3.000"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h77eed37_0",
+        "channel": "conda-forge",
+        "dist_name": "font-ttf-source-code-pro-2.038-h77eed37_0",
+        "name": "font-ttf-source-code-pro",
+        "platform": "noarch",
+        "version": "2.038"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "h77eed37_4",
+        "channel": "conda-forge",
+        "dist_name": "font-ttf-ubuntu-0.83-h77eed37_4",
+        "name": "font-ttf-ubuntu",
+        "platform": "noarch",
+        "version": "0.83"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hbf4c354_0",
+        "channel": "conda-forge",
+        "dist_name": "fontconfig-2.18.4-hbf4c354_0",
+        "name": "fontconfig",
+        "platform": "win-64",
+        "version": "2.18.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "0",
+        "channel": "conda-forge",
+        "dist_name": "fonts-conda-ecosystem-1-0",
+        "name": "fonts-conda-ecosystem",
+        "platform": "noarch",
+        "version": "1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "hc364b38_1",
+        "channel": "conda-forge",
+        "dist_name": "fonts-conda-forge-1-hc364b38_1",
+        "name": "fonts-conda-forge",
+        "platform": "noarch",
+        "version": "1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h9780b63_1",
+        "channel": "conda-forge",
+        "dist_name": "fonttools-4.69.1-py311h9780b63_1",
+        "name": "fonttools",
+        "platform": "win-64",
+        "version": "4.69.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "formulaic-1.2.2-pyhd8ed1ab_0",
+        "name": "formulaic",
+        "platform": "noarch",
+        "version": "1.2.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "fqdn-1.6.0-pyh5ded981_0",
+        "name": "fqdn",
+        "platform": "noarch",
+        "version": "1.6.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h57928b3_0",
+        "channel": "conda-forge",
+        "dist_name": "freetype-2.15.0-h57928b3_0",
+        "name": "freetype",
+        "platform": "win-64",
+        "version": "2.15.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "h037be62_3",
+        "channel": "conda-forge",
+        "dist_name": "freexl-2.0.0-h037be62_3",
+        "name": "freexl",
+        "platform": "win-64",
+        "version": "2.0.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311hdf60d3a_1",
+        "channel": "conda-forge",
+        "dist_name": "frozenlist-1.8.0-py311hdf60d3a_1",
+        "name": "frozenlist",
+        "platform": "win-64",
+        "version": "1.8.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "fsspec-2026.9.0-pyhd8ed1ab_0",
+        "name": "fsspec",
+        "platform": "noarch",
+        "version": "2026.9.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "geopandas-1.1.1-pyhd8ed1ab_1",
+        "name": "geopandas",
+        "platform": "noarch",
+        "version": "1.1.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyha770c72_1",
+        "channel": "conda-forge",
+        "dist_name": "geopandas-base-1.1.1-pyha770c72_1",
+        "name": "geopandas-base",
+        "platform": "noarch",
+        "version": "1.1.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h62f7316_0",
+        "channel": "conda-forge",
+        "dist_name": "geos-3.14.1-h62f7316_0",
+        "name": "geos",
+        "platform": "win-64",
+        "version": "3.14.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "google-api-core-2.30.3-pyhcf101f3_0",
+        "name": "google-api-core",
+        "platform": "noarch",
+        "version": "2.30.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh2ed9b62_0",
+        "channel": "conda-forge",
+        "dist_name": "google-api-core-grpc-2.30.3-pyh2ed9b62_0",
+        "name": "google-api-core-grpc",
+        "platform": "noarch",
+        "version": "2.30.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "google-auth-2.63.2-pyh5ded981_0",
+        "name": "google-auth",
+        "platform": "noarch",
+        "version": "2.63.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "google-cloud-core-2.8.0-pyh5ded981_0",
+        "name": "google-cloud-core",
+        "platform": "noarch",
+        "version": "2.8.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "google-cloud-storage-3.17.2-pyh5ded981_0",
+        "name": "google-cloud-storage",
+        "platform": "noarch",
+        "version": "3.17.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311hf569b64_1",
+        "channel": "conda-forge",
+        "dist_name": "google-crc32c-1.9.0-py311hf569b64_1",
+        "name": "google-crc32c",
+        "platform": "win-64",
+        "version": "1.9.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "google-resumable-media-2.11.0-pyh5ded981_0",
+        "name": "google-resumable-media",
+        "platform": "noarch",
+        "version": "2.11.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "googleapis-common-protos-1.76.0-pyh5ded981_0",
+        "name": "googleapis-common-protos",
+        "platform": "noarch",
+        "version": "1.76.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "googleapis-common-protos-grpc-1.76.0-pyh5ded981_0",
+        "name": "googleapis-common-protos-grpc",
+        "platform": "noarch",
+        "version": "1.76.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h5112557_1",
+        "channel": "conda-forge",
+        "dist_name": "graphite2-1.3.15-h5112557_1",
+        "name": "graphite2",
+        "platform": "win-64",
+        "version": "1.3.15"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "grpc-google-iam-v1-0.14.6-pyh5ded981_0",
+        "name": "grpc-google-iam-v1",
+        "platform": "noarch",
+        "version": "0.14.6"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311h679a266_0",
+        "channel": "conda-forge",
+        "dist_name": "grpcio-1.85.4-py311h679a266_0",
+        "name": "grpcio",
+        "platform": "win-64",
+        "version": "1.85.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "grpcio-status-1.85.1-pyh5ded981_0",
+        "name": "grpcio-status",
+        "platform": "noarch",
+        "version": "1.85.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhcf101f3_1",
+        "channel": "conda-forge",
+        "dist_name": "h11-0.16.0-pyhcf101f3_1",
+        "name": "h11",
+        "platform": "noarch",
+        "version": "0.16.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "h2-4.4.1-pyhcf101f3_0",
+        "name": "h2",
+        "platform": "noarch",
+        "version": "4.4.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "h5netcdf-1.7.3-pyhd8ed1ab_0",
+        "name": "h5netcdf",
+        "platform": "noarch",
+        "version": "1.7.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 105,
+        "build_string": "nompi_py311hc40ba4b_105",
+        "channel": "conda-forge",
+        "dist_name": "h5py-3.16.0-nompi_py311hc40ba4b_105",
+        "name": "h5py",
+        "platform": "win-64",
+        "version": "3.16.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 9,
+        "build_string": "ha337d34_9",
+        "channel": "conda-forge",
+        "dist_name": "hdf4-4.2.15-ha337d34_9",
+        "name": "hdf4",
+        "platform": "win-64",
+        "version": "4.2.15"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 110,
+        "build_string": "nompi_hae35d4c_110",
+        "channel": "conda-forge",
+        "dist_name": "hdf5-1.14.6-nompi_hae35d4c_110",
+        "name": "hdf5",
+        "platform": "win-64",
+        "version": "1.14.6"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "np2py311hf2e69b3_1",
+        "channel": "conda-forge",
+        "dist_name": "highspy-1.11.0-np2py311hf2e69b3_1",
+        "name": "highspy",
+        "platform": "win-64",
+        "version": "1.11.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "hpack-4.2.0-pyhd8ed1ab_0",
+        "name": "hpack",
+        "platform": "noarch",
+        "version": "4.2.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh29332c3_0",
+        "channel": "conda-forge",
+        "dist_name": "httpcore-1.0.9-pyh29332c3_0",
+        "name": "httpcore",
+        "platform": "noarch",
+        "version": "1.0.9"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "httpx-0.29.0-pyhd8ed1ab_0",
+        "name": "httpx",
+        "platform": "noarch",
+        "version": "0.29.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "hyperframe-6.1.0-pyhd8ed1ab_0",
+        "name": "hyperframe",
+        "platform": "noarch",
+        "version": "6.1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "h5112557_2",
+        "channel": "conda-forge",
+        "dist_name": "icu-78.3-h5112557_2",
+        "name": "icu",
+        "platform": "win-64",
+        "version": "78.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "idna-3.20-pyh5ded981_0",
+        "name": "idna",
+        "platform": "noarch",
+        "version": "3.20"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "importlib-metadata-10.0.0-pyh5ded981_0",
+        "name": "importlib-metadata",
+        "platform": "noarch",
+        "version": "10.0.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "interface_meta-1.3.0-pyhd8ed1ab_1",
+        "name": "interface_meta",
+        "platform": "noarch",
+        "version": "1.3.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh6dadd2b_0",
+        "channel": "conda-forge",
+        "dist_name": "ipykernel-6.31.0-pyh6dadd2b_0",
+        "name": "ipykernel",
+        "platform": "noarch",
+        "version": "6.31.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyha7b4d00_0",
+        "channel": "conda-forge",
+        "dist_name": "ipython-8.37.0-pyha7b4d00_0",
+        "name": "ipython",
+        "platform": "noarch",
+        "version": "8.37.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "isoduration-20.11.0-pyhd8ed1ab_1",
+        "name": "isoduration",
+        "platform": "noarch",
+        "version": "20.11.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "jedi-0.20.1-pyh5ded981_0",
+        "name": "jedi",
+        "platform": "noarch",
+        "version": "0.20.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhcf101f3_1",
+        "channel": "conda-forge",
+        "dist_name": "jinja2-3.1.6-pyhcf101f3_1",
+        "name": "jinja2",
+        "platform": "noarch",
+        "version": "3.1.6"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "joblib-1.6.0-pyhcf101f3_0",
+        "name": "joblib",
+        "platform": "noarch",
+        "version": "1.6.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "json5-0.17.3-pyhd8ed1ab_0",
+        "name": "json5",
+        "platform": "noarch",
+        "version": "0.17.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "jsonpointer-3.12-pyh5ded981_0",
+        "name": "jsonpointer",
+        "platform": "noarch",
+        "version": "3.12"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhe01879c_0",
+        "channel": "conda-forge",
+        "dist_name": "jsonschema-4.25.1-pyhe01879c_0",
+        "name": "jsonschema",
+        "platform": "noarch",
+        "version": "4.25.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "jsonschema-specifications-2025.9.1-pyhcf101f3_0",
+        "name": "jsonschema-specifications",
+        "platform": "noarch",
+        "version": "2025.9.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "he01879c_0",
+        "channel": "conda-forge",
+        "dist_name": "jsonschema-with-format-nongpl-4.25.1-he01879c_0",
+        "name": "jsonschema-with-format-nongpl",
+        "platform": "noarch",
+        "version": "4.25.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "jupyter-builder-1.3.1-pyh5ded981_0",
+        "name": "jupyter-builder",
+        "platform": "noarch",
+        "version": "1.3.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "jupyter-lsp-2.3.1-pyhcf101f3_0",
+        "name": "jupyter-lsp",
+        "platform": "noarch",
+        "version": "2.3.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "jupyter_client-8.10.0-pyhcf101f3_0",
+        "name": "jupyter_client",
+        "platform": "noarch",
+        "version": "8.10.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh6dadd2b_0",
+        "channel": "conda-forge",
+        "dist_name": "jupyter_core-5.9.1-pyh6dadd2b_0",
+        "name": "jupyter_core",
+        "platform": "noarch",
+        "version": "5.9.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "jupyter_events-0.12.1-pyhcf101f3_0",
+        "name": "jupyter_events",
+        "platform": "noarch",
+        "version": "0.12.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "jupyter_server-2.21.1-pyh5ded981_0",
+        "name": "jupyter_server",
+        "platform": "noarch",
+        "version": "2.21.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "jupyter_server_terminals-0.5.4-pyhcf101f3_0",
+        "name": "jupyter_server_terminals",
+        "platform": "noarch",
+        "version": "0.5.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "jupyterlab-4.6.7-pyhd8ed1ab_0",
+        "name": "jupyterlab",
+        "platform": "noarch",
+        "version": "4.6.7"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "pyhd8ed1ab_2",
+        "channel": "conda-forge",
+        "dist_name": "jupyterlab_pygments-0.3.0-pyhd8ed1ab_2",
+        "name": "jupyterlab_pygments",
+        "platform": "noarch",
+        "version": "0.3.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "jupyterlab_server-2.28.1-pyh5ded981_0",
+        "name": "jupyterlab_server",
+        "platform": "noarch",
+        "version": "2.28.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 5,
+        "build_string": "py311hed133c4_5",
+        "channel": "conda-forge",
+        "dist_name": "kiwisolver-1.5.1-py311hed133c4_5",
+        "name": "kiwisolver",
+        "platform": "win-64",
+        "version": "1.5.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h88049bf_1",
+        "channel": "conda-forge",
+        "dist_name": "krb5-1.22.3-h88049bf_1",
+        "name": "krb5",
+        "platform": "win-64",
+        "version": "1.22.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "lark-1.3.1-pyhd8ed1ab_0",
+        "name": "lark",
+        "platform": "noarch",
+        "version": "1.3.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hf2c6c5f_0",
+        "channel": "conda-forge",
+        "dist_name": "lcms2-2.20-hf2c6c5f_0",
+        "name": "lcms2",
+        "platform": "win-64",
+        "version": "2.20"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hd936e49_0",
+        "channel": "conda-forge",
+        "dist_name": "lerc-4.3.0-hd936e49_0",
+        "name": "lerc",
+        "platform": "win-64",
+        "version": "4.3.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "cxx17_h45f70d9_2",
+        "channel": "conda-forge",
+        "dist_name": "libabseil-20260817.0-cxx17_h45f70d9_2",
+        "name": "libabseil",
+        "platform": "win-64",
+        "version": "20260817.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h78347af_1",
+        "channel": "conda-forge",
+        "dist_name": "libaec-1.1.8-h78347af_1",
+        "name": "libaec",
+        "platform": "win-64",
+        "version": "1.1.8"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 100,
+        "build_string": "gpl_h8fdc8af_100",
+        "channel": "conda-forge",
+        "dist_name": "libarchive-3.8.11-gpl_h8fdc8af_100",
+        "name": "libarchive",
+        "platform": "win-64",
+        "version": "3.8.11"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 12,
+        "build_string": "12_h0adab6e_openblas",
+        "channel": "conda-forge",
+        "dist_name": "libblas-3.11.0-12_h0adab6e_openblas",
+        "name": "libblas",
+        "platform": "win-64",
+        "version": "3.11.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "hf02afa3_1",
+        "channel": "conda-forge",
+        "dist_name": "libbrotlicommon-1.2.1-hf02afa3_1",
+        "name": "libbrotlicommon",
+        "platform": "win-64",
+        "version": "1.2.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h84f9c24_1",
+        "channel": "conda-forge",
+        "dist_name": "libbrotlidec-1.2.1-h84f9c24_1",
+        "name": "libbrotlidec",
+        "platform": "win-64",
+        "version": "1.2.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "he2a975b_1",
+        "channel": "conda-forge",
+        "dist_name": "libbrotlienc-1.2.1-he2a975b_1",
+        "name": "libbrotlienc",
+        "platform": "win-64",
+        "version": "1.2.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 12,
+        "build_string": "12_h2a8eebe_openblas",
+        "channel": "conda-forge",
+        "dist_name": "libcblas-3.11.0-12_h2a8eebe_openblas",
+        "name": "libcblas",
+        "platform": "win-64",
+        "version": "3.11.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "default_h9959247_0",
+        "channel": "conda-forge",
+        "dist_name": "libclang13-23.1.6-default_h9959247_0",
+        "name": "libclang13",
+        "platform": "win-64",
+        "version": "23.1.6"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "he7359fe_1",
+        "channel": "conda-forge",
+        "dist_name": "libcrc32c-1.1.2-he7359fe_1",
+        "name": "libcrc32c",
+        "platform": "win-64",
+        "version": "1.1.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "hbbc124c_1",
+        "channel": "conda-forge",
+        "dist_name": "libcurl-8.23.0-hbbc124c_1",
+        "name": "libcurl",
+        "platform": "win-64",
+        "version": "8.23.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h1a1d4e4_1",
+        "channel": "conda-forge",
+        "dist_name": "libdeflate-1.25-h1a1d4e4_1",
+        "name": "libdeflate",
+        "platform": "win-64",
+        "version": "1.25"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h5461014_0",
+        "channel": "conda-forge",
+        "dist_name": "libexpat-2.11.0-h5461014_0",
+        "name": "libexpat",
+        "platform": "win-64",
+        "version": "2.11.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h3d046cb_0",
+        "channel": "conda-forge",
+        "dist_name": "libffi-3.5.2-h3d046cb_0",
+        "name": "libffi",
+        "platform": "win-64",
+        "version": "3.5.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h57928b3_0",
+        "channel": "conda-forge",
+        "dist_name": "libfreetype-2.15.0-h57928b3_0",
+        "name": "libfreetype",
+        "platform": "win-64",
+        "version": "2.15.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h4182333_0",
+        "channel": "conda-forge",
+        "dist_name": "libfreetype6-2.15.0-h4182333_0",
+        "name": "libfreetype6",
+        "platform": "win-64",
+        "version": "2.15.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "hcd51406_1",
+        "channel": "conda-forge",
+        "dist_name": "libgdal-core-3.13.3-hcd51406_1",
+        "name": "libgdal-core",
+        "platform": "win-64",
+        "version": "3.13.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h7ce1215_0",
+        "channel": "conda-forge",
+        "dist_name": "libglib-2.88.3-h7ce1215_0",
+        "name": "libglib",
+        "platform": "win-64",
+        "version": "2.88.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hcb9a861_0",
+        "channel": "conda-forge",
+        "dist_name": "libgrpc-1.85.4-hcb9a861_0",
+        "name": "libgrpc",
+        "platform": "win-64",
+        "version": "1.85.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h03b5201_1",
+        "channel": "conda-forge",
+        "dist_name": "libharfbuzz-14.4.0-h03b5201_1",
+        "name": "libharfbuzz",
+        "platform": "win-64",
+        "version": "14.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "h2419aca_2",
+        "channel": "conda-forge",
+        "dist_name": "libhwy-1.4.0-h2419aca_2",
+        "name": "libhwy",
+        "platform": "win-64",
+        "version": "1.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "hc1393d2_3",
+        "channel": "conda-forge",
+        "dist_name": "libiconv-1.18-hc1393d2_3",
+        "name": "libiconv",
+        "platform": "win-64",
+        "version": "1.18"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "h5728263_4",
+        "channel": "conda-forge",
+        "dist_name": "libintl-0.22.5-h5728263_4",
+        "name": "libintl",
+        "platform": "win-64",
+        "version": "0.22.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hfd05255_0",
+        "channel": "conda-forge",
+        "dist_name": "libjpeg-turbo-3.2.1-hfd05255_0",
+        "name": "libjpeg-turbo",
+        "platform": "win-64",
+        "version": "3.2.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "h932607e_4",
+        "channel": "conda-forge",
+        "dist_name": "libjxl-0.12.0-h932607e_4",
+        "name": "libjxl",
+        "platform": "win-64",
+        "version": "0.12.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1023,
+        "build_string": "h68a222c_1023",
+        "channel": "conda-forge",
+        "dist_name": "libkml-1.3.0-h68a222c_1023",
+        "name": "libkml",
+        "platform": "win-64",
+        "version": "1.3.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 12,
+        "build_string": "12_hd232482_openblas",
+        "channel": "conda-forge",
+        "dist_name": "liblapack-3.11.0-12_hd232482_openblas",
+        "name": "liblapack",
+        "platform": "win-64",
+        "version": "3.11.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "hfd05255_1",
+        "channel": "conda-forge",
+        "dist_name": "liblzma-5.8.3-hfd05255_1",
+        "name": "liblzma",
+        "platform": "win-64",
+        "version": "5.8.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 104,
+        "build_string": "nompi_h3948bcf_104",
+        "channel": "conda-forge",
+        "dist_name": "libnetcdf-4.9.3-nompi_h3948bcf_104",
+        "name": "libnetcdf",
+        "platform": "win-64",
+        "version": "4.9.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "pthreads_h952cde7_2",
+        "channel": "conda-forge",
+        "dist_name": "libopenblas-0.3.34-pthreads_h952cde7_2",
+        "name": "libopenblas",
+        "platform": "win-64",
+        "version": "0.3.34"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hdc8cecf_0",
+        "channel": "conda-forge",
+        "dist_name": "libpng-1.6.59-hdc8cecf_0",
+        "name": "libpng",
+        "platform": "win-64",
+        "version": "1.6.59"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "h3f53d0f_4",
+        "channel": "conda-forge",
+        "dist_name": "libprotobuf-7.35.1-h3f53d0f_4",
+        "name": "libprotobuf",
+        "platform": "win-64",
+        "version": "7.35.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h9b16d47_1",
+        "channel": "conda-forge",
+        "dist_name": "libpsl-0.23.1-h9b16d47_1",
+        "name": "libpsl",
+        "platform": "win-64",
+        "version": "0.23.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "hc271485_4",
+        "channel": "conda-forge",
+        "dist_name": "libre2-11-2025.11.05-hc271485_4",
+        "name": "libre2-11",
+        "platform": "win-64",
+        "version": "2025.11.05"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 21,
+        "build_string": "haa95264_21",
+        "channel": "conda-forge",
+        "dist_name": "librttopo-1.1.0-haa95264_21",
+        "name": "librttopo",
+        "platform": "win-64",
+        "version": "1.1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "h6a83c73_3",
+        "channel": "conda-forge",
+        "dist_name": "libsodium-1.0.22-h6a83c73_3",
+        "name": "libsodium",
+        "platform": "win-64",
+        "version": "1.0.22"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 121,
+        "build_string": "gpl_hc1bbfae_121",
+        "channel": "conda-forge",
+        "dist_name": "libspatialite-5.1.0-gpl_hc1bbfae_121",
+        "name": "libspatialite",
+        "platform": "win-64",
+        "version": "5.1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 101,
+        "build_string": "hf5d6505_101",
+        "channel": "conda-forge",
+        "dist_name": "libsqlite-3.54.1-hf5d6505_101",
+        "name": "libsqlite",
+        "platform": "win-64",
+        "version": "3.54.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "h734d217_2",
+        "channel": "conda-forge",
+        "dist_name": "libssh2-1.11.1-h734d217_2",
+        "name": "libssh2",
+        "platform": "win-64",
+        "version": "1.11.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h8f73337_1",
+        "channel": "conda-forge",
+        "dist_name": "libtiff-4.7.2-h8f73337_1",
+        "name": "libtiff",
+        "platform": "win-64",
+        "version": "4.7.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h477610d_0",
+        "channel": "conda-forge",
+        "dist_name": "libvulkan-loader-1.4.363.0-h477610d_0",
+        "name": "libvulkan-loader",
+        "platform": "win-64",
+        "version": "1.4.363.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h4d5522a_1",
+        "channel": "conda-forge",
+        "dist_name": "libwebp-base-1.6.0-h4d5522a_1",
+        "name": "libwebp-base",
+        "platform": "win-64",
+        "version": "1.6.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "he095d88_1",
+        "channel": "conda-forge",
+        "dist_name": "libxml2-2.15.4-he095d88_1",
+        "name": "libxml2",
+        "platform": "win-64",
+        "version": "2.15.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h3cfd58e_1",
+        "channel": "conda-forge",
+        "dist_name": "libxml2-16-2.15.4-h3cfd58e_1",
+        "name": "libxml2-16",
+        "platform": "win-64",
+        "version": "2.15.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "he095d88_1",
+        "channel": "conda-forge",
+        "dist_name": "libxml2-devel-2.15.4-he095d88_1",
+        "name": "libxml2-devel",
+        "platform": "win-64",
+        "version": "2.15.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "ha5384fd_1",
+        "channel": "conda-forge",
+        "dist_name": "libxslt-1.1.45-ha5384fd_1",
+        "name": "libxslt",
+        "platform": "win-64",
+        "version": "1.1.45"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h0ac0a2c_0",
+        "channel": "conda-forge",
+        "dist_name": "libzip-1.12.1-h0ac0a2c_0",
+        "name": "libzip",
+        "platform": "win-64",
+        "version": "1.12.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "h6590445_4",
+        "channel": "conda-forge",
+        "dist_name": "libzlib-1.3.2-h6590445_4",
+        "name": "libzlib",
+        "platform": "win-64",
+        "version": "1.3.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "pyhcf101f3_2",
+        "channel": "conda-forge",
+        "dist_name": "linopy-0.5.8-pyhcf101f3_2",
+        "name": "linopy",
+        "platform": "noarch",
+        "version": "0.5.8"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "ha52be66_0",
+        "channel": "conda-forge",
+        "dist_name": "llvm-openmp-23.1.7-ha52be66_0",
+        "name": "llvm-openmp",
+        "platform": "win-64",
+        "version": "23.1.7"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "locket-1.0.0-pyhd8ed1ab_0",
+        "name": "locket",
+        "platform": "noarch",
+        "version": "1.0.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "h6a83c73_2",
+        "channel": "conda-forge",
+        "dist_name": "lz4-c-1.10.0-h6a83c73_2",
+        "name": "lz4-c",
+        "platform": "win-64",
+        "version": "1.10.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1003,
+        "build_string": "h6a83c73_1003",
+        "channel": "conda-forge",
+        "dist_name": "lzo-2.10-h6a83c73_1003",
+        "name": "lzo",
+        "platform": "win-64",
+        "version": "2.10"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "mapclassify-2.10.0-pyhd8ed1ab_1",
+        "name": "mapclassify",
+        "platform": "noarch",
+        "version": "2.10.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 5,
+        "build_string": "py311h5b24874_5",
+        "channel": "conda-forge",
+        "dist_name": "markupsafe-3.0.4-py311h5b24874_5",
+        "name": "markupsafe",
+        "platform": "win-64",
+        "version": "3.0.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311h1ea47a8_0",
+        "channel": "conda-forge",
+        "dist_name": "matplotlib-3.10.7-py311h1ea47a8_0",
+        "name": "matplotlib",
+        "platform": "win-64",
+        "version": "3.10.7"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311h1675fdf_0",
+        "channel": "conda-forge",
+        "dist_name": "matplotlib-base-3.10.7-py311h1675fdf_0",
+        "name": "matplotlib-base",
+        "platform": "win-64",
+        "version": "3.10.7"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyh5ded981_1",
+        "channel": "conda-forge",
+        "dist_name": "matplotlib-inline-0.2.2-pyh5ded981_1",
+        "name": "matplotlib-inline",
+        "platform": "noarch",
+        "version": "0.2.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "hdc83b33_1",
+        "channel": "conda-forge",
+        "dist_name": "minizip-4.2.2-hdc83b33_1",
+        "name": "minizip",
+        "platform": "win-64",
+        "version": "4.2.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "mistune-3.4.0-pyh5ded981_0",
+        "name": "mistune",
+        "platform": "noarch",
+        "version": "3.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h3f79411_1",
+        "channel": "conda-forge",
+        "dist_name": "multidict-7.2.1-py311h3f79411_1",
+        "name": "multidict",
+        "platform": "win-64",
+        "version": "7.2.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "munkres-1.1.4-pyhd8ed1ab_1",
+        "name": "munkres",
+        "platform": "noarch",
+        "version": "1.1.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h5112557_1",
+        "channel": "conda-forge",
+        "dist_name": "muparser-2.3.5-h5112557_1",
+        "name": "muparser",
+        "platform": "win-64",
+        "version": "2.3.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "narwhals-2.30.0-pyh5ded981_0",
+        "name": "narwhals",
+        "platform": "noarch",
+        "version": "2.30.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "nbclient-0.10.2-pyhd8ed1ab_0",
+        "name": "nbclient",
+        "platform": "noarch",
+        "version": "0.10.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "nbconvert-core-7.17.2-pyh5ded981_0",
+        "name": "nbconvert-core",
+        "platform": "noarch",
+        "version": "7.17.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "nbformat-5.10.4-pyhd8ed1ab_1",
+        "name": "nbformat",
+        "platform": "noarch",
+        "version": "5.10.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "nest-asyncio-1.6.0-pyhd8ed1ab_1",
+        "name": "nest-asyncio",
+        "platform": "noarch",
+        "version": "1.6.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 100,
+        "build_string": "nompi_py311h4f86c10_100",
+        "channel": "conda-forge",
+        "dist_name": "netcdf4-1.7.3-nompi_py311h4f86c10_100",
+        "name": "netcdf4",
+        "platform": "win-64",
+        "version": "1.7.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "networkx-3.6.1-pyhcf101f3_0",
+        "name": "networkx",
+        "platform": "noarch",
+        "version": "3.6.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h5ca1d4c_0",
+        "channel": "conda-forge",
+        "dist_name": "nomkl-1.0-h5ca1d4c_0",
+        "name": "nomkl",
+        "platform": "noarch",
+        "version": "1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "notebook-shim-0.2.4-pyhd8ed1ab_1",
+        "name": "notebook-shim",
+        "platform": "noarch",
+        "version": "0.2.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 101,
+        "build_string": "py311h670de69_101",
+        "channel": "conda-forge",
+        "dist_name": "numexpr-2.14.2-py311h670de69_101",
+        "name": "numexpr",
+        "platform": "win-64",
+        "version": "2.14.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311h0b4df5a_0",
+        "channel": "conda-forge",
+        "dist_name": "numpy-1.26.4-py311h0b4df5a_0",
+        "name": "numpy",
+        "platform": "win-64",
+        "version": "1.26.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "h90fa87c_2",
+        "channel": "conda-forge",
+        "dist_name": "openjpeg-2.5.4-h90fa87c_2",
+        "name": "openjpeg",
+        "platform": "win-64",
+        "version": "2.5.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hf411b9b_0",
+        "channel": "conda-forge",
+        "dist_name": "openssl-3.6.5-hf411b9b_0",
+        "name": "openssl",
+        "platform": "win-64",
+        "version": "3.6.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "overrides-7.7.0-pyhd8ed1ab_1",
+        "name": "overrides",
+        "platform": "noarch",
+        "version": "7.7.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyh29332c3_1",
+        "channel": "conda-forge",
+        "dist_name": "packaging-25.0-pyh29332c3_1",
+        "name": "packaging",
+        "platform": "noarch",
+        "version": "25.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "py311h11fd7f3_2",
+        "channel": "conda-forge",
+        "dist_name": "pandas-2.3.3-py311h11fd7f3_2",
+        "name": "pandas",
+        "platform": "win-64",
+        "version": "2.3.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "pandocfilters-1.5.1-pyh5ded981_0",
+        "name": "pandocfilters",
+        "platform": "noarch",
+        "version": "1.5.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "parso-0.8.7-pyhcf101f3_0",
+        "name": "parso",
+        "platform": "noarch",
+        "version": "0.8.7"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "partd-1.4.2-pyhd8ed1ab_0",
+        "name": "partd",
+        "platform": "noarch",
+        "version": "1.4.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "patsy-1.0.3-pyhcf101f3_0",
+        "name": "patsy",
+        "platform": "noarch",
+        "version": "1.0.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h8466c1e_1",
+        "channel": "conda-forge",
+        "dist_name": "pcre2-10.47-h8466c1e_1",
+        "name": "pcre2",
+        "platform": "win-64",
+        "version": "10.47"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1004,
+        "build_string": "pyhd8ed1ab_1004",
+        "channel": "conda-forge",
+        "dist_name": "pickleshare-0.7.5-pyhd8ed1ab_1004",
+        "name": "pickleshare",
+        "platform": "noarch",
+        "version": "0.7.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h36f029a_1",
+        "channel": "conda-forge",
+        "dist_name": "pillow-13.0.0-py311h36f029a_1",
+        "name": "pillow",
+        "platform": "win-64",
+        "version": "13.0.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh8b19718_0",
+        "channel": "conda-forge",
+        "dist_name": "pip-26.3-pyh8b19718_0",
+        "name": "pip",
+        "platform": "noarch",
+        "version": "26.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "h5112557_3",
+        "channel": "conda-forge",
+        "dist_name": "pixman-0.46.4-h5112557_3",
+        "name": "pixman",
+        "platform": "win-64",
+        "version": "0.46.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "platformdirs-4.14.9-pyh5ded981_0",
+        "name": "platformdirs",
+        "platform": "noarch",
+        "version": "4.14.9"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "plotly-6.3.1-pyhd8ed1ab_0",
+        "name": "plotly",
+        "platform": "noarch",
+        "version": "6.3.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyh3138b34_1",
+        "channel": "conda-forge",
+        "dist_name": "polars-2.2.0-pyh3138b34_1",
+        "name": "polars",
+        "platform": "noarch",
+        "version": "2.2.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h32cbeac_1",
+        "channel": "conda-forge",
+        "dist_name": "polars-runtime-32-2.2.0-py311h32cbeac_1",
+        "name": "polars-runtime-32",
+        "platform": "win-64",
+        "version": "2.2.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "hd30e2cd_1",
+        "channel": "conda-forge",
+        "dist_name": "proj-9.8.1-hd30e2cd_1",
+        "name": "proj",
+        "platform": "win-64",
+        "version": "9.8.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "prometheus_client-0.26.0-pyhd8ed1ab_0",
+        "name": "prometheus_client",
+        "platform": "noarch",
+        "version": "0.26.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyha770c72_0",
+        "channel": "conda-forge",
+        "dist_name": "prompt-toolkit-3.0.53-pyha770c72_0",
+        "name": "prompt-toolkit",
+        "platform": "noarch",
+        "version": "3.0.53"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "py311h3f79411_3",
+        "channel": "conda-forge",
+        "dist_name": "propcache-0.5.4-py311h3f79411_3",
+        "name": "propcache",
+        "platform": "win-64",
+        "version": "0.5.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "proto-plus-1.29.0-pyh5ded981_0",
+        "name": "proto-plus",
+        "platform": "noarch",
+        "version": "1.29.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 7,
+        "build_string": "py311h3c6f883_7",
+        "channel": "conda-forge",
+        "dist_name": "protobuf-7.35.1-py311h3c6f883_7",
+        "name": "protobuf",
+        "platform": "win-64",
+        "version": "7.35.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "py311hf893f09_4",
+        "channel": "conda-forge",
+        "dist_name": "psutil-7.2.2-py311hf893f09_4",
+        "name": "psutil",
+        "platform": "win-64",
+        "version": "7.2.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "pure_eval-0.2.4-pyhd8ed1ab_0",
+        "name": "pure_eval",
+        "platform": "noarch",
+        "version": "0.2.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "py-cpuinfo-9.0.0-pyhd8ed1ab_1",
+        "name": "py-cpuinfo",
+        "platform": "noarch",
+        "version": "9.0.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "pyasn1-0.6.5-pyh5ded981_0",
+        "name": "pyasn1",
+        "platform": "noarch",
+        "version": "0.6.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "pyasn1-modules-0.4.2-pyhd8ed1ab_0",
+        "name": "pyasn1-modules",
+        "platform": "noarch",
+        "version": "0.4.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyh5ded981_1",
+        "channel": "conda-forge",
+        "dist_name": "pycparser-3.12-pyh5ded981_1",
+        "name": "pycparser",
+        "platform": "noarch",
+        "version": "3.12"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "pygments-2.21.0-pyhcf101f3_0",
+        "name": "pygments",
+        "platform": "noarch",
+        "version": "2.21.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h5596f38_1",
+        "channel": "conda-forge",
+        "dist_name": "pyogrio-0.13.0-py311h5596f38_1",
+        "name": "pyogrio",
+        "platform": "win-64",
+        "version": "0.13.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "pyparsing-3.3.3-pyh5ded981_0",
+        "name": "pyparsing",
+        "platform": "noarch",
+        "version": "3.3.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 5,
+        "build_string": "py311hbbb2c79_5",
+        "channel": "conda-forge",
+        "dist_name": "pyproj-3.7.2-py311hbbb2c79_5",
+        "name": "pyproj",
+        "platform": "win-64",
+        "version": "3.7.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "pypsa-0.30.3-pyhd8ed1ab_0",
+        "name": "pypsa",
+        "platform": "noarch",
+        "version": "0.30.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h700d311_1",
+        "channel": "conda-forge",
+        "dist_name": "pyside6-6.11.2-py311h700d311_1",
+        "name": "pyside6",
+        "platform": "win-64",
+        "version": "6.11.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 8,
+        "build_string": "py311h5d00b95_8",
+        "channel": "conda-forge",
+        "dist_name": "pytables-3.11.1-py311h5d00b95_8",
+        "name": "pytables",
+        "platform": "win-64",
+        "version": "3.11.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "h0159041_3_cpython",
+        "channel": "conda-forge",
+        "dist_name": "python-3.11.14-h0159041_3_cpython",
+        "name": "python",
+        "platform": "win-64",
+        "version": "3.11.14"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "hac436b5_3",
+        "channel": "conda-forge",
+        "dist_name": "python-abi3-3.11-hac436b5_3",
+        "name": "python-abi3",
+        "platform": "noarch",
+        "version": "3.11"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "python-dateutil-4.0.0-pyh5ded981_0",
+        "name": "python-dateutil",
+        "platform": "noarch",
+        "version": "4.0.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "python-fastjsonschema-2.22.3-pyh5ded981_0",
+        "name": "python-fastjsonschema",
+        "platform": "noarch",
+        "version": "2.22.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "hd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "python-gil-3.11.18-hd8ed1ab_0",
+        "name": "python-gil",
+        "platform": "noarch",
+        "version": "3.11.18"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "python-json-logger-4.2.0-pyhd8ed1ab_0",
+        "name": "python-json-logger",
+        "platform": "noarch",
+        "version": "4.2.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "python-tzdata-2026.6-pyh5ded981_0",
+        "name": "python-tzdata",
+        "platform": "noarch",
+        "version": "2026.6"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 9,
+        "build_string": "9_cp311",
+        "channel": "conda-forge",
+        "dist_name": "python_abi-3.11-9_cp311",
+        "name": "python_abi",
+        "platform": "noarch",
+        "version": "3.11"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "pytz-2026.6-pyh5ded981_0",
+        "name": "pytz",
+        "platform": "noarch",
+        "version": "2026.6"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "pyu2f-0.1.5-pyhd8ed1ab_1",
+        "name": "pyu2f",
+        "platform": "noarch",
+        "version": "0.1.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "py311h0610301_2",
+        "channel": "conda-forge",
+        "dist_name": "pywin32-312-py311h0610301_2",
+        "name": "pywin32",
+        "platform": "win-64",
+        "version": "312"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311hda3d55a_1",
+        "channel": "conda-forge",
+        "dist_name": "pywinpty-3.1.2-py311hda3d55a_1",
+        "name": "pywinpty",
+        "platform": "win-64",
+        "version": "3.1.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "py311h5b24874_4",
+        "channel": "conda-forge",
+        "dist_name": "pyyaml-6.0.3-py311h5b24874_4",
+        "name": "pyyaml",
+        "platform": "win-64",
+        "version": "6.0.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h0cf78c6_1",
+        "channel": "conda-forge",
+        "dist_name": "pyzmq-27.3.0-py311h0cf78c6_1",
+        "name": "pyzmq",
+        "platform": "win-64",
+        "version": "27.3.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 6,
+        "build_string": "h47c9fd8_6",
+        "channel": "conda-forge",
+        "dist_name": "qhull-2020.2-h47c9fd8_6",
+        "name": "qhull",
+        "platform": "win-64",
+        "version": "2020.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pl5321hfcac499_0",
+        "channel": "conda-forge",
+        "dist_name": "qt6-main-6.11.2-pl5321hfcac499_0",
+        "name": "qt6-main",
+        "platform": "win-64",
+        "version": "6.11.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "haef9524_4",
+        "channel": "conda-forge",
+        "dist_name": "re2-2025.11.05-haef9524_4",
+        "name": "re2",
+        "platform": "win-64",
+        "version": "2025.11.05"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "referencing-0.37.0-pyhcf101f3_0",
+        "name": "referencing",
+        "platform": "noarch",
+        "version": "0.37.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhcf101f3_1",
+        "channel": "conda-forge",
+        "dist_name": "requests-2.32.5-pyhcf101f3_1",
+        "name": "requests",
+        "platform": "noarch",
+        "version": "2.32.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "rfc3339-validator-0.1.4-pyhd8ed1ab_1",
+        "name": "rfc3339-validator",
+        "platform": "noarch",
+        "version": "0.1.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh9f0ad1d_0",
+        "channel": "conda-forge",
+        "dist_name": "rfc3986-validator-0.1.1-pyh9f0ad1d_0",
+        "name": "rfc3986-validator",
+        "platform": "noarch",
+        "version": "0.1.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhe01879c_1",
+        "channel": "conda-forge",
+        "dist_name": "rfc3987-syntax-1.1.0-pyhe01879c_1",
+        "name": "rfc3987-syntax",
+        "platform": "noarch",
+        "version": "1.1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311heaaa886_1",
+        "channel": "conda-forge",
+        "dist_name": "rpds-py-2026.9.1-py311heaaa886_1",
+        "name": "rpds-py",
+        "platform": "win-64",
+        "version": "2026.9.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "np2py311hd01f973_1",
+        "channel": "conda-forge",
+        "dist_name": "scikit-learn-1.9.1-np2py311hd01f973_1",
+        "name": "scikit-learn",
+        "platform": "win-64",
+        "version": "1.9.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311h99d06ae_0",
+        "channel": "conda-forge",
+        "dist_name": "scipy-1.15.2-py311h99d06ae_0",
+        "name": "scipy",
+        "platform": "win-64",
+        "version": "1.15.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "hd8ed1ab_3",
+        "channel": "conda-forge",
+        "dist_name": "seaborn-0.13.2-hd8ed1ab_3",
+        "name": "seaborn",
+        "platform": "noarch",
+        "version": "0.13.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "pyhd8ed1ab_3",
+        "channel": "conda-forge",
+        "dist_name": "seaborn-base-0.13.2-pyhd8ed1ab_3",
+        "name": "seaborn-base",
+        "platform": "noarch",
+        "version": "0.13.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhe2676ad_0",
+        "channel": "conda-forge",
+        "dist_name": "send2trash-2.2.0-pyhe2676ad_0",
+        "name": "send2trash",
+        "platform": "noarch",
+        "version": "2.2.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhe730653_0",
+        "channel": "conda-forge",
+        "dist_name": "setuptools-84.2.1-pyhe730653_0",
+        "name": "setuptools",
+        "platform": "noarch",
+        "version": "84.2.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311ha07bea4_1",
+        "channel": "conda-forge",
+        "dist_name": "shapely-2.2.0-py311ha07bea4_1",
+        "name": "shapely",
+        "platform": "win-64",
+        "version": "2.2.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhe01879c_1",
+        "channel": "conda-forge",
+        "dist_name": "six-1.17.0-pyhe01879c_1",
+        "name": "six",
+        "platform": "noarch",
+        "version": "1.17.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "hc23be69_2",
+        "channel": "conda-forge",
+        "dist_name": "snappy-1.3.1-hc23be69_2",
+        "name": "snappy",
+        "platform": "win-64",
+        "version": "1.3.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "pyhd8ed1ab_2",
+        "channel": "conda-forge",
+        "dist_name": "sniffio-1.3.1-pyhd8ed1ab_2",
+        "name": "sniffio",
+        "platform": "noarch",
+        "version": "1.3.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "soupsieve-4.1.4-pyhd8ed1ab_0",
+        "name": "soupsieve",
+        "platform": "noarch",
+        "version": "4.1.4"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 101,
+        "build_string": "hdb435a2_101",
+        "channel": "conda-forge",
+        "dist_name": "sqlite-3.54.1-hdb435a2_101",
+        "name": "sqlite",
+        "platform": "win-64",
+        "version": "3.54.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "stack_data-0.6.3-pyhd8ed1ab_1",
+        "name": "stack_data",
+        "platform": "noarch",
+        "version": "0.6.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "np2py311h96af300_2",
+        "channel": "conda-forge",
+        "dist_name": "statsmodels-0.15.0-np2py311h96af300_2",
+        "name": "statsmodels",
+        "platform": "win-64",
+        "version": "0.15.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyh6dadd2b_1",
+        "channel": "conda-forge",
+        "dist_name": "terminado-0.18.1-pyh6dadd2b_1",
+        "name": "terminado",
+        "platform": "noarch",
+        "version": "0.18.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhc455866_0",
+        "channel": "conda-forge",
+        "dist_name": "threadpoolctl-3.8.0-pyhc455866_0",
+        "name": "threadpoolctl",
+        "platform": "noarch",
+        "version": "3.8.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "tinycss2-1.4.0-pyhd8ed1ab_0",
+        "name": "tinycss2",
+        "platform": "noarch",
+        "version": "1.4.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "h967ab96_4",
+        "channel": "conda-forge",
+        "dist_name": "tk-8.6.13-h967ab96_4",
+        "name": "tk",
+        "platform": "win-64",
+        "version": "8.6.13"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "toolz-1.2.0-pyh5ded981_0",
+        "name": "toolz",
+        "platform": "noarch",
+        "version": "1.2.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311hc3834d2_0",
+        "channel": "conda-forge",
+        "dist_name": "tornado-6.6.2-py311hc3834d2_0",
+        "name": "tornado",
+        "platform": "win-64",
+        "version": "6.6.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh6be1c34_0",
+        "channel": "conda-forge",
+        "dist_name": "tqdm-4.70.1-pyh6be1c34_0",
+        "name": "tqdm",
+        "platform": "noarch",
+        "version": "4.70.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "traitlets-5.16.1-pyhcf101f3_0",
+        "name": "traitlets",
+        "platform": "noarch",
+        "version": "5.16.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h69aa097_0",
+        "channel": "conda-forge",
+        "dist_name": "typing-extensions-4.16.0-h69aa097_0",
+        "name": "typing-extensions",
+        "platform": "noarch",
+        "version": "4.16.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhcf101f3_0",
+        "channel": "conda-forge",
+        "dist_name": "typing_extensions-4.16.0-pyhcf101f3_0",
+        "name": "typing_extensions",
+        "platform": "noarch",
+        "version": "4.16.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "typing_utils-0.1.0-pyhd8ed1ab_1",
+        "name": "typing_utils",
+        "platform": "noarch",
+        "version": "0.1.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h5d301ff_0",
+        "channel": "conda-forge",
+        "dist_name": "tzdata-2026e-h5d301ff_0",
+        "name": "tzdata",
+        "platform": "noarch",
+        "version": "2026e"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h57928b3_0",
+        "channel": "conda-forge",
+        "dist_name": "ucrt-10.0.26100.0-h57928b3_0",
+        "name": "ucrt",
+        "platform": "win-64",
+        "version": "10.0.26100.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 2,
+        "build_string": "py311h8beca3f_2",
+        "channel": "conda-forge",
+        "dist_name": "unicodedata2-18.0.0-py311h8beca3f_2",
+        "name": "unicodedata2",
+        "platform": "win-64",
+        "version": "18.0.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyhd8ed1ab_1",
+        "channel": "conda-forge",
+        "dist_name": "uri-template-1.3.0-pyhd8ed1ab_1",
+        "name": "uri-template",
+        "platform": "noarch",
+        "version": "1.3.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h5a68840_0",
+        "channel": "conda-forge",
+        "dist_name": "uriparser-0.9.8-h5a68840_0",
+        "name": "uriparser",
+        "platform": "win-64",
+        "version": "0.9.8"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyh5ded981_1",
+        "channel": "conda-forge",
+        "dist_name": "urllib3-2.8.0-pyh5ded981_1",
+        "name": "urllib3",
+        "platform": "noarch",
+        "version": "2.8.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "validators-0.36.0-pyh5ded981_0",
+        "name": "validators",
+        "platform": "noarch",
+        "version": "0.36.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 45,
+        "build_string": "h17caf24_45",
+        "channel": "conda-forge",
+        "dist_name": "vc-14.5-h17caf24_45",
+        "name": "vc",
+        "platform": "win-64",
+        "version": "14.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 45,
+        "build_string": "hfcedb63_45",
+        "channel": "conda-forge",
+        "dist_name": "vc14_runtime-14.52.37029-hfcedb63_45",
+        "name": "vc14_runtime",
+        "platform": "win-64",
+        "version": "14.52.37029"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 45,
+        "build_string": "h54d7a3b_45",
+        "channel": "conda-forge",
+        "dist_name": "vcomp14-14.52.37029-h54d7a3b_45",
+        "name": "vcomp14",
+        "platform": "win-64",
+        "version": "14.52.37029"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311h4b13a33_0",
+        "channel": "conda-forge",
+        "dist_name": "wcwidth-0.9.6-py311h4b13a33_0",
+        "name": "wcwidth",
+        "platform": "win-64",
+        "version": "0.9.6"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "webcolors-25.10.0-pyhd8ed1ab_0",
+        "name": "webcolors",
+        "platform": "noarch",
+        "version": "25.10.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "webencodings-0.6.1-pyh5ded981_0",
+        "name": "webencodings",
+        "platform": "noarch",
+        "version": "0.6.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "pyh5ded981_1",
+        "channel": "conda-forge",
+        "dist_name": "websocket-client-1.9.2-pyh5ded981_1",
+        "name": "websocket-client",
+        "platform": "noarch",
+        "version": "1.9.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "wheel-0.48.0-pyhd8ed1ab_0",
+        "name": "wheel",
+        "platform": "noarch",
+        "version": "0.48.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 5,
+        "build_string": "h57928b3_5",
+        "channel": "conda-forge",
+        "dist_name": "winpty-0.4.3-h57928b3_5",
+        "name": "winpty",
+        "platform": "win-64",
+        "version": "0.4.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "py311hf893f09_0",
+        "channel": "conda-forge",
+        "dist_name": "wrapt-2.5.2-py311hf893f09_0",
+        "name": "wrapt",
+        "platform": "win-64",
+        "version": "2.5.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "xarray-2025.1.2-pyhd8ed1ab_0",
+        "name": "xarray",
+        "platform": "noarch",
+        "version": "2025.1.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 3,
+        "build_string": "hac47afa_3",
+        "channel": "conda-forge",
+        "dist_name": "xerces-c-3.3.0-hac47afa_3",
+        "name": "xerces-c",
+        "platform": "win-64",
+        "version": "3.3.0"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyhd8ed1ab_0",
+        "channel": "conda-forge",
+        "dist_name": "xyzservices-2026.9.1-pyhd8ed1ab_0",
+        "name": "xyzservices",
+        "platform": "noarch",
+        "version": "2026.9.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "h7a3f0e1_0",
+        "channel": "conda-forge",
+        "dist_name": "yaml-0.2.7-h7a3f0e1_0",
+        "name": "yaml",
+        "platform": "win-64",
+        "version": "0.2.7"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "py311h3f79411_1",
+        "channel": "conda-forge",
+        "dist_name": "yarl-1.25.1-py311h3f79411_1",
+        "name": "yarl",
+        "platform": "win-64",
+        "version": "1.25.1"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 12,
+        "build_string": "h3a581c9_12",
+        "channel": "conda-forge",
+        "dist_name": "zeromq-4.3.5-h3a581c9_12",
+        "name": "zeromq",
+        "platform": "win-64",
+        "version": "4.3.5"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 0,
+        "build_string": "pyh5ded981_0",
+        "channel": "conda-forge",
+        "dist_name": "zipp-4.1.2-pyh5ded981_0",
+        "name": "zipp",
+        "platform": "noarch",
+        "version": "4.1.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 4,
+        "build_string": "h6590445_4",
+        "channel": "conda-forge",
+        "dist_name": "zlib-1.3.2-h6590445_4",
+        "name": "zlib",
+        "platform": "win-64",
+        "version": "1.3.2"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 1,
+        "build_string": "h0261ad2_1",
+        "channel": "conda-forge",
+        "dist_name": "zlib-ng-2.3.3-h0261ad2_1",
+        "name": "zlib-ng",
+        "platform": "win-64",
+        "version": "2.3.3"
+      },
+      {
+        "base_url": "https://conda.anaconda.org/conda-forge",
+        "build_number": 7,
+        "build_string": "h534d264_7",
+        "channel": "conda-forge",
+        "dist_name": "zstd-1.5.7-h534d264_7",
+        "name": "zstd",
+        "platform": "win-64",
+        "version": "1.5.7"
+      }
+    ],
+    "explicit_package_list": {
+      "args": [
+        "C:\\Software\\Anaconda3\\Scripts\\conda.EXE",
+        "list",
+        "--prefix",
+        "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\envs\\pypsa-earth-ec",
+        "--explicit",
+        "--sha256"
+      ],
+      "returncode": 0,
+      "output": "# This file may be used to create an environment using:\n# $ conda create --name <env> --file <this file>\n# platform: win-64\n# created-by: conda 25.5.1\n@EXPLICIT\nhttps://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-h4c7d964_0.conda#9e92b9ee484d3042c22db7d6b731f57e821c96f793c05531b37fd714c6041d48\nhttps://conda.anaconda.org/conda-forge/noarch/font-ttf-dejavu-sans-mono-2.37-hab24e00_0.tar.bz2#58d7f40d2940dd0a8aa28651239adbf5613254df0f75789919c4e6762054403b\nhttps://conda.anaconda.org/conda-forge/noarch/font-ttf-inconsolata-3.000-h77eed37_0.tar.bz2#c52a29fdac682c20d252facc50f01e7c2e7ceac52aa9817aaf0bb83f7559ec5c\nhttps://conda.anaconda.org/conda-forge/noarch/font-ttf-source-code-pro-2.038-h77eed37_0.tar.bz2#00925c8c055a2275614b4d983e1df637245e19058d79fc7dd1a93b8d9fb4b139\nhttps://conda.anaconda.org/conda-forge/noarch/font-ttf-ubuntu-0.83-h77eed37_4.conda#a7384ac883b1acf492fd1aef27431f0f1a647bbb8b5709a1bfab11b0a765f5e5\nhttps://conda.anaconda.org/conda-forge/win-64/libexpat-2.11.0-h5461014_0.conda#3821f2020adeeb3f9f43d25a160f97f062b75406cc66e651af62620eaeccd53b\nhttps://conda.anaconda.org/conda-forge/win-64/llvm-openmp-23.1.7-ha52be66_0.conda#1061b2e62b871b6b4849ec434ebd0f51381a399bf74ee83af57cefd4acd947a5\nhttps://conda.anaconda.org/conda-forge/noarch/nomkl-1.0-h5ca1d4c_0.tar.bz2#d38542a151a90417065c1a234866f97fd1ea82a81de75ecb725955ab78f88b4b\nhttps://conda.anaconda.org/conda-forge/noarch/python_abi-3.11-9_cp311.conda#bcfbad269758f4617035314fe379ee655bc2d9db5282e7a00d61450b7cefa3cf\nhttps://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda#2b7ca858879f183ce2dcc65b300f48a0133d5430550f35b23d80d405a0788dbf\nhttps://conda.anaconda.org/conda-forge/win-64/ucrt-10.0.26100.0-h57928b3_0.conda#3005729dce6f3d3f5ec91dfc49fc75a0095f9cd23bab49efb899657297ac91a5\nhttps://conda.anaconda.org/conda-forge/win-64/winpty-0.4.3-h57928b3_5.conda#e3f7a6759d154445b320e7a4d87445e783946fa39f7f3740033d36b2011e7d52\nhttps://conda.anaconda.org/conda-forge/noarch/fonts-conda-forge-1-hc364b38_1.conda#54eea8469786bc2291cc40bca5f46438d3e062a399e8f53f013b6a9f50e98333\nhttps://conda.anaconda.org/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_45.conda#8307d1893da5f6b56bac3c8068e775c08875f3569a97ab9219d33eb3c4015d36\nhttps://conda.anaconda.org/conda-forge/noarch/fonts-conda-ecosystem-1-0.tar.bz2#a997f2f1921bb9c9d76e6fa2f6b408b7fa549edd349a77639c9fe7a23ea93e61\nhttps://conda.anaconda.org/conda-forge/win-64/vc14_runtime-14.52.37029-hfcedb63_45.conda#fc56758530ae98573f0caf9a1270a4e2c77f3c53a2662bac5a6ccd0998f5c94b\nhttps://conda.anaconda.org/conda-forge/win-64/vc-14.5-h17caf24_45.conda#e83597d881e95543a990396fb619a622c722f05e1e3c3371d248c74950659233\nhttps://conda.anaconda.org/conda-forge/win-64/bzip2-1.0.8-h0ad9c76_10.conda#04767466ee9227c9c57ab2c6503e0149177d34111c7418d2f420297acb1eb229\nhttps://conda.anaconda.org/conda-forge/win-64/c-ares-1.34.9-h6a83c73_0.conda#943380e22cc8bb6e9dc5ca3241e88ae9e66052d01fcaabf220e3816bb1953a5e\nhttps://conda.anaconda.org/conda-forge/win-64/double-conversion-3.4.0-hac47afa_0.conda#09e30a170e0da3e9847d449b594b5e55e6ae2852edd3a3680e05753a5e015605\nhttps://conda.anaconda.org/conda-forge/win-64/geos-3.14.1-h62f7316_0.conda#70c51f6e7d2e2d68dd8fafe3a2c821764b7e33f2e66379a6b5691e942c73b7d3\nhttps://conda.anaconda.org/conda-forge/win-64/graphite2-1.3.15-h5112557_1.conda#93a59bdf944fb6f947bd7ad2f293d5d80db3a90f8ff8dfabc591e3752141e46f\nhttps://conda.anaconda.org/conda-forge/win-64/icu-78.3-h5112557_2.conda#75c549b55b673e15de8785a8e5dd85bca7eb612eee0ff4dc8d7bdaa15eacbdbb\nhttps://conda.anaconda.org/conda-forge/win-64/lerc-4.3.0-hd936e49_0.conda#e96230bcb2e65df55c14c52ef2cbd5b688482fbb8760de59688879edcdfa3679\nhttps://conda.anaconda.org/conda-forge/win-64/libabseil-20260817.0-cxx17_h45f70d9_2.conda#8b3476258cd86d111cc0f24b47f10235a461234addf70fd2c1b06a0ec43d48a4\nhttps://conda.anaconda.org/conda-forge/win-64/libaec-1.1.8-h78347af_1.conda#c76b2d4a96206123d9656be5bc849dcdc23f684ff615e45030a4f89d8502e0c5\nhttps://conda.anaconda.org/conda-forge/win-64/libbrotlicommon-1.2.1-hf02afa3_1.conda#ed187235399123ab072168af25ecf8be23f6d1e513a007c35b8bd2942d12eb8d\nhttps://conda.anaconda.org/conda-forge/win-64/libcrc32c-1.1.2-he7359fe_1.conda#e30260e9cb938907649a58f0e7e4df652312428046de65cffafadeb04bc372a2\nhttps://conda.anaconda.org/conda-forge/win-64/libdeflate-1.25-h1a1d4e4_1.conda#af1cda21d4653f594fbef20aa4e1ff158a546902b3307ef8af9a9b44b43862d2\nhttps://conda.anaconda.org/conda-forge/win-64/libffi-3.5.2-h3d046cb_0.conda#59d01f2dfa8b77491b5888a5ab88ff4e1574c9359f7e229da254cdfe27ddc190\nhttps://conda.anaconda.org/conda-forge/win-64/libhwy-1.4.0-h2419aca_2.conda#1025cfd41fde07c7b99020ac0e177bf20b2b95c9268b0d27a6b016677333ec36\nhttps://conda.anaconda.org/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda#35e04e3ddac7720fc7c550a1c9f998604299d6a7bd1f3ec9b2825d825061daa2\nhttps://conda.anaconda.org/conda-forge/win-64/libjpeg-turbo-3.2.1-hfd05255_0.conda#195be7b2ff1eeff02b31cf366437a38d84560c2f6c4facd56b2969024f50957f\nhttps://conda.anaconda.org/conda-forge/win-64/liblzma-5.8.3-hfd05255_1.conda#d36c4a1e1f80fd08e18a407e03622ff2f34dfdd022da6488ad19603dea19e6d5\nhttps://conda.anaconda.org/conda-forge/win-64/libopenblas-0.3.34-pthreads_h952cde7_2.conda#138056f68cf8f92cb1830fe1ed950d70856cc840f5f4b2569f9e849cb109bf7e\nhttps://conda.anaconda.org/conda-forge/win-64/libsodium-1.0.22-h6a83c73_3.conda#6ffc0f69a71a4b440414d32ae2960202c570431a4605069ad2762b5c04b45f16\nhttps://conda.anaconda.org/conda-forge/win-64/libsqlite-3.54.1-hf5d6505_101.conda#1f7ddd7d9383cf6ab6ee5a3a84e07a679a8539edc0ddd05fe476ff08142bf742\nhttps://conda.anaconda.org/conda-forge/win-64/libvulkan-loader-1.4.363.0-h477610d_0.conda#058eff01ef821a297f1c4c418890c652f91cd7e10f7a422a3fe09d8c57de97ee\nhttps://conda.anaconda.org/conda-forge/win-64/libwebp-base-1.6.0-h4d5522a_1.conda#4470d98d3178b0d45492eed4808afe421d2e7808352b8d06c2dc29166b75d94d\nhttps://conda.anaconda.org/conda-forge/win-64/libzlib-1.3.2-h6590445_4.conda#49fabae8c6e54e79121eebd0e627f564c6680ae7b7c8bf8c49a604f3002a8a42\nhttps://conda.anaconda.org/conda-forge/win-64/lz4-c-1.10.0-h6a83c73_2.conda#6824e36be0f95ae516dc36dddd18f69cbad0e4e07906fcb10a5f26a8dc471903\nhttps://conda.anaconda.org/conda-forge/win-64/lzo-2.10-h6a83c73_1003.conda#e26c855c4b5d797ba5a9e96a6392d58676981660849b99fdb939aee3164e8323\nhttps://conda.anaconda.org/conda-forge/win-64/muparser-2.3.5-h5112557_1.conda#65c4ae59ba5b4b557b4ce79632fb0d01cdcfe0894ed742d9f129442353de7b4a\nhttps://conda.anaconda.org/conda-forge/win-64/openssl-3.6.5-hf411b9b_0.conda#bc44625e0c6d83f3e02b5f6adc01e0e3ca7001d3d94e24959591a57f5a011b9a\nhttps://conda.anaconda.org/conda-forge/win-64/pixman-0.46.4-h5112557_3.conda#cad8b94c2b00264a15d469eed6dc53aac1c59c6d46f27ad1d91bfaf227cf136a\nhttps://conda.anaconda.org/conda-forge/win-64/qhull-2020.2-h47c9fd8_6.conda#0ffcca451f9113083808ba7a5b9afb16e70b0dcc7637308c5245eab4fd4116a8\nhttps://conda.anaconda.org/conda-forge/win-64/snappy-1.3.1-hc23be69_2.conda#1db196cb4fa3ea79c6c7d6e2435e6673ba0432dda83a18c95c59c45969d6bb58\nhttps://conda.anaconda.org/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda#f19618a3a82cc483dacf1c70a30367ee7b0c7e71b90f1f80e14feff44fbd3688\nhttps://conda.anaconda.org/conda-forge/win-64/uriparser-0.9.8-h5a68840_0.conda#ed0eed8ed0343d29cdbfaeb1bfd141f090af696547d69f91c18f46350299f00d\nhttps://conda.anaconda.org/conda-forge/win-64/xerces-c-3.3.0-hac47afa_3.conda#3fe6814b7acbd373943ef5c679ccd082c6d8cdc7982798e2dcf9b4eb57a4b339\nhttps://conda.anaconda.org/conda-forge/win-64/yaml-0.2.7-h7a3f0e1_0.conda#0f6245b75da86ad79924a4189c0588852a8a1c124f6b579cb7483c1496780d1e\nhttps://conda.anaconda.org/conda-forge/win-64/zlib-ng-2.3.3-h0261ad2_1.conda#71332532332d13b5dbe57074ddcf82ae711bdc132affa5a2982a29ffa06dc234\nhttps://conda.anaconda.org/conda-forge/win-64/hdf4-4.2.15-ha337d34_9.conda#b79742b6787e3a5778af4c175a550ba28cc4709776610d67d87a8f0a1a58dd0a\nhttps://conda.anaconda.org/conda-forge/win-64/krb5-1.22.3-h88049bf_1.conda#d80b09940570476bcd48ffe756aa7bb0dc17f99f3f3c7209579ab35948e97c36\nhttps://conda.anaconda.org/conda-forge/win-64/libblas-3.11.0-12_h0adab6e_openblas.conda#e019adbf481a7b84de39b535a9dd4beafcb2afad772a5f34d7bf6b360d90e9ee\nhttps://conda.anaconda.org/conda-forge/win-64/libbrotlidec-1.2.1-h84f9c24_1.conda#55a5c6ed5b70f92abee4761462b79179ddfd8aed79594bcc7dfd1e7eb6db6be3\nhttps://conda.anaconda.org/conda-forge/win-64/libbrotlienc-1.2.1-he2a975b_1.conda#09fb371c65cea8a0b81870dd08d012b5280ce85ef614293641dd0c748897bdc1\nhttps://conda.anaconda.org/conda-forge/win-64/libintl-0.22.5-h5728263_4.conda#85b50be2209f3b8a873830ec9894477d260f4c7ba9540e65959f5812bf7219f8\nhttps://conda.anaconda.org/conda-forge/win-64/libkml-1.3.0-h68a222c_1023.conda#6b2c6506dc7d7bb3bc4128d575e4ae6c2cf18d3f9828a4be331e0b5e49edf108\nhttps://conda.anaconda.org/conda-forge/win-64/libpng-1.6.59-hdc8cecf_0.conda#36050852deae6edc98d7b71489b8d07254e2753c69bd524bf5784927cd1f0b2c\nhttps://conda.anaconda.org/conda-forge/win-64/libprotobuf-7.35.1-h3f53d0f_4.conda#f088ebb9339d4f6c823a3ed0fba7da6094a505dadec6fdbe6f3ea3f134e6475c\nhttps://conda.anaconda.org/conda-forge/win-64/libpsl-0.23.1-h9b16d47_1.conda#e53fe3b09f82b59b644264133d6d148ac31bb5451b7583cff55690bf038f2f62\nhttps://conda.anaconda.org/conda-forge/win-64/libre2-11-2025.11.05-hc271485_4.conda#c0ce136afce5bf62dd822d496b5efb40f8f18551e014a3f33f9fcc804d9b09f3\nhttps://conda.anaconda.org/conda-forge/win-64/librttopo-1.1.0-haa95264_21.conda#3bc0c7f406034cdbee213776be48a986ee9b4101050d5b81ff2e0b41250c6831\nhttps://conda.anaconda.org/conda-forge/win-64/libssh2-1.11.1-h734d217_2.conda#6c86faed4e898e4f55b212dd68393b15f5d047285d95ae7faf406d4237ca74a8\nhttps://conda.anaconda.org/conda-forge/win-64/libxml2-16-2.15.4-h3cfd58e_1.conda#819c4edd7b7bcfa9461aeccb56c0a7e9fa7c251163333e64222c142499822958\nhttps://conda.anaconda.org/conda-forge/win-64/libzip-1.12.1-h0ac0a2c_0.conda#74f6d43be12c2e1696e8e964056dc7adcdde2ce3f5ab63bd92dd8955f48df332\nhttps://conda.anaconda.org/conda-forge/win-64/pcre2-10.47-h8466c1e_1.conda#d8e9ea26b52a09d880d1e5371830c8dd5b4c099a6db64dbdf8236440744b7499\nhttps://conda.anaconda.org/conda-forge/win-64/python-3.11.14-h0159041_3_cpython.conda#5676dadd9d4fba1bce51bd7e5cf8fcf76f85b88b7baa15bd10ca00557e67f10e\nhttps://conda.anaconda.org/conda-forge/win-64/sqlite-3.54.1-hdb435a2_101.conda#85a65ea6663d9c52daaab3e6090429b716298add9b5f77f8b4d9640bf4074869\nhttps://conda.anaconda.org/conda-forge/win-64/zlib-1.3.2-h6590445_4.conda#588e31559e6af9f50522208980ebccbea8df08ce526a6f1130f6dc3cf50f0b4c\nhttps://conda.anaconda.org/conda-forge/win-64/zstd-1.5.7-h534d264_7.conda#ca7daae4f218a11fab82cc2857f0ea518ec3f46acec60490485347a4c22c6b3e\nhttps://conda.anaconda.org/conda-forge/noarch/aiohappyeyeballs-2.7.1-pyhd8ed1ab_0.conda#5ef589e5fd3736439781a9d48e68ce1e723b7081a471c02169908198eba4f448\nhttps://conda.anaconda.org/conda-forge/noarch/asttokens-3.0.2-pyhd8ed1ab_0.conda#fbbd8ce60cbd5c16f3fe559eb644551f94285caff30985ea961ff851c1cf25ac\nhttps://conda.anaconda.org/conda-forge/noarch/async-lru-2.4.0-pyh5ded981_0.conda#b9dc6d90fd922001712bbdacc0987d981e22c803b22250d7685e89188881fcc6\nhttps://conda.anaconda.org/conda-forge/noarch/attrs-26.1.0-pyhcf101f3_0.conda#1b6124230bb4e571b1b9401537ecff575b7b109cc3a21ee019f65e083b8399ab\nhttps://conda.anaconda.org/conda-forge/noarch/babel-2.19.0-pyh5ded981_0.conda#033ca23c853d56462c8cde1e1cedb477ce9d220132a2542835387ea1bc16e6e8\nhttps://conda.anaconda.org/conda-forge/win-64/blosc-1.21.7-h12952c6_1.conda#d8ecc486bcb6a53b3ae76292365395a9f11321ad0a8ec8b2128f2cc1b7c04466\nhttps://conda.anaconda.org/conda-forge/win-64/brotli-bin-1.2.1-hd477307_1.conda#af260d7635ca53f2f02172e3f2ba3528f7ed944961a7225b67781580cd907c3e\nhttps://conda.anaconda.org/conda-forge/win-64/c-blosc2-3.6.1-h2af8807_0.conda#fc4c5a810a72a650d67d9332700185b51201d7de7c05cbe7a5fe178db158f0ae\nhttps://conda.anaconda.org/conda-forge/noarch/cached_property-2.0.1-pyhcf101f3_0.conda#4bd96dab5a434e4ee59fb6910cae704d4c5b453907d4886272a9943d37e42b6f\nhttps://conda.anaconda.org/conda-forge/noarch/certifi-2026.11.20-pyhd8ed1ab_0.conda#60d65913b729133a61c3dd0497155703d7549ee0032e845757629f7c364d28fd\nhttps://conda.anaconda.org/conda-forge/noarch/click-8.5.1-pyh5ded981_0.conda#f26981878e8ccdc82fc9025d25997aff119080486e5d089948cb718d428d8cb0\nhttps://conda.anaconda.org/conda-forge/noarch/cloudpickle-3.1.3-pyh5ded981_0.conda#fc24ea87a1b11d52403201eab7b90be48d57196fd373adc9c4bbce6e3fe689b5\nhttps://conda.anaconda.org/conda-forge/noarch/colorama-0.4.6-pyhd8ed1ab_1.conda#ab29d57dc70786c1269633ba3dff20288b81664d3ff8d21af995742e2bb03287\nhttps://conda.anaconda.org/conda-forge/noarch/comm-0.2.3-pyhe01879c_0.conda#576a44729314ad9e4e5ebe055fbf48beb8116b60e58f9070278985b2b634f212\nhttps://conda.anaconda.org/conda-forge/noarch/cpython-3.11.18-py311hd8ed1ab_0.conda#4078e79458e5098a46c7472505ab6d5eea047613046710930c518ce693b91212\nhttps://conda.anaconda.org/conda-forge/noarch/cycler-0.12.1-pyhcf101f3_2.conda#bb47aec5338695ff8efbddbc669064a3b10fe34ad881fb8ad5d64fbfa6910ed1\nhttps://conda.anaconda.org/conda-forge/win-64/debugpy-1.8.22-py311h5dfdfe8_1.conda#dfde789874f66eb7ceb96b9bf54442b516ea5fe3424f4a3a431c7010ccfaddbc\nhttps://conda.anaconda.org/conda-forge/noarch/decorator-5.3.2-pyhd8ed1ab_0.conda#d8d1bd971c125888113839153f95fd93ce9c3771e97f41d254aa498d8d23505e\nhttps://conda.anaconda.org/conda-forge/noarch/defusedxml-0.7.1-pyhd8ed1ab_0.tar.bz2#9717a059677553562a8f38ff07f3b9f61727bd614f505658b0a5ecbcf8df89be\nhttps://conda.anaconda.org/conda-forge/noarch/executing-2.3.0-pyhd8ed1ab_0.conda#6f15be90dda1401a5977d46f6e978ba59ee0b0a2b5f6a6b9ac44a4bb4f44cd7a\nhttps://conda.anaconda.org/conda-forge/noarch/fqdn-1.6.0-pyh5ded981_0.conda#ccdb3a4e7b74978977cd29d6cd7cb8fbaab84700318f79ffa87ed5cedb8e7781\nhttps://conda.anaconda.org/conda-forge/win-64/frozenlist-1.8.0-py311hdf60d3a_1.conda#19fe71349acfb47e6153c4ade17692b99babe87393347de14638ebb1599bbc86\nhttps://conda.anaconda.org/conda-forge/noarch/fsspec-2026.9.0-pyhd8ed1ab_0.conda#7d17272012e7479ba58f8a72b522d3e88e6837a04a111a278ff417aa82364255\nhttps://conda.anaconda.org/conda-forge/win-64/google-crc32c-1.9.0-py311hf569b64_1.conda#78a85f9ec2d2a0b41d007e21f572bc39a791fc8b3eecc9cc4ecf1343a72eb2d1\nhttps://conda.anaconda.org/conda-forge/noarch/hpack-4.2.0-pyhd8ed1ab_0.conda#fdcea5d7cb314485d3907192ef024c704311548c5b0cbeb390cd1951051e29d2\nhttps://conda.anaconda.org/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda#77af6f5fe8b62ca07d09ac60127a30d9069fdc3c68d6b256754d0ffb1f7779f8\nhttps://conda.anaconda.org/conda-forge/noarch/idna-3.20-pyh5ded981_0.conda#e044b1ec829e2e24f971fa3f3408eb26f1db836e521a58f08b0fd9a03fee47be\nhttps://conda.anaconda.org/conda-forge/noarch/interface_meta-1.3.0-pyhd8ed1ab_1.conda#cdd4377e9565f383e3e69f26b43fc1abc892fda591fa724af508e498c2dc0859\nhttps://conda.anaconda.org/conda-forge/noarch/json5-0.17.3-pyhd8ed1ab_0.conda#7928ceed3bab4f3ff773f749b236a8867a077c6625596f757751e3206833632b\nhttps://conda.anaconda.org/conda-forge/noarch/jsonpointer-3.12-pyh5ded981_0.conda#11cddae19e859f3be877d5ea5d33c94403fea286a6213940962bc734f156f841\nhttps://conda.anaconda.org/conda-forge/win-64/kiwisolver-1.5.1-py311hed133c4_5.conda#8db34579d3d2d6df8811f7b9d6b25614c3d99e343d9d023c2c579350c84899c8\nhttps://conda.anaconda.org/conda-forge/noarch/lark-1.3.1-pyhd8ed1ab_0.conda#49570840fb15f5df5d4b4464db8ee43a6d643031a2bc70ef52120a52e3809699\nhttps://conda.anaconda.org/conda-forge/win-64/libcblas-3.11.0-12_h2a8eebe_openblas.conda#b9557316891f401956e2fd643c249550683dd3bfabcf7a331f41ce7d7a5d4cb6\nhttps://conda.anaconda.org/conda-forge/win-64/libcurl-8.23.0-hbbc124c_1.conda#060150a24accc4cb13d9b8b7ae051c844eb05c6cc247616913234c27a93b8f19\nhttps://conda.anaconda.org/conda-forge/win-64/libfreetype6-2.15.0-h4182333_0.conda#8fd2dde1988dd33ad0ada05c0236c6f8bd6899744ce5051b57def61eb79efba2\nhttps://conda.anaconda.org/conda-forge/win-64/libglib-2.88.3-h7ce1215_0.conda#016bebb5832f5ca5f9cb29a19e1a8fabe66e5a5b5bbbbdf738142e7fb36e3117\nhttps://conda.anaconda.org/conda-forge/win-64/libjxl-0.12.0-h932607e_4.conda#46de6b62086df9719fc67a9c642876cda849ad4d6602aa5bdf58602fcf7f92a1\nhttps://conda.anaconda.org/conda-forge/win-64/liblapack-3.11.0-12_hd232482_openblas.conda#2cd61d177472f91a50087c07a44609086fc3aa5f18b7b4c49f3bb487117fa2b9\nhttps://conda.anaconda.org/conda-forge/win-64/libtiff-4.7.2-h8f73337_1.conda#3575a092e3e52625a1767804a4ebd321becaadf61b63dcd6735ebb88c0b3c359\nhttps://conda.anaconda.org/conda-forge/win-64/libxml2-2.15.4-he095d88_1.conda#81e8cace5c3cb62c4125882b4a6df33ab48c16349231d8ea5008bbe0ee93c10f\nhttps://conda.anaconda.org/conda-forge/noarch/locket-1.0.0-pyhd8ed1ab_0.tar.bz2#9afe0b5cfa418e8bdb30d8917c5a6cec10372b037924916f1f85b9f4899a67a6\nhttps://conda.anaconda.org/conda-forge/win-64/markupsafe-3.0.4-py311h5b24874_5.conda#fe9918ee4a8eeb022a18f7d9754b0f441b5c8855301da205ed5d11426f78e61e\nhttps://conda.anaconda.org/conda-forge/win-64/minizip-4.2.2-hdc83b33_1.conda#ea378e49e567baede08d298f43718f14833f8c0ae6066660e4d6b62f6e936f99\nhttps://conda.anaconda.org/conda-forge/noarch/mistune-3.4.0-pyh5ded981_0.conda#f2b30583b1e77530b16faa5d599d53399d4ca943316043c4cec19359ae5c625a\nhttps://conda.anaconda.org/conda-forge/win-64/multidict-7.2.1-py311h3f79411_1.conda#910e5c1da8bb8aae7044f27f2c3c72ac979d651a1097499b770ca2b1f8d5a9c8\nhttps://conda.anaconda.org/conda-forge/noarch/munkres-1.1.4-pyhd8ed1ab_1.conda#d09c47c2cf456de5c09fa66d2c3c5035aa1fa228a1983a433c47b876aa16ce90\nhttps://conda.anaconda.org/conda-forge/noarch/narwhals-2.30.0-pyh5ded981_0.conda#f74465a5d4971a1de66699bfa5910a331aad2348434d4196efd07a0a946508a6\nhttps://conda.anaconda.org/conda-forge/noarch/nest-asyncio-1.6.0-pyhd8ed1ab_1.conda#bb7b21d7fd0445ddc0631f64e66d91a179de4ba920b8381f29b9d006a42788c0\nhttps://conda.anaconda.org/conda-forge/noarch/networkx-3.6.1-pyhcf101f3_0.conda#f6a82172afc50e54741f6f84527ef10424326611503c64e359e25a19a8e4c1c6\nhttps://conda.anaconda.org/conda-forge/noarch/packaging-25.0-pyh29332c3_1.conda#289861ed0c13a15d7bbb408796af4de72c2fe67e2bcb0de98f4c3fce259d7991\nhttps://conda.anaconda.org/conda-forge/noarch/pandocfilters-1.5.1-pyh5ded981_0.conda#0bcb2b55dd6d6d7c50e3f522dd0139a689a76f857afaee1a1cc7f6fce73dca3e\nhttps://conda.anaconda.org/conda-forge/noarch/parso-0.8.7-pyhcf101f3_0.conda#611882f7944b467281c46644ffde6c5145d1a7730388bcde26e7e86819b0998e\nhttps://conda.anaconda.org/conda-forge/noarch/pickleshare-0.7.5-pyhd8ed1ab_1004.conda#e2ac3d66c367dada209fc6da43e645672364b9fd5f9d28b9f016e24b81af475b\nhttps://conda.anaconda.org/conda-forge/noarch/platformdirs-4.14.9-pyh5ded981_0.conda#c04f5c187792aa53078db9be31fa033835c1a5b79280f461007548d8424d741a\nhttps://conda.anaconda.org/conda-forge/noarch/prometheus_client-0.26.0-pyhd8ed1ab_0.conda#794eec057361b41db1b06a9677eb8632adc0de81f7dcfe113bca8f0b04a23553\nhttps://conda.anaconda.org/conda-forge/win-64/propcache-0.5.4-py311h3f79411_3.conda#b52731d50f57e35bce4dd6e7acec19e00830b6f2ae2f35e68067728ee7d5446a\nhttps://conda.anaconda.org/conda-forge/win-64/protobuf-7.35.1-py311h3c6f883_7.conda#37af531a94fc1e5b39def5ec220403c1a18be40012c514568f9ead0a9a18790b\nhttps://conda.anaconda.org/conda-forge/win-64/psutil-7.2.2-py311hf893f09_4.conda#750f7f566f761773afc35c0a74e4cea12dca063b449b50553b0906b7a84d04b7\nhttps://conda.anaconda.org/conda-forge/noarch/pure_eval-0.2.4-pyhd8ed1ab_0.conda#2151e981a422ef57031482b28df9c8432d54c1f44996e7760774813f167be863\nhttps://conda.anaconda.org/conda-forge/noarch/py-cpuinfo-9.0.0-pyhd8ed1ab_1.conda#6d8f03c13d085a569fde931892cded813474acbef2e03381a1a87f420c7da035\nhttps://conda.anaconda.org/conda-forge/noarch/pyasn1-0.6.5-pyh5ded981_0.conda#89173347e653e421e61782fd0ec5b1977bcd952e126d708f17a30f316a14f064\nhttps://conda.anaconda.org/conda-forge/noarch/pycparser-3.12-pyh5ded981_1.conda#eefb1b2140c1a6c33a85186f954e857e1a824365deeda4e11db9b99c1b5950aa\nhttps://conda.anaconda.org/conda-forge/noarch/pygments-2.21.0-pyhcf101f3_0.conda#f5f015ff1bc3e1b7fc08eee096b1865234189ae0b82bebdb86a5369116e42fa0\nhttps://conda.anaconda.org/conda-forge/noarch/pyparsing-3.3.3-pyh5ded981_0.conda#dc10d64d4b9a1310083b2f563416ab45560ee2a04fd6baab40f223f2b1ab37bc\nhttps://conda.anaconda.org/conda-forge/noarch/python-fastjsonschema-2.22.3-pyh5ded981_0.conda#0c652b3a91f9f11531384214431fe8bb7c1aca9c68c7b1d6033f051897d4a014\nhttps://conda.anaconda.org/conda-forge/noarch/python-tzdata-2026.6-pyh5ded981_0.conda#bb29725d0d84f5e98f221f2f0afbad4a44cd67b016ab48388592c940bbd75a5e\nhttps://conda.anaconda.org/conda-forge/noarch/pytz-2026.6-pyh5ded981_0.conda#624d4243a9a2ebec6349587d34bd64c8b04ab6ed174acf102e02a441afde5ae0\nhttps://conda.anaconda.org/conda-forge/win-64/pywin32-312-py311h0610301_2.conda#9ed230618efdb46d97f008dca5cbb0857f5e8a2777ce2dd10ce35ff35512bbbd\nhttps://conda.anaconda.org/conda-forge/win-64/pywinpty-3.1.2-py311hda3d55a_1.conda#a1e451db72bc43313bb2421f5a57a3af5b4281cd21a7de12cd3b6b7221fde426\nhttps://conda.anaconda.org/conda-forge/win-64/pyyaml-6.0.3-py311h5b24874_4.conda#9add35bbce3b21fa726f6185a3779a221aecfb2662f1b82cf821adfdddc3adbd\nhttps://conda.anaconda.org/conda-forge/win-64/re2-2025.11.05-haef9524_4.conda#5ef8b1076a15fbcde87619d25eb4dd8762a9f340a6b1f92c9015b6f4ff7e5b28\nhttps://conda.anaconda.org/conda-forge/noarch/rfc3986-validator-0.1.1-pyh9f0ad1d_0.tar.bz2#2a5b495a1de0f60f24d8a74578ebc23b24aa53279b1ad583755f223097c41c37\nhttps://conda.anaconda.org/conda-forge/win-64/rpds-py-2026.9.1-py311heaaa886_1.conda#9216b38af81996f16a33265164e84cca3622e4aa182cf5aee3dd855bd341bb5e\nhttps://conda.anaconda.org/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda#17add609d1a31c874e39a03935072be59bcafb06d42383eceabea746d12e6025\nhttps://conda.anaconda.org/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda#458227f759d5e3fcec5d9b7acce54e10c9e1f4f4b7ec978f3bfd54ce4ee9853d\nhttps://conda.anaconda.org/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda#dce518f45e24cd03f401cb0616917773159a210c19d601c5f2d4e0e5879d30ad\nhttps://conda.anaconda.org/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda#126a18d23e6b804a2c2d38345fc25136c2228009077eaeb997564e68ef98bc09\nhttps://conda.anaconda.org/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda#6dde58ec2e194419a7381622a3177fa9d4c424823e9c65b04b905892ce7d7779\nhttps://conda.anaconda.org/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda#582d3ab0298347c5f46439c7ce834c7152eb43b0cce1e229568de7235cddad13\nhttps://conda.anaconda.org/conda-forge/win-64/tornado-6.6.2-py311hc3834d2_0.conda#d46bdf45f691db69a1d128e2bfdd6aea644e3d0f07b8123da90c821a7b537de7\nhttps://conda.anaconda.org/conda-forge/noarch/traitlets-5.16.1-pyhcf101f3_0.conda#03dba5917f944c6684ab44c81daacac1624cd148e4b2cae215dcec594a210c48\nhttps://conda.anaconda.org/conda-forge/noarch/typing_extensions-4.16.0-pyhcf101f3_0.conda#2d888f90af0686044882c74193ec80a90ec1943145d94a7b1b048958acda1848\nhttps://conda.anaconda.org/conda-forge/noarch/typing_utils-0.1.0-pyhd8ed1ab_1.conda#3088d5d873411a56bf988eee774559335749aed6f6c28e07bf933256afb9eb6c\nhttps://conda.anaconda.org/conda-forge/win-64/unicodedata2-18.0.0-py311h8beca3f_2.conda#564514b6a6032757322af7c64fc11ce97a1c7b9655d90a32dbd57db799e9f906\nhttps://conda.anaconda.org/conda-forge/noarch/uri-template-1.3.0-pyhd8ed1ab_1.conda#e0eb6c8daf892b3056f08416a96d68b0a358b7c46b99c8a50481b22631a4dfc0\nhttps://conda.anaconda.org/conda-forge/noarch/urllib3-2.8.0-pyh5ded981_1.conda#f892d267de12e031d887b90ea44718358f3558c052dfbac45b10b6cd4cee6705\nhttps://conda.anaconda.org/conda-forge/noarch/validators-0.36.0-pyh5ded981_0.conda#fbf47b69a7104379bb350e52a246f6688cfc8686eace73090a96f83380903ad2\nhttps://conda.anaconda.org/conda-forge/noarch/webcolors-25.10.0-pyhd8ed1ab_0.conda#21f6c8a20fe050d09bfda3fb0a9c3493936ce7d6e1b3b5f8b01319ee46d6c6f6\nhttps://conda.anaconda.org/conda-forge/noarch/webencodings-0.6.1-pyh5ded981_0.conda#d8e064037320c57907bf53b485e54c4446184fdc7862cccd0ebe4f19f63e8e7b\nhttps://conda.anaconda.org/conda-forge/noarch/websocket-client-1.9.2-pyh5ded981_1.conda#564d29a013b7f52db51519ce7e50f01dbab4a711d8eb7094d7d55a13cba09129\nhttps://conda.anaconda.org/conda-forge/win-64/wrapt-2.5.2-py311hf893f09_0.conda#1e9cda7ab868a708f815ed71cf76434bca02988a8807b9c620f84582103f4dc7\nhttps://conda.anaconda.org/conda-forge/noarch/xyzservices-2026.9.1-pyhd8ed1ab_0.conda#b9439f1716ff580ce56e9b4a4df7ea92e5ed2bdc9567d25cdff223d62c3183a8\nhttps://conda.anaconda.org/conda-forge/win-64/zeromq-4.3.5-h3a581c9_12.conda#77666f68961acb86b985645734dcf7827355cf22a7f9236838e1a6e07bf06124\nhttps://conda.anaconda.org/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda#4e5c50cf5ecc00d83a20b987c52d49b78fa96026437ab09b11f4b7c46b7fc061\nhttps://conda.anaconda.org/conda-forge/noarch/aiosignal-1.4.0-pyhd8ed1ab_0.conda#8dc149a6828d19bf104ea96382a9d04dae185d4a03cc6beb1bc7b84c428e3ca2\nhttps://conda.anaconda.org/conda-forge/noarch/anyio-4.16.0-pyh5ded981_1.conda#7a5d6533f3b9a59a19a7492865ff4492c1c170396c0c04b2f9c5820f603610d9\nhttps://conda.anaconda.org/conda-forge/noarch/bleach-6.4.0-pyhcf101f3_0.conda#0c786f3e571bd58ac73d730d06314716663884d848ae320de0b438fae5e0bea9\nhttps://conda.anaconda.org/conda-forge/win-64/brotli-1.2.1-hc8c2fe1_1.conda#1ae9f55800f9f7aa683a83ca697ce9a52f860a937df9654f502648b976ce365d\nhttps://conda.anaconda.org/conda-forge/noarch/cached-property-2.0.1-pyhcf101f3_0.conda#39358005c3cc44d8315ed79789b18a960d69365be979970cc6bae8f7a6177703\nhttps://conda.anaconda.org/conda-forge/win-64/cffi-2.1.1-py311h3485c13_4.conda#8525f50561f8381888c61dc2160ce8e272e857cfd4573e6521c92dde51098a3c\nhttps://conda.anaconda.org/conda-forge/noarch/deprecation-2.1.0-pyh9f0ad1d_0.tar.bz2#2695a60ff355b114d0c459458461d941d2209ec9aff152853b6a3ca8700c94ec\nhttps://conda.anaconda.org/conda-forge/noarch/exceptiongroup-1.3.2-pyh5ded981_0.conda#91df6efaccbc119fc485d31bf6e32ca02b3f52e6def22b4fece6ddc1a98683a1\nhttps://conda.anaconda.org/conda-forge/win-64/freexl-2.0.0-h037be62_3.conda#32cb8a3f4c818bccf88bd82f1959f4a62f700234a0639009fc24b81aa5201b25\nhttps://conda.anaconda.org/conda-forge/noarch/google-resumable-media-2.11.0-pyh5ded981_0.conda#eea90fde93d5a611dc35a464cd27dd800d29c548971002248a2d9c8c8bbfc928\nhttps://conda.anaconda.org/conda-forge/noarch/googleapis-common-protos-1.76.0-pyh5ded981_0.conda#3bdb01f8f077d761096289e62b16c0df86eca33ac23811e97c24fb64097f2ee0\nhttps://conda.anaconda.org/conda-forge/noarch/h11-0.16.0-pyhcf101f3_1.conda#96cac6573fd35ae151f4d6979bab6fbc90cb6b1fb99054ba19eb075da9822fcb\nhttps://conda.anaconda.org/conda-forge/noarch/h2-4.4.1-pyhcf101f3_0.conda#307dd6ec90140c3cf4171071b0e5e870abec314f4565c1edd5bc433e942cdcc0\nhttps://conda.anaconda.org/conda-forge/win-64/hdf5-1.14.6-nompi_hae35d4c_110.conda#54f5211e698a468fd74def162e277d834e956c5b24a9ba4f9cf6298209328475\nhttps://conda.anaconda.org/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda#43151c94c02fa67e8105cfe64c8c27a1b260b22bae6ddbe9c33b56a9c302e459\nhttps://conda.anaconda.org/conda-forge/noarch/jedi-0.20.1-pyh5ded981_0.conda#5437a29f6fcbd6d5eb5d7bb12403f301f3563dee223208b1ad12684614c648bc\nhttps://conda.anaconda.org/conda-forge/noarch/jinja2-3.1.6-pyhcf101f3_1.conda#fc9ca7348a4f25fed2079f2153ecdcf5f9cf2a0bc36c4172420ca09e1849df7b\nhttps://conda.anaconda.org/conda-forge/noarch/joblib-1.6.0-pyhcf101f3_0.conda#96b76ace583404ce4fbc234baa6cdb3de485887913104d4ac51994f9b6656696\nhttps://conda.anaconda.org/conda-forge/noarch/jupyter_core-5.9.1-pyh6dadd2b_0.conda#ed709a6c25b731e01563521ef338b93986cd14b5bc17f35e9382000864872ccc\nhttps://conda.anaconda.org/conda-forge/noarch/jupyterlab_pygments-0.3.0-pyhd8ed1ab_2.conda#dc24b900742fdaf1e077d9a3458fd865711de80bca95fe3c6d46610c532c6ef0\nhttps://conda.anaconda.org/conda-forge/win-64/lcms2-2.20-hf2c6c5f_0.conda#7389c5b7fafa0ff27466df34fdadb70c726ad4377f0d97aed8edbc7d0a948155\nhttps://conda.anaconda.org/conda-forge/win-64/libarchive-3.8.11-gpl_h8fdc8af_100.conda#ef465e5940335fa808eb9642281e1492d48bf6c5f64b91c6c45416650fd5c998\nhttps://conda.anaconda.org/conda-forge/win-64/libclang13-23.1.6-default_h9959247_0.conda#5564f5f833ed0f1e5ebded7aa24181ff298cb9d5f24c2f019676aca0b124cf39\nhttps://conda.anaconda.org/conda-forge/win-64/libfreetype-2.15.0-h57928b3_0.conda#9f9e24a3b6590bdad8afa5fa09b4b64ea1e3d5faa7fa5bc5f2b87760772520ee\nhttps://conda.anaconda.org/conda-forge/win-64/libgrpc-1.85.4-hcb9a861_0.conda#d1f7682131272f873da8ae59f91ac4edec3591a89b858c44bf3664b3545d2fab\nhttps://conda.anaconda.org/conda-forge/win-64/libxml2-devel-2.15.4-he095d88_1.conda#b97b56748afc73c28346d1e6d79a28f2c30d4a9db712322423f2bff06d07fbc2\nhttps://conda.anaconda.org/conda-forge/win-64/libxslt-1.1.45-ha5384fd_1.conda#7a2402fa33b7e4a99bba6250ce21c36269a8acbfcb3652057dce0f4a60b7f6bd\nhttps://conda.anaconda.org/conda-forge/noarch/matplotlib-inline-0.2.2-pyh5ded981_1.conda#6e4aef3af1324a4003f6d74d9f79bd6112bb7d0ad6ee7b44661f42a77cd6f979\nhttps://conda.anaconda.org/conda-forge/win-64/numpy-1.26.4-py311h0b4df5a_0.conda#14116e72107de3089cc58119a5ce5905c22abf9a715c9fe41f8ac14db0992326\nhttps://conda.anaconda.org/conda-forge/win-64/openjpeg-2.5.4-h90fa87c_2.conda#d1c630ccd9ae0898b48d84e986f4c330f66a25e535f99efe8cbf03f042b33da5\nhttps://conda.anaconda.org/conda-forge/noarch/overrides-7.7.0-pyhd8ed1ab_1.conda#1840bd90d25d4930d60f57b4f38d4e0ae3f5b8db2819638709c36098c6ba770c\nhttps://conda.anaconda.org/conda-forge/noarch/partd-1.4.2-pyhd8ed1ab_0.conda#472fc587c63ec4f6eba0cc0b06008a6371e0a08a5986de3cf4e8024a47b4fe6c\nhttps://conda.anaconda.org/conda-forge/noarch/plotly-6.3.1-pyhd8ed1ab_0.conda#077f4a0ebf4d0408a9cd04c6e41b4d0f6bbc2daa5ac62124df0dc6c1c057ed91\nhttps://conda.anaconda.org/conda-forge/win-64/proj-9.8.1-hd30e2cd_1.conda#900c78a977cc0e848c1234064b2469f8b372b9dce1097bb5e9182f56bab1722d\nhttps://conda.anaconda.org/conda-forge/noarch/proto-plus-1.29.0-pyh5ded981_0.conda#c7a347ad63cfde487858fa5eafec2f6522657135b98b6f11feba235faf17b618\nhttps://conda.anaconda.org/conda-forge/noarch/pyasn1-modules-0.4.2-pyhd8ed1ab_0.conda#5495061f5d3d6b82b74d400273c586e7c1f1700183de1d2d1688e900071687cb\nhttps://conda.anaconda.org/conda-forge/noarch/python-dateutil-4.0.0-pyh5ded981_0.conda#8038f7048c97299f7fe7c8ce957da65b8ada9839afd0f66e345d3096082da975\nhttps://conda.anaconda.org/conda-forge/noarch/python-gil-3.11.18-hd8ed1ab_0.conda#cfbeb686e372396c689584afe514355bed66cf4ebc5462ab3470f3b207a199e5\nhttps://conda.anaconda.org/conda-forge/noarch/python-json-logger-4.2.0-pyhd8ed1ab_0.conda#4f8ecadbd9d282b0208d6e84640573fcb6ab462307d737eedd28341964e18cc6\nhttps://conda.anaconda.org/conda-forge/noarch/pyu2f-0.1.5-pyhd8ed1ab_1.conda#991caa5408aea018488a2c94e915c11792b9321b0ef64401f4829ebd0abfb3c0\nhttps://conda.anaconda.org/conda-forge/win-64/pyzmq-27.3.0-py311h0cf78c6_1.conda#95597afdfb191d807a243e7a68750ecbf0bd447a425e7cffd35080aad43a8fec\nhttps://conda.anaconda.org/conda-forge/noarch/referencing-0.37.0-pyhcf101f3_0.conda#0577eedfb347ff94d0f2fa6c052c502989b028216996b45c7f21236f25864414\nhttps://conda.anaconda.org/conda-forge/noarch/rfc3339-validator-0.1.4-pyhd8ed1ab_1.conda#2e4372f600490a6e0b3bac60717278448e323cab1c0fecd5f43f7c56535a99c5\nhttps://conda.anaconda.org/conda-forge/noarch/rfc3987-syntax-1.1.0-pyhe01879c_1.conda#70001ac24ee62058557783d9c5a7bbcfd97bd4911ef5440e3f7a576f9e43bc92\nhttps://conda.anaconda.org/conda-forge/noarch/send2trash-2.2.0-pyhe2676ad_0.conda#e81e1c45b115f8aea724e7260f9bc3a074c7c026355439d60e5731f50d97b5e0\nhttps://conda.anaconda.org/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda#570da295d421661af487f1595045760526964f41471021056e993e73089e9c41\nhttps://conda.anaconda.org/conda-forge/noarch/terminado-0.18.1-pyh6dadd2b_1.conda#b375e8df0d5710717c31e7c8e93c025c37fa3504aea325c7a55509f64e5d4340\nhttps://conda.anaconda.org/conda-forge/noarch/tinycss2-1.4.0-pyhd8ed1ab_0.conda#cad582d6f978276522f84bd209a5ddac824742fe2d452af6acf900f8650a73a2\nhttps://conda.anaconda.org/conda-forge/noarch/tqdm-4.70.1-pyh6be1c34_0.conda#8221a7b1cf63171db3a81fddd1d9e58502dc65c6938e64901c01815f63fe4210\nhttps://conda.anaconda.org/conda-forge/noarch/typing-extensions-4.16.0-h69aa097_0.conda#b141933ece3518f6d7b75dfb59451e2f26b405a44c18e2518a83e9a02e09315c\nhttps://conda.anaconda.org/conda-forge/noarch/wheel-0.48.0-pyhd8ed1ab_0.conda#ba64b29b6d418024cb565081a1799262cb2780d2534ff4c14f76aa858c4286cd\nhttps://conda.anaconda.org/conda-forge/win-64/yarl-1.25.1-py311h3f79411_1.conda#63c713d207036dbb93c1c0811528f15d62ed11a34ba734e98daffeaf0091b1c1\nhttps://conda.anaconda.org/conda-forge/noarch/_python_abi3_support-1.0-hd8ed1ab_3.conda#2a7204314663eeda5dec482a956f0e2eaf289bd5b9953eaaaad0e81aa64638f2\nhttps://conda.anaconda.org/conda-forge/win-64/aiohttp-3.14.5-py311h5b24874_1.conda#5c65bb308f4714c91e448fcb98d6cb71f03513944f63c059faeddbe114728c07\nhttps://conda.anaconda.org/conda-forge/win-64/argon2-cffi-bindings-26.2.0-py311h8beca3f_0.conda#b9f6949f6d3edfa1832cc0fd65f94a8b6c6688712ef15763de2cdafb6b4ea784\nhttps://conda.anaconda.org/conda-forge/noarch/arrow-1.4.0-pyhcf101f3_0.conda#792da8131b1b53ff667bd6fc617ea9087b570305ccb9913deb36b8e12b3b5141\nhttps://conda.anaconda.org/conda-forge/noarch/beautifulsoup4-4.15.0-pyha770c72_0.conda#aed4b9dcf68ec2a75e5645fed14d77fd884d38d2e52bfa6ef4b278d90cd88781\nhttps://conda.anaconda.org/conda-forge/noarch/bleach-with-css-6.4.0-hac0b51c_0.conda#ede77e412304cd080e23967352a7904932207d0167ecdccd6a9e210530942be6\nhttps://conda.anaconda.org/conda-forge/win-64/bottleneck-1.6.0-np2py311h96af300_4.conda#8d751145fd27c44b174152637a229a52a275c8fa6147c3c281981f46c03697e0\nhttps://conda.anaconda.org/conda-forge/noarch/branca-0.8.2-pyhd8ed1ab_0.conda#1acf87c77d920edd098ddc91fa785efc10de871465dee0f463815b176e019e8b\nhttps://conda.anaconda.org/conda-forge/win-64/cftime-1.6.5-py311h17033d2_2.conda#f6c13aa9bbb7d32d78bd69a67d4eadb3ed9292b5bf43d4132c976b448aded209\nhttps://conda.anaconda.org/conda-forge/win-64/contourpy-1.3.3-py311h275cad7_4.conda#a903bff178a45cfb89e77a59b33ce54c6cdc7b0e05d2f5355f32e2b8e97ecce1\nhttps://conda.anaconda.org/conda-forge/noarch/dask-core-2026.11.0-pyhc364b38_0.conda#b84e4f8f2447d09691ad52dad87a5451188aa7dbac693038275e922bbf8c6524\nhttps://conda.anaconda.org/conda-forge/win-64/fontconfig-2.18.4-hbf4c354_0.conda#6c74dfe9537e0b310979a0b7501b0518debb40dccee267ef696d66c3bac8b7eb\nhttps://conda.anaconda.org/conda-forge/win-64/fonttools-4.69.1-py311h9780b63_1.conda#c82565d8fa82a26459bc16424a6a0ad93affef826d09e05b1ec58ddfb8089bda\nhttps://conda.anaconda.org/conda-forge/win-64/freetype-2.15.0-h57928b3_0.conda#6f07e25f826794707158bdcdd00a9aa846e37378211ed5154a3cca2607611238\nhttps://conda.anaconda.org/conda-forge/win-64/grpcio-1.85.4-py311h679a266_0.conda#44a5e43f28dcdaa8b8f7b683da3017de65965346c4eb6ba356baa32b1c9cfdde\nhttps://conda.anaconda.org/conda-forge/win-64/h5py-3.16.0-nompi_py311hc40ba4b_105.conda#1ce1b7ab9bed92f437b34c8d8d51e326e766f9b7de12c092f2e86b7bad14b5b9\nhttps://conda.anaconda.org/conda-forge/win-64/highspy-1.11.0-np2py311hf2e69b3_1.conda#135fda024979d67fbf6372729eb8a7a13ed9de5008c3f3c77c5b79b7de8952a7\nhttps://conda.anaconda.org/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda#04d49cb3c42714ce533a8553986e1642d0549a05dc5cc48e0d43ff5be6679a5b\nhttps://conda.anaconda.org/conda-forge/noarch/jsonschema-specifications-2025.9.1-pyhcf101f3_0.conda#0a4f3b132f0faca10c89fdf3b60e15abb62ded6fa80aebfc007d05965192aa04\nhttps://conda.anaconda.org/conda-forge/noarch/jupyter-builder-1.3.1-pyh5ded981_0.conda#0f4721f1b37ec52ef35b9ddefb03adbbb50946e8ccea02ca66971d648a38d8a9\nhttps://conda.anaconda.org/conda-forge/noarch/jupyter_client-8.10.0-pyhcf101f3_0.conda#94f11bbdbac51a68415fb0a8bb441fb3475c0138e778664a3fb48f5698688ebf\nhttps://conda.anaconda.org/conda-forge/noarch/jupyter_server_terminals-0.5.4-pyhcf101f3_0.conda#5eda79ed9f53f590031d29346abd183051263227dd9ee667b5ca1133ce297654\nhttps://conda.anaconda.org/conda-forge/win-64/libnetcdf-4.9.3-nompi_h3948bcf_104.conda#70bc463082e8c861a2cd22b419fffd74aec98e43052be254c4fd0d51305742b3\nhttps://conda.anaconda.org/conda-forge/win-64/libspatialite-5.1.0-gpl_hc1bbfae_121.conda#7fdab31179edfd1cb9342c9612ccee884b3fb750ba32330ab571721251b3a34a\nhttps://conda.anaconda.org/conda-forge/win-64/numexpr-2.14.2-py311h670de69_101.conda#670e2e04cdab2a178df52879845aa76be361bfe2bf53dfdc989ea438e5af8746\nhttps://conda.anaconda.org/conda-forge/win-64/pandas-2.3.3-py311h11fd7f3_2.conda#7a4695b360b6a38f477c4e6deaa02e244ef77465e0c2a3b727d12c26bc0e9676\nhttps://conda.anaconda.org/conda-forge/noarch/patsy-1.0.3-pyhcf101f3_0.conda#d204290be1e2d895ebd945ffd310ff00ea6a7670fe20a92a04ade7d197cdadf5\nhttps://conda.anaconda.org/conda-forge/win-64/pillow-13.0.0-py311h36f029a_1.conda#ab659a6f9a0b1de1b0ae421638169758aecbdf920f019fe6cbe247ff4b5280aa\nhttps://conda.anaconda.org/conda-forge/noarch/pip-26.3-pyh8b19718_0.conda#68d3c505781e41f572ede83be762512082bfbbd8972e785bae146b20e0174a70\nhttps://conda.anaconda.org/conda-forge/win-64/pyproj-3.7.2-py311hbbb2c79_5.conda#101fae8b2529af470091fdbb3f799a84cab0b68e7354b15f88b011217a8b1a36\nhttps://conda.anaconda.org/conda-forge/win-64/scipy-1.15.2-py311h99d06ae_0.conda#62ae1a1e02c919513213351474d1c72480fb70388a345fa81f1c95fa822d98bf\nhttps://conda.anaconda.org/conda-forge/win-64/shapely-2.2.0-py311ha07bea4_1.conda#50162c6f64c9aa6317cf53582639a10324742dfe2ef3187cf88e93df71181d21\nhttps://conda.anaconda.org/conda-forge/noarch/argon2-cffi-25.1.0-pyhd8ed1ab_0.conda#bea62005badcb98b1ae1796ec5d70ea0fc9539e7d59708ac4e7d41e2f4bb0bad\nhttps://conda.anaconda.org/conda-forge/win-64/cairo-1.18.4-h477c42c_3.conda#167be08bde10daeefc505673966c470e8e236195c4edc2000a8d2441bc72a28b\nhttps://conda.anaconda.org/conda-forge/win-64/charset-normalizer-3.5.3-hdf863ae_0.conda#b934854715307ae39c696d3f0d483cdf2a6c8e161b9ecd87ecef78fbe7e816ef\nhttps://conda.anaconda.org/conda-forge/win-64/cryptography-51.0.0-py311h22a2859_0.conda#b8fbe3086c25c929a0019bba53de04f8a5ac5f813d7f925f788a6347026f6ddd\nhttps://conda.anaconda.org/conda-forge/noarch/formulaic-1.2.2-pyhd8ed1ab_0.conda#a6e065128ef1f2b6b2636268409155c1013460babb619e6e8415686305e776ea\nhttps://conda.anaconda.org/conda-forge/noarch/geopandas-base-1.1.1-pyha770c72_1.conda#383f9003eb65158ef767e23a748b7bf5c7d91859bbd126accacbb02a33154f61\nhttps://conda.anaconda.org/conda-forge/noarch/googleapis-common-protos-grpc-1.76.0-pyh5ded981_0.conda#8265d67d33e40ad45d78bde4b80587c669f61cd83cc0abb624f48381542602f3\nhttps://conda.anaconda.org/conda-forge/noarch/grpcio-status-1.85.1-pyh5ded981_0.conda#15f904a9c30217aa11e56887489aa8f747699016b768299b309dadc31f00c634\nhttps://conda.anaconda.org/conda-forge/noarch/h5netcdf-1.7.3-pyhd8ed1ab_0.conda#a7f9999242156b981eaffabc38eb3baf66c51af2ea89749df83b089f48e42c6e\nhttps://conda.anaconda.org/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda#4f4e315edbf5ffbe775e434afd6001f42aa7d4ba44c281f2365054826bdab8cf\nhttps://conda.anaconda.org/conda-forge/noarch/isoduration-20.11.0-pyhd8ed1ab_1.conda#08e838d29c134a7684bca0468401d26840f41c92267c4126d7b43a6b533b0aed\nhttps://conda.anaconda.org/conda-forge/noarch/jsonschema-4.25.1-pyhe01879c_0.conda#ac377ef7762e49cb9c4f985f1281eeff471e9adc3402526eea78e6ac6589cf1d\nhttps://conda.anaconda.org/conda-forge/win-64/libgdal-core-3.13.3-hcd51406_1.conda#08a7f54d669392f34fd95ef53da1fd7babd10c7735bf8762992f98c0c9cdd74f\nhttps://conda.anaconda.org/conda-forge/win-64/matplotlib-base-3.10.7-py311h1675fdf_0.conda#3220df703ed0578adee1713ea5a2e82310c94b91b465d998ab91ab9ad9d8ebb7\nhttps://conda.anaconda.org/conda-forge/win-64/netcdf4-1.7.3-nompi_py311h4f86c10_100.conda#4be2ab72bde7f0d91d1421c9685296e066dc2fd70e1c85218a44ffea17479138\nhttps://conda.anaconda.org/conda-forge/win-64/polars-runtime-32-2.2.0-py311h32cbeac_1.conda#7c45c681151371ada42b3e48a1c079de85f2e07b9ed219f1fe09298f872ab7a9\nhttps://conda.anaconda.org/conda-forge/win-64/pytables-3.11.1-py311h5d00b95_8.conda#0f5b4afce4d556e30a0b15477e421cd3b38aa9d781df0dcb41ed92d396140b44\nhttps://conda.anaconda.org/conda-forge/noarch/python-abi3-3.11-hac436b5_3.conda#810305f34864c4a75710d311fe55d59c913fc09731b1acee9b1c3b5d7a28648a\nhttps://conda.anaconda.org/conda-forge/win-64/scikit-learn-1.9.1-np2py311hd01f973_1.conda#3653a6917b4e4a6b5f9f2610614f7ca9df597c5740c8a9ed568a1990f1f63fc2\nhttps://conda.anaconda.org/conda-forge/noarch/xarray-2025.1.2-pyhd8ed1ab_0.conda#0f59c2718573770b01d849e05a56a7fe1461f55bf7525c4df5552079c5c03427\nhttps://conda.anaconda.org/conda-forge/noarch/grpc-google-iam-v1-0.14.6-pyh5ded981_0.conda#18e16f6c784317ef1e8d907b6127d7aad2a25967a59b036eb61a040c5c7f7f3c\nhttps://conda.anaconda.org/conda-forge/noarch/jsonschema-with-format-nongpl-4.25.1-he01879c_0.conda#aef6705fe1335e6472e1b6365fcdb586356b18dceff72d8d6a315fc90e900ccf\nhttps://conda.anaconda.org/conda-forge/win-64/libharfbuzz-14.4.0-h03b5201_1.conda#582f1fadfdc44e82ff937e1de5f6eff19f7114ce10a8051e306510220cb30275\nhttps://conda.anaconda.org/conda-forge/noarch/mapclassify-2.10.0-pyhd8ed1ab_1.conda#967841d300598b17f76ba812e7dae642176692ed2a6735467b93c2b2debe35c1\nhttps://conda.anaconda.org/conda-forge/noarch/nbformat-5.10.4-pyhd8ed1ab_1.conda#7a5bd30a2e7ddd7b85031a5e2e14f290898098dc85bea5b3a5bf147c25122838\nhttps://conda.anaconda.org/conda-forge/noarch/polars-2.2.0-pyh3138b34_1.conda#9c2c34cb9c0142c1cbe1b4fc20da80720e972cdc1671e4b69e073359dbb38e84\nhttps://conda.anaconda.org/conda-forge/win-64/pyogrio-0.13.0-py311h5596f38_1.conda#85f8313342d7faccd695ee20eeff25ce98e172b1e60745a06f0bb316feaf28fa\nhttps://conda.anaconda.org/conda-forge/noarch/requests-2.32.5-pyhcf101f3_1.conda#7813c38b79ae549504b2c57b3f33394cea4f2ad083f0994d2045c2e24cb538c5\nhttps://conda.anaconda.org/conda-forge/noarch/seaborn-base-0.13.2-pyhd8ed1ab_3.conda#f209c9c18187570b85ec06283c72d64b8738f825b1b82178f194f4866877f8aa\nhttps://conda.anaconda.org/conda-forge/win-64/statsmodels-0.15.0-np2py311h96af300_2.conda#aa443067a9e7b77124cce78d4d8b98eed8a4887e62542d5fd8ea7c9946d638b4\nhttps://conda.anaconda.org/conda-forge/win-64/wcwidth-0.9.6-py311h4b13a33_0.conda#97f5f25978e85db59afb738c16692e2cde542e16ccc6e2f817cb0a71056edf18\nhttps://conda.anaconda.org/conda-forge/noarch/folium-1.0.0-pyh5ded981_0.conda#5eb7ece51f1879120a09639abd1281b043b29b6709687f6e4d5c80fce0e00006\nhttps://conda.anaconda.org/conda-forge/noarch/google-auth-2.63.2-pyh5ded981_0.conda#623403287c1de60968d23bfffef2e5c9dfaddaeeede9fba03b2663bec11f760c\nhttps://conda.anaconda.org/conda-forge/noarch/jupyter_events-0.12.1-pyhcf101f3_0.conda#c7edb5682c6316a95ad781dccb1b6589cd2ec0bf94f23c21152974eb0363b5d7\nhttps://conda.anaconda.org/conda-forge/noarch/nbclient-0.10.2-pyhd8ed1ab_0.conda#a20cff739d66c2f89f413e4ba4c6f6b59c50d5c30b5f0d840c13e8c9c2df9135\nhttps://conda.anaconda.org/conda-forge/noarch/prompt-toolkit-3.0.53-pyha770c72_0.conda#efe8def2c93aa34cd8d3c9af1dc4c7d312791cf769d8b2b615e32733e6df6051\nhttps://conda.anaconda.org/conda-forge/win-64/qt6-main-6.11.2-pl5321hfcac499_0.conda#042c94a5a7a89b0b28a24f6ae6a2d3d609751edab78454057973ec5cc3e77d7d\nhttps://conda.anaconda.org/conda-forge/noarch/seaborn-0.13.2-hd8ed1ab_3.conda#ea29a69b14dd6be5cdeeaa551bf50d78cafeaf0351e271e358f9b820fcab4cb0\nhttps://conda.anaconda.org/conda-forge/noarch/geopandas-1.1.1-pyhd8ed1ab_1.conda#aa378cf3a8c557f71e0390961e7ee2ea5b213b5ab87fee2d03016e265271604e\nhttps://conda.anaconda.org/conda-forge/noarch/google-api-core-2.30.3-pyhcf101f3_0.conda#b6ab505ee1da1a8b732c045f4f26c32386f4d2bdf2019d06dab0d2d3c843a701\nhttps://conda.anaconda.org/conda-forge/noarch/ipython-8.37.0-pyha7b4d00_0.conda#4812e69a1c9d6d43746fa7e8efaf9127d257508249e7192e68cd163511a751ee\nhttps://conda.anaconda.org/conda-forge/noarch/nbconvert-core-7.17.2-pyh5ded981_0.conda#a4bf8af0e3f13042a4b77fb147d7806e9eacc5c9be7058917b9076ecdfe607be\nhttps://conda.anaconda.org/conda-forge/win-64/pyside6-6.11.2-py311h700d311_1.conda#43414ea274fe2d89f6e13ca473cf7f5d048c379e904eedf982110cb84d42a689\nhttps://conda.anaconda.org/conda-forge/noarch/google-api-core-grpc-2.30.3-pyh2ed9b62_0.conda#730df5fbd1d0c00cf1ed11f22e4f0402b211dd7e385ebad706b09003a7f7fcff\nhttps://conda.anaconda.org/conda-forge/noarch/google-cloud-core-2.8.0-pyh5ded981_0.conda#0e61795e1a8f6dfab4132b7f0fd3c75fdce56292ca8d9c8eb62f79ee2f440dc2\nhttps://conda.anaconda.org/conda-forge/noarch/ipykernel-6.31.0-pyh6dadd2b_0.conda#620bed30fed3942e52f63f0e7a9effdcaacf4aa2214145e052f3af143f211dec\nhttps://conda.anaconda.org/conda-forge/noarch/jupyter_server-2.21.1-pyh5ded981_0.conda#158e75eda032e05f3a9836947de91915ad66169a136e01bf5ad6ae8a15e38584\nhttps://conda.anaconda.org/conda-forge/win-64/matplotlib-3.10.7-py311h1ea47a8_0.conda#2efc635e110343aeee392024c4c0fc1652c5bcdbaad688efa5a59c408a4a969a\nhttps://conda.anaconda.org/conda-forge/noarch/google-cloud-storage-3.17.2-pyh5ded981_0.conda#628fbe117d5475251a09df42a12eea6bcbd6dba97ef16293a61dcec622ac8e76\nhttps://conda.anaconda.org/conda-forge/noarch/jupyter-lsp-2.3.1-pyhcf101f3_0.conda#3766e2ae59641c172cec8a821528bfa6bf9543ffaaeb8b358bfd5259dcf18e4e\nhttps://conda.anaconda.org/conda-forge/noarch/jupyterlab_server-2.28.1-pyh5ded981_0.conda#f0e0e25d75e5f93905cf50adcded9a2524a936810d14fbc67c9de3119ce77589\nhttps://conda.anaconda.org/conda-forge/noarch/notebook-shim-0.2.4-pyhd8ed1ab_1.conda#7b920e46b9f7a2d2aa6434222e5c8d739021dbc5cc75f32d124a8191d86f9056\nhttps://conda.anaconda.org/conda-forge/noarch/jupyterlab-4.6.7-pyhd8ed1ab_0.conda#e2af2628296e45565c2be026e20dac124a61c29075a75e3441a9ee599ba46718\nhttps://conda.anaconda.org/conda-forge/noarch/linopy-0.5.8-pyhcf101f3_2.conda#c1e8e36743a442e877dfb98edede2c217da2fa276e9b96794f92410f5e29c35f\nhttps://conda.anaconda.org/conda-forge/noarch/pypsa-0.30.3-pyhd8ed1ab_0.conda#34b7a3529f42461839862342e0a1966be6f4a44b466e29a8d619e6a9174ebda4"
+    }
+  },
+  "packages": {
+    "anyio": "4.16.0",
+    "typing_extensions": "4.16.0",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "xarray": "2025.1.2",
+    "geopandas": "1.1.1",
+    "pypsa": "0.30.3",
+    "scipy": "1.15.2",
+    "linopy": "0.5.8",
+    "highspy": "1.11.0",
+    "nbclient": "0.10.2",
+    "nbformat": "5.10.4"
+  },
+  "pip_check": {
+    "args": [
+      "C:\\Users\\<USER>\\AppData\\Local\\Temp\\issue7-phase1-windows-20261204\\envs\\pypsa-earth-ec\\python.exe",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "returncode": 0,
+    "output": "No broken requirements found."
+  },
+  "artifacts": [
+    {
+      "path": "data/processed/demand/demand_profiles_2022_mw.csv",
+      "exists": true,
+      "raw_bytes": 40668285,
+      "raw_sha256": "6d3eb09700b36da53f10c7ff852d4a8e36d89595f23a42250946ba6da37fe431",
+      "lf_canonical_bytes": 40659524,
+      "lf_canonical_sha256": "9624d1fc4d747d8fe1aeaf0e5b2598db412b25ba300c1c46f400c70839141e07",
+      "rows": 8760,
+      "data_columns": 251,
+      "column_names_sha256": "9b38fab815ec29d7f4fd27eddc4fa94f70c258e6bdc4533ec810f365e6d39ef5",
+      "index_first": "2022-01-01 00:00:00",
+      "index_last": "2022-12-31 23:00:00",
+      "missing_values": 0
+    },
+    {
+      "path": "data/processed/generation/hydro_availability_2022.csv",
+      "exists": true,
+      "raw_bytes": 10610211,
+      "raw_sha256": "22b6648a2a6d75d608ff5f5ebcacd8195833dffcc8538fb41de7c26ce2922ab7",
+      "lf_canonical_bytes": 10601450,
+      "lf_canonical_sha256": "50d74806e7d637f7b9c4d84853c5ae54b14b915dcb3c2ca7050361279bfe4d3d",
+      "rows": 8760,
+      "data_columns": 65,
+      "column_names_sha256": "df4621c3e096146e3c9aeca7a3e79b50812f3c319dc1581a4a39694a24de4d25",
+      "index_first": "2022-01-01 00:00:00",
+      "index_last": "2022-12-31 23:00:00",
+      "missing_values": 0
+    },
+    {
+      "path": "data/processed/generation/renewable_availability_2022.csv",
+      "exists": true,
+      "raw_bytes": 3158162,
+      "raw_sha256": "2f8a200a774eee3a51454d93057675073bf49d4f1edfae69c3e91326233f3b52",
+      "lf_canonical_bytes": 3149401,
+      "lf_canonical_sha256": "41624a7f748f39fadd9c107cd54c865832943a3deebf479888f6b69af7cb9000",
+      "rows": 8760,
+      "data_columns": 29,
+      "column_names_sha256": "111c740628fd2c50f3f43446e581e825d2b748266b2ae46666528fc1f4a0af11",
+      "index_first": "2022-01-01 00:00:00",
+      "index_last": "2022-12-31 23:00:00",
+      "missing_values": 0
+    }
+  ]
+}

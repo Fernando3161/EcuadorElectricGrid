@@ -1,0 +1,55 @@
+Environment preflight: PASS
+  environment: pypsa-earth-ec (expected pypsa-earth-ec)
+  python: 3.11.14 (required >=3.10,<3.12)
+  pypsa: 0.30.3 (>=0.25,<=0.30.3) [ok]
+  numpy: 1.26.4 (<2) [ok]
+  pandas: 2.3.3 (>=2) [ok]
+  xarray: 2025.1.2 (>=2023.11.0,<=2025.1.2) [ok]
+  h5netcdf: 1.7.3 (>=1) [ok]
+  PyYAML: 6.0.3 (>=6) [ok]
+  requests: 2.32.5 (>=2) [ok]
+  jsonschema: 4.25.1 (>=4) [ok]
+  nbformat: 5.10.4 (>=5) [ok]
+  nbclient: 0.10.2 (>=0.10) [ok]
+Artifact preflight: PASS (stage=00_preflight)
+  not-required legacy_demand_month_2022: stage does not require this artifact
+  not-required legacy_demand_year_prognosis: stage does not require this artifact
+  not-required planning_adjustment_totals_source: stage does not require this artifact
+  not-required planning_adjustment_pdf: stage does not require this artifact
+  not-required planning_older_demand_pdf: stage does not require this artifact
+  not-required planning_older_generation_pdf: stage does not require this artifact
+  not-required planning_older_transmission_pdf: stage does not require this artifact
+  not-required planning_adjustment_generation_source: stage does not require this artifact
+  not-required planning_adjustment_grid_source: stage does not require this artifact
+  not-required planning_exercise_config: stage does not require this artifact
+  not-required planning_legacy_generation: stage does not require this artifact
+  not-required planning_legacy_future_fleet: stage does not require this artifact
+  not-required planning_legacy_substations: stage does not require this artifact
+  not-required planning_legacy_lines: stage does not require this artifact
+  not-required planning_legacy_transformers: stage does not require this artifact
+  not-required planning_source_registry: stage does not require this artifact
+  not-required planning_row_schema: stage does not require this artifact
+  valid        pypsa_earth_base_ec: cached file verified
+  valid        renewable_profile_solar_ec: cached file verified
+  not-required gadm_ecuador_41: stage does not require this artifact
+  valid        renewable_profile_onwind_ec: cached file verified
+  not-required demand_template_2013_ec: stage does not require this artifact
+  not-required cenace_sni_2022_monthly_demand: stage does not require this artifact
+  not-required cenace_2022_net_supply: stage does not require this artifact
+  not-required generation_existing_2022_source: stage does not require this artifact
+  not-required generation_location_evidence_2022: stage does not require this artifact
+  not-required generation_location_overrides_2022: stage does not require this artifact
+  not-required cenace_2022_commissioning_events: stage does not require this artifact
+  not-required generation_fleet_2022_normalized: stage does not require this artifact
+  not-required generation_monthly_flows: stage does not require this artifact
+  not-required hydro_profile_assignments_2022: stage does not require this artifact
+  not-required topology_repairs_2022: stage does not require this artifact
+  not-required generator_connection_evidence_2022: stage does not require this artifact
+  not-required load_connection_evidence_2022: stage does not require this artifact
+  not-required demand_profiles_2022_mw: stage does not require this artifact
+  not-required hydro_availability_2022: stage does not require this artifact
+  not-required renewable_availability_2022: stage does not require this artifact
+  not-required generator_dispatch_cost_assumptions: stage does not require this artifact
+  not-required carrier_display_metadata: stage does not require this artifact
+  not-required nlr_sup3rwind_huascachaca_2022: stage does not require this artifact
+  not-required nlr_sup3rwind_villonaco_2022: stage does not require this artifact

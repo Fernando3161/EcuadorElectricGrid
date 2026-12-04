@@ -1,0 +1,24 @@
+test_demand_prognosis (unittest.loader._FailedTest.test_demand_prognosis) ... ERROR
+test_documentary_pdfs_are_not_runtime_dependencies (test_runtime_preflight.RuntimePreflightTests.test_documentary_pdfs_are_not_runtime_dependencies) ... ok
+test_explicit_reference_audit_still_requires_all_three_pdfs (test_runtime_preflight.RuntimePreflightTests.test_explicit_reference_audit_still_requires_all_three_pdfs) ... ok
+test_unlimited_default_executes_in_a_real_kernel (test_runtime_preflight.RuntimePreflightTests.test_unlimited_default_executes_in_a_real_kernel) ... ok
+
+======================================================================
+ERROR: test_demand_prognosis (unittest.loader._FailedTest.test_demand_prognosis)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_demand_prognosis
+Traceback (most recent call last):
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\envs\pypsa-earth-ec\Lib\unittest\loader.py", line 419, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\envs\pypsa-earth-ec\Lib\unittest\loader.py", line 362, in _get_module_from_name
+    __import__(name)
+  File "C:\Users\<USER>\AppData\Local\Temp\issue7-phase1-windows-20261204\repository\tests\test_demand_prognosis.py", line 6, in <module>
+    import pytest
+ModuleNotFoundError: No module named 'pytest'
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.237s
+
+FAILED (errors=1)

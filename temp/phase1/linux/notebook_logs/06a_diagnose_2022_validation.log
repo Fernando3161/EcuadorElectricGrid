@@ -1,0 +1,4 @@
+/opt/conda/envs/pypsa-earth-ec/lib/python3.11/site-packages/nbformat/__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+Notebook executed successfully: /workspace/notebooks/06a_diagnose_2022_validation.ipynb
+Executed copy: /evidence/executed_notebooks/06a_diagnose_2022_validation.executed.ipynb

@@ -1,0 +1,9 @@
+notebook,status,returncode,started_utc,finished_utc,duration_seconds,log,executed_copy
+notebooks/00_preflight_and_data_inventory.ipynb,success,0,2026-12-04T13:35:23.135652+00:00,2026-12-04T13:35:35.035247+00:00,11.9,00_preflight_and_data_inventory.log,00_preflight_and_data_inventory.executed.ipynb
+notebooks/01_prepare_2022_demand.ipynb,success,0,2026-12-04T13:35:35.036919+00:00,2026-12-04T13:35:44.284823+00:00,9.248,01_prepare_2022_demand.log,01_prepare_2022_demand.executed.ipynb
+notebooks/02_prepare_2022_generation.ipynb,success,0,2026-12-04T13:35:44.286311+00:00,2026-12-04T13:35:48.691175+00:00,4.407,02_prepare_2022_generation.log,02_prepare_2022_generation.executed.ipynb
+notebooks/03_prepare_renewable_and_hydro_profiles.ipynb,success,0,2026-12-04T13:35:48.692284+00:00,2026-12-04T13:35:55.616192+00:00,6.924,03_prepare_renewable_and_hydro_profiles.log,03_prepare_renewable_and_hydro_profiles.executed.ipynb
+notebooks/04_build_and_validate_2022_topology.ipynb,success,0,2026-12-04T13:35:55.617297+00:00,2026-12-04T13:38:29.821407+00:00,154.215,04_build_and_validate_2022_topology.log,04_build_and_validate_2022_topology.executed.ipynb
+notebooks/05_assemble_and_smoke_test_2022_network.ipynb,success,0,2026-12-04T13:38:29.822517+00:00,2026-12-04T13:38:42.500174+00:00,12.678,05_assemble_and_smoke_test_2022_network.log,05_assemble_and_smoke_test_2022_network.executed.ipynb
+notebooks/06_run_and_validate_2022_full_year.ipynb,success,0,2026-12-04T13:38:42.501606+00:00,2026-12-04T13:45:06.656220+00:00,384.193,06_run_and_validate_2022_full_year.log,06_run_and_validate_2022_full_year.executed.ipynb
+notebooks/06a_diagnose_2022_validation.ipynb,success,0,2026-12-04T13:45:06.681905+00:00,2026-12-04T13:45:30.046864+00:00,23.368,06a_diagnose_2022_validation.log,06a_diagnose_2022_validation.executed.ipynb
